@@ -14,6 +14,9 @@ initThemeToggle(document.getElementById('theme-toggle'));
 initAutoHideHeader(document.getElementById('site-header'));
 
 const BASMALAH_TEXT = 'بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ';
+const STORAGE_READING_MODE = 'salaam_reading_mode_v1';
+const STORAGE_TAJWEED = 'salaam_tajweed_v1';
+const VALID_MODES = new Set(['per-ayat', 'mushaf', 'terjemahan']);
 
 const loadingEl = document.getElementById('loading-state');
 const errorEl = document.getElementById('error-state');
@@ -288,10 +291,44 @@ function openMushafDetail(ayahNomor) {
     offcanvasInstance?.show();
 }
 
-function setReadingMode(mode) {
-    const isPerAyat = mode === 'per-ayat';
-    const isMushaf = mode === 'mushaf';
-    const isTerjemahan = mode === 'terjemahan';
+function getSavedReadingMode() {
+    try {
+        const saved = localStorage.getItem(STORAGE_READING_MODE);
+        return VALID_MODES.has(saved) ? saved : 'per-ayat';
+    } catch {
+        return 'per-ayat';
+    }
+}
+
+function getSavedTajweedEnabled() {
+    try {
+        const saved = localStorage.getItem(STORAGE_TAJWEED);
+        return saved === null ? true : saved === '1';
+    } catch {
+        return true;
+    }
+}
+
+function setTajweedEnabled(enabled, persist = true) {
+    tajweedSwitchEl.checked = enabled;
+    document.body.classList.toggle('tajweed-on', enabled);
+    if (!enabled) {
+        ruleBannerEl.classList.add('d-none');
+    }
+    if (persist) {
+        try {
+            localStorage.setItem(STORAGE_TAJWEED, enabled ? '1' : '0');
+        } catch {
+            // Ignore storage errors
+        }
+    }
+}
+
+function setReadingMode(mode, persist = true) {
+    const safeMode = VALID_MODES.has(mode) ? mode : 'per-ayat';
+    const isPerAyat = safeMode === 'per-ayat';
+    const isMushaf = safeMode === 'mushaf';
+    const isTerjemahan = safeMode === 'terjemahan';
 
     perAyatViewEl.classList.toggle('d-none', isMushaf);
     perAyatViewEl.classList.toggle('hide-arabic', isTerjemahan);
@@ -315,6 +352,14 @@ function setReadingMode(mode) {
         btn.classList.toggle('btn-primary', active);
         btn.classList.toggle('btn-outline-primary', !active);
         btn.setAttribute('aria-pressed', String(active));
+    }
+
+    if (persist) {
+        try {
+            localStorage.setItem(STORAGE_READING_MODE, safeMode);
+        } catch {
+            // Ignore storage errors
+        }
     }
 }
 
@@ -423,11 +468,7 @@ modeMushafBtn.addEventListener('click', () => setReadingMode('mushaf'));
 modeTerjemahanBtn.addEventListener('click', () => setReadingMode('terjemahan'));
 
 tajweedSwitchEl.addEventListener('change', () => {
-    const enabled = tajweedSwitchEl.checked;
-    document.body.classList.toggle('tajweed-on', enabled);
-    if (!enabled) {
-        ruleBannerEl.classList.add('d-none');
-    }
+    setTajweedEnabled(tajweedSwitchEl.checked, true);
 });
 
 ruleCloseBtn.addEventListener('click', () => {
@@ -506,14 +547,15 @@ async function init() {
             }
         }
 
-        // Show Basmalah header except for Surah 1 (Al-Fatihah, Ayah 1) and Surah 9 (At-Taubah)
+        // Prepare Basmalah text (visibility controlled by setReadingMode)
         if (currentSurah.nomor !== 1 && currentSurah.nomor !== 9) {
             basmalahEl.textContent = BASMALAH_TEXT;
-            basmalahEl.classList.remove('d-none');
         }
 
         renderPerAyat(currentSurah);
         renderMushaf(currentSurah);
+        setTajweedEnabled(getSavedTajweedEnabled(), false);
+        setReadingMode(getSavedReadingMode(), false);
         updateActionButtonStates();
         await setupSurahNavigation(currentSurah.nomor);
 
