@@ -153,13 +153,15 @@ function updateActionButtonStates() {
 
         const savedBm = isBookmarked(currentSurah.nomor, ayahNum);
         bmBtn.classList.toggle('btn-warning', savedBm);
-        bmBtn.classList.toggle('btn-outline-secondary', !savedBm);
+        bmBtn.classList.toggle('border-0', !savedBm);
+        bmBtn.classList.toggle('shadow-none', !savedBm);
         bmBtn.setAttribute('aria-pressed', String(savedBm));
         bmBtn.querySelector('i').className = savedBm ? 'bi bi-bookmark-fill' : 'bi bi-bookmark';
 
         const isLast = Boolean(last && last.surahNomor === currentSurah.nomor && last.ayahNomor === ayahNum);
         lrBtn.classList.toggle('btn-success', isLast);
-        lrBtn.classList.toggle('btn-outline-secondary', !isLast);
+        lrBtn.classList.toggle('border-0', !isLast);
+        lrBtn.classList.toggle('shadow-none', !isLast);
         lrBtn.setAttribute('aria-pressed', String(isLast));
     });
 
@@ -167,12 +169,14 @@ function updateActionButtonStates() {
     if (activeMushafAyah) {
         const savedBm = isBookmarked(currentSurah.nomor, activeMushafAyah.nomor);
         offcanvasBookmarkBtn.classList.toggle('btn-warning', savedBm);
-        offcanvasBookmarkBtn.classList.toggle('btn-outline-secondary', !savedBm);
+        offcanvasBookmarkBtn.classList.toggle('border-0', !savedBm);
+        offcanvasBookmarkBtn.classList.toggle('shadow-none', !savedBm);
         offcanvasBookmarkBtn.textContent = savedBm ? 'Tersimpan di Bookmark' : 'Bookmark Ayat';
 
         const isLast = Boolean(last && last.surahNomor === currentSurah.nomor && last.ayahNomor === activeMushafAyah.nomor);
         offcanvasLastReadBtn.classList.toggle('btn-success', isLast);
-        offcanvasLastReadBtn.classList.toggle('btn-outline-secondary', !isLast);
+        offcanvasLastReadBtn.classList.toggle('border-0', !isLast);
+        offcanvasLastReadBtn.classList.toggle('shadow-none', !isLast);
         offcanvasLastReadBtn.textContent = isLast ? 'Terakhir Dibaca' : 'Tandai Terakhir Dibaca';
     }
 }
@@ -420,14 +424,22 @@ async function setupSurahNavigation(currentNomor) {
         if (idx > 0) {
             const prev = list[idx - 1];
             prevSurahLink.href = `./surah.html?nomor=${prev.nomor}`;
-            prevSurahLink.textContent = `← ${prev.nomor}. ${prev.nama_latin}`;
+            const prevDesktop = prevSurahLink.querySelector('.d-none.d-md-inline');
+            if (prevDesktop) {
+                prevDesktop.textContent = `${prev.nomor}. ${prev.nama_latin}`;
+            }
+            prevSurahLink.title = `Surah Sebelumnya: ${prev.nomor}. ${prev.nama_latin}`;
             prevSurahLink.classList.remove('disabled');
             prevSurahLink.removeAttribute('aria-disabled');
         }
         if (idx >= 0 && idx < list.length - 1) {
             const next = list[idx + 1];
             nextSurahLink.href = `./surah.html?nomor=${next.nomor}`;
-            nextSurahLink.textContent = `${next.nomor}. ${next.nama_latin} →`;
+            const nextDesktop = nextSurahLink.querySelector('.d-none.d-md-inline');
+            if (nextDesktop) {
+                nextDesktop.textContent = `${next.nomor}. ${next.nama_latin}`;
+            }
+            nextSurahLink.title = `Surah Selanjutnya: ${next.nomor}. ${next.nama_latin}`;
             nextSurahLink.classList.remove('disabled');
             nextSurahLink.removeAttribute('aria-disabled');
         }
