@@ -5,11 +5,16 @@ declare(strict_types=1);
 /**
  * Sync Quran data from verified open APIs into static JSON files under docs/data/.
  *
- * Usage:
+ * Usage (CLI only):
  *   php scripts/sync-quran.php --only=1          # Sync only Surah 1 (Al-Fatihah)
  *   php scripts/sync-quran.php --only=1,2,103    # Sync specific surahs
  *   php scripts/sync-quran.php                   # Sync all 114 surahs
  */
+
+if (PHP_SAPI !== 'cli') {
+    http_response_code(403);
+    exit("CLI only.\n");
+}
 
 $rootDir = dirname(__DIR__);
 $dataDir = $rootDir . '/docs/data';
@@ -22,9 +27,22 @@ if (!is_dir($surahDir) && !mkdir($surahDir, 0775, true) && !is_dir($surahDir)) {
 
 $targetSurahs = parseTargetSurahs($argv);
 
-echo "Syncing " . count($targetSurahs) . " surah(s)...\n";
+// Load existing surahs.json when doing partial sync so we never wipe out other surahs
+$indexFile = "{$dataDir}/surahs.json";
+$surahIndexMap = [];
+if (is_file($indexFile)) {
+    $existingRaw = @file_get_contents($indexFile);
+    $existing = is_string($existingRaw) ? json_decode($existingRaw, true) : null;
+    if (is_array($existing)) {
+        foreach ($existing as $row) {
+            if (isset($row['nomor']) && is_int($row['nomor'])) {
+                $surahIndexMap[$row['nomor']] = $row;
+            }
+        }
+    }
+}
 
-$surahIndex = [];
+echo "Syncing " . count($targetSurahs) . " surah(s)...\n";
 
 foreach ($targetSurahs as $nomor) {
     echo sprintf("[%d] Fetching data...\n", $nomor);
@@ -55,7 +73,9 @@ foreach ($targetSurahs as $nomor) {
             $raw = (string) ($verse['text_uthmani_tajweed'] ?? '');
             // Remove trailing verse end span like <span class=end>١</span>
             $cleaned = preg_replace('/\s*<span\s+class=["\']?end["\']?[^>]*>.*?<\/span>\s*$/u', '', $raw);
-            $tajweedMap[$ayahNum] = trim((string) $cleaned);
+            // Repair known upstream Quran.com typo in Surah 32:3 (missing opening tag before >ٮٰ</tajweed>)
+            $cleaned = str_replace('فْتَرَ>ٮٰ</tajweed>', 'فْتَرَ<tajweed class=madda_normal>ٮٰ</tajweed>', (string) $cleaned);
+            $tajweedMap[$ayahNum] = trim($cleaned);
         }
     }
 
@@ -64,12 +84,17 @@ foreach ($targetSurahs as $nomor) {
     $quraishTafsirMap = [];
     foreach (($qsEd['chapter'] ?? []) as $entry) {
         $vNum = (int) ($entry['verse'] ?? 0);
+        if ($vNum <= 0) {
+            continue;
+        }
         $text = trim((string) ($entry['text'] ?? ''));
-        if ($vNum === 1 && str_contains($text, ']]')) {
-            [$introRaw, $verse1Text] = explode(']]', $text, 2);
-            $quraishIntro = cleanQuraishIntro($introRaw);
-            $quraishTafsirMap[1] = trim($verse1Text);
-        } elseif ($vNum > 0) {
+        if (str_contains($text, ']]')) {
+            [$introRaw, $afterIntro] = explode(']]', $text, 2);
+            if ($quraishIntro === '') {
+                $quraishIntro = cleanQuraishIntro($introRaw);
+            }
+            $quraishTafsirMap[$vNum] = trim($afterIntro);
+        } else {
             $quraishTafsirMap[$vNum] = $text;
         }
     }
@@ -80,7 +105,6 @@ foreach ($targetSurahs as $nomor) {
         $ayahs[] = [
             'nomor' => $ayahNum,
             'arab_tajweed' => $tajweedMap[$ayahNum] ?? (string) $ayat['teksArab'],
-            'arab_kemenag' => (string) $ayat['teksArab'],
             'terjemahan_kemenag' => trim((string) ($ayat['teksIndonesia'] ?? '')),
             'tafsir_quraish_shihab' => $quraishTafsirMap[$ayahNum] ?? '',
             'tafsir_kemenag' => $kemenagTafsirMap[$ayahNum] ?? '',
@@ -101,13 +125,9 @@ foreach ($targetSurahs as $nomor) {
         'ayat' => $ayahs,
     ];
 
-    $surahFile = "{$surahDir}/{$nomor}.json";
-    file_put_contents(
-        $surahFile,
-        json_encode($surahPayload, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) . "\n"
-    );
+    writeJsonAtomic("{$surahDir}/{$nomor}.json", $surahPayload, false);
 
-    $surahIndex[] = [
+    $surahIndexMap[$surahPayload['nomor']] = [
         'nomor' => $surahPayload['nomor'],
         'nama_arab' => $surahPayload['nama_arab'],
         'nama_latin' => $surahPayload['nama_latin'],
@@ -117,16 +137,14 @@ foreach ($targetSurahs as $nomor) {
     ];
 
     if (count($targetSurahs) > 1) {
-        usleep(150000); // Be polite to public APIs when syncing multiple surahs
+        usleep(150000);
     }
 }
 
-file_put_contents(
-    "{$dataDir}/surahs.json",
-    json_encode($surahIndex, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) . "\n"
-);
+ksort($surahIndexMap);
+writeJsonAtomic($indexFile, array_values($surahIndexMap), true);
 
-echo "Done! Wrote docs/data/surahs.json and " . count($surahIndex) . " surah file(s).\n";
+echo "Done! Updated docs/data/surahs.json (" . count($surahIndexMap) . " surahs) and synced " . count($targetSurahs) . " surah file(s).\n";
 
 /**
  * @param list<string> $argv
@@ -183,6 +201,23 @@ function fetchJson(string $url): array
 
     fwrite(STDERR, "HTTP/JSON fetch failed after {$maxAttempts} attempts: {$url}\n");
     exit(1);
+}
+
+function writeJsonAtomic(string $path, mixed $payload, bool $pretty): void
+{
+    $flags = JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR;
+    if ($pretty) {
+        $flags |= JSON_PRETTY_PRINT;
+    }
+
+    $json = json_encode($payload, $flags) . "\n";
+    $tmp = $path . '.tmp.' . getmypid();
+
+    if (file_put_contents($tmp, $json) === false || !rename($tmp, $path)) {
+        @unlink($tmp);
+        fwrite(STDERR, "Failed to write file atomically: {$path}\n");
+        exit(1);
+    }
 }
 
 function cleanHtmlToText(string $html): string

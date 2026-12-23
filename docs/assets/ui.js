@@ -1,6 +1,6 @@
 /**
  * Shared UI behaviors for Salaam:
- * - Bootstrap 5.3 Light/Dark theme toggle persisted in localStorage
+ * - Bootstrap 5.3 Light/Dark theme toggle persisted in localStorage only on user choice
  * - Auto-hide sticky header (slide-up on scroll down, slide-down on scroll up)
  */
 
@@ -16,12 +16,14 @@ export function getPreferredTheme() {
     return window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 }
 
-export function applyTheme(theme) {
+export function applyTheme(theme, persist = false) {
     document.documentElement.setAttribute('data-bs-theme', theme);
-    try {
-        localStorage.setItem(STORAGE_THEME, theme);
-    } catch {
-        // Ignore storage errors
+    if (persist) {
+        try {
+            localStorage.setItem(STORAGE_THEME, theme);
+        } catch {
+            // Ignore storage errors
+        }
     }
 }
 
@@ -41,13 +43,13 @@ export function initThemeToggle(buttonEl) {
     }
 
     const initialTheme = document.documentElement.getAttribute('data-bs-theme') || getPreferredTheme();
-    applyTheme(initialTheme);
+    applyTheme(initialTheme, false);
     syncButton(initialTheme);
 
     buttonEl.addEventListener('click', () => {
         const current = document.documentElement.getAttribute('data-bs-theme') === 'dark' ? 'dark' : 'light';
         const next = current === 'dark' ? 'light' : 'dark';
-        applyTheme(next);
+        applyTheme(next, true);
         syncButton(next);
     });
 }
@@ -55,7 +57,7 @@ export function initThemeToggle(buttonEl) {
 export function initAutoHideHeader(headerEl) {
     if (!headerEl) return;
 
-    let lastScrollY = window.scrollY;
+    let lastScrollY = Math.max(0, window.scrollY);
     let ticking = false;
     const hideThreshold = 64;
     const deltaThreshold = 6;
@@ -64,13 +66,17 @@ export function initAutoHideHeader(headerEl) {
         const currentY = Math.max(0, window.scrollY);
         const delta = currentY - lastScrollY;
 
-        if (currentY <= 16 || delta < -deltaThreshold) {
+        if (currentY <= 16) {
             headerEl.classList.remove('is-hidden');
+            lastScrollY = currentY;
+        } else if (delta < -deltaThreshold) {
+            headerEl.classList.remove('is-hidden');
+            lastScrollY = currentY;
         } else if (currentY > hideThreshold && delta > deltaThreshold) {
             headerEl.classList.add('is-hidden');
+            lastScrollY = currentY;
         }
 
-        lastScrollY = currentY;
         ticking = false;
     }
 

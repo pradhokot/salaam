@@ -96,8 +96,16 @@ function renderSurahs(list) {
     surahListEl.appendChild(fragment);
 }
 
+function normalizeSearchText(str) {
+    return String(str || '')
+        .toLowerCase()
+        .replace(/['’`-]/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+}
+
 function handleSearch() {
-    const q = searchInputEl.value.trim().toLowerCase();
+    const q = normalizeSearchText(searchInputEl.value);
     if (!q) {
         renderSurahs(allSurahs);
         return;
@@ -105,8 +113,8 @@ function handleSearch() {
 
     const filtered = allSurahs.filter((s) =>
         String(s.nomor) === q ||
-        s.nama_latin.toLowerCase().includes(q) ||
-        s.arti.toLowerCase().includes(q)
+        normalizeSearchText(s.nama_latin).includes(q) ||
+        normalizeSearchText(s.arti).includes(q)
     );
     renderSurahs(filtered);
 }
@@ -120,9 +128,20 @@ bookmarksListEl.addEventListener('click', (event) => {
 
 searchInputEl.addEventListener('input', handleSearch);
 
+window.addEventListener('pageshow', (event) => {
+    if (event.persisted) {
+        renderLastRead();
+        renderBookmarks();
+    }
+});
+
 async function init() {
-    renderLastRead();
-    renderBookmarks();
+    try {
+        renderLastRead();
+        renderBookmarks();
+    } catch {
+        // Never let corrupted storage block loading the surah list
+    }
 
     try {
         const response = await fetch('./data/surahs.json');
@@ -130,7 +149,7 @@ async function init() {
             throw new Error(`HTTP ${response.status}`);
         }
         allSurahs = await response.json();
-        renderSurahs(allSurahs);
+        handleSearch();
     } catch (err) {
         errorBannerEl.textContent = `Gagal memuat daftar surah (${err.message}). Pastikan halaman dijalankan melalui server HTTP / GitHub Pages.`;
         errorBannerEl.classList.remove('d-none');

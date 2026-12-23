@@ -39,7 +39,7 @@
     --tj-iqlab: #0891b2;
     --tj-idgham-ghunnah: #059669;
     --tj-idgham-wo: #15803d;
-    --tj-idgham-shafawi: #65a30d;
+    --tj-idgham-shafawi: #4d7c0f;
     --tj-idgham-other: #4d7c0f;
     --tj-ghunnah: #d97706;
 
@@ -157,6 +157,10 @@
     --bs-nav-pills-link-active-color: #091d13;
 }
 
+[data-bs-theme="dark"] .text-bg-primary {
+    color: #091d13 !important;
+}
+
 .form-check-input:checked {
     background-color: var(--bs-primary);
     border-color: var(--bs-primary);
@@ -202,8 +206,13 @@
     color: var(--bs-body-color);
 }
 
-article[data-ayah-nomor] {
+article[data-ayah-nomor],
+.mushaf-ayah {
     scroll-margin-top: 4.5rem;
+}
+
+.mushaf-offcanvas {
+    max-height: 82vh;
 }
 
 /* Translation-only mode: reuse Per-Ayat cards while hiding Arabic mushaf text */

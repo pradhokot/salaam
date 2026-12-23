@@ -2,8 +2,8 @@ import {
     TAJWEED_RULES,
     WAQAF_RULES,
     buildArabicFragment,
+    getBookmarks,
     getLastRead,
-    isBookmarked,
     setLastRead,
     toArabicDigits,
     toggleBookmark
@@ -52,6 +52,7 @@ const prevSurahLink = document.getElementById('prev-surah-link');
 const nextSurahLink = document.getElementById('next-surah-link');
 
 const ayahTemplate = document.getElementById('ayah-card-template');
+const legendModalEl = document.getElementById('legendModal');
 const waqafLegendBodyEl = document.getElementById('waqaf-legend-body');
 const tajweedLegendBodyEl = document.getElementById('tajweed-legend-body');
 
@@ -98,7 +99,7 @@ function showRuleInfo({ title, color, desc }) {
 
 function renderLegendModal() {
     waqafLegendBodyEl.replaceChildren();
-    for (const [char, rule] of Object.entries(WAQAF_RULES)) {
+    for (const rule of Object.values(WAQAF_RULES)) {
         const tr = document.createElement('tr');
 
         const tdSymbol = document.createElement('td');
@@ -150,6 +151,11 @@ function renderLegendModal() {
 function updateActionButtonStates() {
     if (!currentSurah) return;
     const last = getLastRead();
+    const bookmarkedSet = new Set(
+        getBookmarks()
+            .filter((b) => b.surahNomor === currentSurah.nomor)
+            .map((b) => b.ayahNomor)
+    );
 
     // Update Per-Ayat buttons
     perAyatViewEl.querySelectorAll('article[data-ayah-nomor]').forEach((card) => {
@@ -157,7 +163,7 @@ function updateActionButtonStates() {
         const bmBtn = card.querySelector('[data-action="bookmark"]');
         const lrBtn = card.querySelector('[data-action="last-read"]');
 
-        const savedBm = isBookmarked(currentSurah.nomor, ayahNum);
+        const savedBm = bookmarkedSet.has(ayahNum);
         bmBtn.classList.toggle('btn-warning', savedBm);
         bmBtn.classList.toggle('border-0', !savedBm);
         bmBtn.classList.toggle('shadow-none', !savedBm);
@@ -173,16 +179,18 @@ function updateActionButtonStates() {
 
     // Update Offcanvas buttons if an ayah is selected in Mushaf mode
     if (activeMushafAyah) {
-        const savedBm = isBookmarked(currentSurah.nomor, activeMushafAyah.nomor);
+        const savedBm = bookmarkedSet.has(activeMushafAyah.nomor);
         offcanvasBookmarkBtn.classList.toggle('btn-warning', savedBm);
         offcanvasBookmarkBtn.classList.toggle('border-0', !savedBm);
         offcanvasBookmarkBtn.classList.toggle('shadow-none', !savedBm);
+        offcanvasBookmarkBtn.setAttribute('aria-pressed', String(savedBm));
         offcanvasBookmarkBtn.textContent = savedBm ? 'Tersimpan di Bookmark' : 'Bookmark Ayat';
 
         const isLast = Boolean(last && last.surahNomor === currentSurah.nomor && last.ayahNomor === activeMushafAyah.nomor);
         offcanvasLastReadBtn.classList.toggle('btn-success', isLast);
         offcanvasLastReadBtn.classList.toggle('border-0', !isLast);
         offcanvasLastReadBtn.classList.toggle('shadow-none', !isLast);
+        offcanvasLastReadBtn.setAttribute('aria-pressed', String(isLast));
         offcanvasLastReadBtn.textContent = isLast ? 'Terakhir Dibaca' : 'Tandai Terakhir Dibaca';
     }
 }
@@ -198,6 +206,8 @@ function renderPerAyat(surah) {
         article.dataset.ayahNomor = String(ayat.nomor);
 
         node.querySelector('[data-ayah-badge]').textContent = `${surah.nomor}:${ayat.nomor}`;
+        node.querySelector('[data-action="last-read"]').setAttribute('aria-label', `Tandai Ayat ${ayat.nomor} sebagai terakhir dibaca`);
+        node.querySelector('[data-action="bookmark"]').setAttribute('aria-label', `Simpan bookmark Ayat ${ayat.nomor}`);
 
         const arabEl = node.querySelector('[data-ayah-arab]');
         arabEl.appendChild(buildArabicFragment(ayat.arab_tajweed));
@@ -208,14 +218,17 @@ function renderPerAyat(surah) {
 
         node.querySelector('[data-ayah-translation]').textContent = ayat.terjemahan_kemenag;
 
-        // Wire collapsible tafsir with unique IDs per ayah
+        // Wire collapsible tafsir with unique IDs & full ARIA labels per ayah
         const tafsirId = `tafsir-collapse-${ayat.nomor}`;
         const tafsirBtn = node.querySelector('[data-tafsir-toggle]');
         const tafsirCollapse = node.querySelector('[data-tafsir-collapse]');
         tafsirBtn.setAttribute('data-bs-target', `#${tafsirId}`);
         tafsirBtn.setAttribute('aria-controls', tafsirId);
+        tafsirBtn.setAttribute('aria-label', `Lihat tafsir Ayat ${ayat.nomor}`);
         tafsirCollapse.id = tafsirId;
 
+        const qsTabBtnId = `tab-btn-qs-${ayat.nomor}`;
+        const kemenagTabBtnId = `tab-btn-kemenag-${ayat.nomor}`;
         const qsTabId = `tafsir-qs-${ayat.nomor}`;
         const kemenagTabId = `tafsir-kemenag-${ayat.nomor}`;
 
@@ -224,13 +237,17 @@ function renderPerAyat(surah) {
         const qsPane = node.querySelector('[data-pane-qs]');
         const kemenagPane = node.querySelector('[data-pane-kemenag]');
 
+        qsTabBtn.id = qsTabBtnId;
         qsTabBtn.setAttribute('data-bs-target', `#${qsTabId}`);
         qsTabBtn.setAttribute('aria-controls', qsTabId);
         qsPane.id = qsTabId;
+        qsPane.setAttribute('aria-labelledby', qsTabBtnId);
 
+        kemenagTabBtn.id = kemenagTabBtnId;
         kemenagTabBtn.setAttribute('data-bs-target', `#${kemenagTabId}`);
         kemenagTabBtn.setAttribute('aria-controls', kemenagTabId);
         kemenagPane.id = kemenagTabId;
+        kemenagPane.setAttribute('aria-labelledby', kemenagTabBtnId);
 
         appendParagraphs(qsPane, ayat.tafsir_quraish_shihab);
         appendParagraphs(kemenagPane, ayat.tafsir_kemenag);
@@ -422,13 +439,22 @@ perAyatViewEl.addEventListener('click', (event) => {
 });
 
 // Event delegation for Mushaf clicks & keyboard Enter/Space
+// Tapping any verse opens its detail drawer reliably; Tajweed/Waqaf marks inside the drawer remain interactive
 mushafFlowEl.addEventListener('click', (event) => {
-    // Allow clicking tajweed/waqaf mark to show rule info AND still open verse if user clicks outside mark
-    const handledRule = handleTajweedOrWaqafClick(event.target);
     const ayahEl = event.target.closest('.mushaf-ayah[data-mushaf-ayah]');
-    if (ayahEl && !handledRule) {
+    if (ayahEl) {
         openMushafDetail(Number(ayahEl.dataset.mushafAyah));
     }
+});
+
+offcanvasEl.addEventListener('hidden.bs.offcanvas', () => {
+    mushafFlowEl.querySelectorAll('.mushaf-ayah.is-active').forEach((el) => el.classList.remove('is-active'));
+    activeMushafAyah = null;
+    ruleBannerEl.classList.add('d-none');
+});
+
+legendModalEl?.addEventListener('show.bs.modal', () => {
+    ruleBannerEl.classList.add('d-none');
 });
 
 mushafFlowEl.addEventListener('keydown', (event) => {
@@ -492,6 +518,7 @@ async function setupSurahNavigation(currentNomor) {
             prevSurahLink.title = `Surah Sebelumnya: ${prev.nomor}. ${prev.nama_latin}`;
             prevSurahLink.classList.remove('disabled');
             prevSurahLink.removeAttribute('aria-disabled');
+            prevSurahLink.removeAttribute('tabindex');
         }
         if (idx >= 0 && idx < list.length - 1) {
             const next = list[idx + 1];
@@ -503,6 +530,7 @@ async function setupSurahNavigation(currentNomor) {
             nextSurahLink.title = `Surah Selanjutnya: ${next.nomor}. ${next.nama_latin}`;
             nextSurahLink.classList.remove('disabled');
             nextSurahLink.removeAttribute('aria-disabled');
+            nextSurahLink.removeAttribute('tabindex');
         }
     } catch {
         // Navigation stays disabled when surahs.json has no neighbors
@@ -554,23 +582,38 @@ async function init() {
 
         renderPerAyat(currentSurah);
         renderMushaf(currentSurah);
+        const initialMode = getSavedReadingMode();
         setTajweedEnabled(getSavedTajweedEnabled(), false);
-        setReadingMode(getSavedReadingMode(), false);
+        setReadingMode(initialMode, false);
         updateActionButtonStates();
-        await setupSurahNavigation(currentSurah.nomor);
 
         loadingEl.classList.add('d-none');
         contentEl.classList.remove('d-none');
 
-        // Scroll to hash anchor (e.g. #ayat-4) if present
-        if (window.location.hash) {
-            const targetEl = document.querySelector(window.location.hash);
-            targetEl?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
+        // Load prev/next surah links without blocking surah display
+        setupSurahNavigation(currentSurah.nomor);
+
+        // Safe hash scroll supporting both Per-Ayat/Terjemahan and Mushaf modes
+        scrollToHashAyah(initialMode);
     } catch (err) {
         loadingEl.classList.add('d-none');
         errorEl.textContent = err.message;
         errorEl.classList.remove('d-none');
+    }
+}
+
+function scrollToHashAyah(activeMode) {
+    const match = /^#ayat-(\d+)$/.exec(window.location.hash || '');
+    if (!match) return;
+    const ayahNum = Number(match[1]);
+    if (!Number.isInteger(ayahNum) || ayahNum < 1) return;
+
+    const targetEl = activeMode === 'mushaf'
+        ? mushafFlowEl.querySelector(`.mushaf-ayah[data-mushaf-ayah="${ayahNum}"]`)
+        : document.getElementById(`ayat-${ayahNum}`);
+
+    if (targetEl) {
+        targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
 }
 

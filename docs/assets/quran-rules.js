@@ -179,7 +179,7 @@ export const WAQAF_RULES = {
 };
 
 const WAQAF_REGEX = /([\u06D6-\u06DC])/g;
-const TAJWEED_TAG_REGEX = /<tajweed\s+class=["']?([a-z_]+)["']?\s*>([\s\S]*?)<\/tajweed>/gi;
+const TAJWEED_TOKEN_REGEX = /<tajweed\s+class=["']?([a-z_]+)["']?\s*>|<\/tajweed>/gi;
 
 /**
  * Append plain text while wrapping recognized Unicode waqaf characters in interactive spans.
@@ -203,42 +203,47 @@ function appendTextWithWaqaf(parent, text) {
 }
 
 /**
- * Safely parse Quran.com uthmani_tajweed markup into DOM nodes using textContent only.
+ * Safely parse Quran.com uthmani_tajweed markup (including nested <tajweed> tags)
+ * into DOM nodes using textContent only.
  */
 export function buildArabicFragment(tajweedMarkup) {
-    const fragment = document.createDocumentFragment();
+    const root = document.createDocumentFragment();
+    const stack = [root];
+    const source = typeof tajweedMarkup === 'string' ? tajweedMarkup : '';
     let lastIndex = 0;
-    TAJWEED_TAG_REGEX.lastIndex = 0;
+    TAJWEED_TOKEN_REGEX.lastIndex = 0;
 
     let match;
-    while ((match = TAJWEED_TAG_REGEX.exec(tajweedMarkup)) !== null) {
+    while ((match = TAJWEED_TOKEN_REGEX.exec(source)) !== null) {
         if (match.index > lastIndex) {
-            appendTextWithWaqaf(fragment, tajweedMarkup.slice(lastIndex, match.index));
+            appendTextWithWaqaf(stack[stack.length - 1], source.slice(lastIndex, match.index));
         }
 
-        const ruleKey = match[1].toLowerCase();
-        const innerText = match[2];
-        const rule = TAJWEED_RULES[ruleKey];
-
-        if (rule) {
-            const span = document.createElement('span');
-            span.className = `tj tj-${ruleKey}`;
-            span.dataset.tajweedRule = ruleKey;
-            span.title = `${rule.name}: ${rule.desc}`;
-            appendTextWithWaqaf(span, innerText);
-            fragment.appendChild(span);
-        } else {
-            appendTextWithWaqaf(fragment, innerText);
+        if (match[1]) {
+            const ruleKey = match[1].toLowerCase();
+            const rule = TAJWEED_RULES[ruleKey];
+            if (rule) {
+                const span = document.createElement('span');
+                span.className = `tj tj-${ruleKey}`;
+                span.dataset.tajweedRule = ruleKey;
+                span.title = `${rule.name}: ${rule.desc}`;
+                stack[stack.length - 1].appendChild(span);
+                stack.push(span);
+            } else {
+                stack.push(stack[stack.length - 1]);
+            }
+        } else if (stack.length > 1) {
+            stack.pop();
         }
 
-        lastIndex = TAJWEED_TAG_REGEX.lastIndex;
+        lastIndex = TAJWEED_TOKEN_REGEX.lastIndex;
     }
 
-    if (lastIndex < tajweedMarkup.length) {
-        appendTextWithWaqaf(fragment, tajweedMarkup.slice(lastIndex));
+    if (lastIndex < source.length) {
+        appendTextWithWaqaf(stack[stack.length - 1], source.slice(lastIndex));
     }
 
-    return fragment;
+    return root;
 }
 
 export function toArabicDigits(num) {
@@ -250,19 +255,38 @@ export function toArabicDigits(num) {
 const STORAGE_LAST_READ = 'salaam_last_read_v1';
 const STORAGE_BOOKMARKS = 'salaam_bookmarks_v1';
 
+function isValidAyahEntry(entry) {
+    return (
+        entry !== null &&
+        typeof entry === 'object' &&
+        Number.isInteger(entry.surahNomor) &&
+        entry.surahNomor >= 1 &&
+        entry.surahNomor <= 114 &&
+        Number.isInteger(entry.ayahNomor) &&
+        entry.ayahNomor >= 1 &&
+        typeof entry.surahNama === 'string' &&
+        entry.surahNama.trim().length > 0
+    );
+}
+
 export function getLastRead() {
     try {
         const raw = localStorage.getItem(STORAGE_LAST_READ);
-        return raw ? JSON.parse(raw) : null;
+        if (!raw) return null;
+        const parsed = JSON.parse(raw);
+        return isValidAyahEntry(parsed) ? parsed : null;
     } catch {
         return null;
     }
 }
 
 export function setLastRead(entry) {
+    if (!isValidAyahEntry(entry)) return;
     try {
         localStorage.setItem(STORAGE_LAST_READ, JSON.stringify({
-            ...entry,
+            surahNomor: entry.surahNomor,
+            surahNama: entry.surahNama,
+            ayahNomor: entry.ayahNomor,
             savedAt: new Date().toISOString()
         }));
     } catch {
@@ -274,7 +298,7 @@ export function getBookmarks() {
     try {
         const raw = localStorage.getItem(STORAGE_BOOKMARKS);
         const parsed = raw ? JSON.parse(raw) : [];
-        return Array.isArray(parsed) ? parsed : [];
+        return Array.isArray(parsed) ? parsed.filter(isValidAyahEntry) : [];
     } catch {
         return [];
     }

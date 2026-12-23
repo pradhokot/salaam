@@ -17,13 +17,15 @@
         content="Baca surah Al-Qur'an lengkap dengan pengantar isi kandungan surah, terjemahan Kemenag RI, tafsir per ayat, tajwid berwarna, dan tanda waqaf.">
     <meta property="og:image" content="https://pradhokot.github.io/salaam/assets/og-image.jpeg">
     <link rel="icon" href="./assets/icon-salaam.ico" sizes="any">
-    <link rel="icon" type="image/png" href="./assets/icon-salaam.png">
-    <link rel="apple-touch-icon" href="./assets/icon-salaam.png">
+    <link rel="icon" type="image/png" href="./assets/logo-salaam.png">
+    <link rel="apple-touch-icon" href="./assets/logo-salaam.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"
+        integrity="sha384-XGjxtQfXaH2tnPFa9x+ruJTuLE3Aa6LhHSWRr1XeTyhezb4abCG4ccI5AkVDxqC+" crossorigin="anonymous">
     <link href="./assets/app.css" rel="stylesheet">
     <script>
         (function () {
@@ -136,11 +138,13 @@
                 <div class="card-body py-2 d-flex flex-wrap justify-content-between align-items-center gap-3">
                     <div class="btn-group" role="group" aria-label="Pilih mode baca">
                         <button id="mode-per-ayat" type="button" class="btn btn-sm btn-primary" aria-pressed="true">
-                            <i class="bi bi-list-ul me-1" aria-hidden="true"></i><span class="d-none d-sm-inline">Mode </span>Per Ayat
+                            <i class="bi bi-list-ul me-1" aria-hidden="true"></i><span class="d-none d-sm-inline">Mode
+                            </span>Per Ayat
                         </button>
                         <button id="mode-mushaf" type="button" class="btn btn-sm btn-outline-primary"
                             aria-pressed="false">
-                            <i class="bi bi-book me-1" aria-hidden="true"></i><span class="d-none d-sm-inline">Mode </span>Mushaf
+                            <i class="bi bi-book me-1" aria-hidden="true"></i><span class="d-none d-sm-inline">Mode
+                            </span>Mushaf
                         </button>
                         <button id="mode-terjemahan" type="button" class="btn btn-sm btn-outline-primary"
                             aria-pressed="false">
@@ -195,16 +199,19 @@
 
             <!-- Navigasi Surah -->
             <nav class="d-flex justify-content-between align-items-center gap-2 mt-4" aria-label="Navigasi antar surah">
-                <a id="prev-surah-link" href="#" class="btn border-0 shadow-none disabled" aria-disabled="true">
+                <a id="prev-surah-link" href="#" class="btn border-0 shadow-none disabled" aria-disabled="true"
+                    tabindex="-1">
                     <i class="bi bi-chevron-left" aria-hidden="true"></i>
                     <span class="d-md-none">Sebelumnya</span>
                     <span class="d-none d-md-inline">Surah Sebelumnya</span>
                 </a>
-                <a href="./index.html" class="btn border link-body-emphasis" aria-label="Daftar Surah" title="Daftar Surah">
+                <a href="./index.html" class="btn border link-body-emphasis" aria-label="Daftar Surah"
+                    title="Daftar Surah">
                     <i class="bi bi-list" aria-hidden="true"></i>
                     <span class="d-none d-md-inline">Daftar Surah</span>
                 </a>
-                <a id="next-surah-link" href="#" class="btn border-0 shadow-none disabled" aria-disabled="true">
+                <a id="next-surah-link" href="#" class="btn border-0 shadow-none disabled" aria-disabled="true"
+                    tabindex="-1">
                     <span class="d-md-none">Selanjutnya</span>
                     <span class="d-none d-md-inline">Surah Selanjutnya</span>
                     <i class="bi bi-chevron-right" aria-hidden="true"></i>
@@ -244,7 +251,7 @@
                 <p data-ayah-translation class="mb-3"></p>
 
                 <button data-tafsir-toggle type="button"
-                    class="btn btn-sm border link-body-emphasis link-opacity-25-hover" data-bs-toggle="collapse"
+                    class="btn btn-sm btn-outline-secondary" data-bs-toggle="collapse"
                     aria-expanded="false">
                     <i class="bi bi-book me-1" aria-hidden="true"></i>Lihat Tafsir
                 </button>
@@ -278,8 +285,8 @@
     </template>
 
     <!-- Offcanvas Detail Ayat untuk Mode Mushaf -->
-    <div class="offcanvas offcanvas-bottom h-auto" tabindex="-1" id="mushafDetailOffcanvas"
-        aria-labelledby="mushaf-detail-title" style="max-height: 82vh;">
+    <div class="offcanvas offcanvas-bottom h-auto mushaf-offcanvas" tabindex="-1" id="mushafDetailOffcanvas"
+        aria-labelledby="mushaf-detail-title">
         <div class="offcanvas-header border-bottom">
             <h2 id="mushaf-detail-title" class="offcanvas-title h6">Detail Ayat</h2>
             <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
@@ -290,10 +297,10 @@
             <p id="mushaf-detail-translation" class="fw-medium mb-3"></p>
 
             <div class="d-flex flex-wrap gap-2 mb-3">
-                <button id="mushaf-btn-last-read" type="button" class="btn btn-sm border-0 shadow-none">Tandai Terakhir
-                    Dibaca</button>
-                <button id="mushaf-btn-bookmark" type="button" class="btn btn-sm border-0 shadow-none">Bookmark
-                    Ayat</button>
+                <button id="mushaf-btn-last-read" type="button" class="btn btn-sm border-0 shadow-none"
+                    aria-pressed="false">Tandai Terakhir Dibaca</button>
+                <button id="mushaf-btn-bookmark" type="button" class="btn btn-sm border-0 shadow-none"
+                    aria-pressed="false">Bookmark Ayat</button>
             </div>
 
             <ul class="nav nav-tabs mb-3" role="tablist">
@@ -370,7 +377,9 @@
         </div>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
     <script type="module" src="./assets/surah.js"></script>
 </body>
 
