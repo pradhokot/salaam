@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Salaam — Baca &amp; Pahami Al-Qur'an</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="./assets/app.css" rel="stylesheet">
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('salaam_theme_v1');
+                var theme = (saved === 'dark' || saved === 'light')
+                    ? saved
+                    : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+                document.documentElement.setAttribute('data-bs-theme', theme);
+            } catch (e) { }
+        })();
+    </script>
+</head>
+
+<body class="bg-body-tertiary vstack min-vh-100">
+    <header id="site-header" class="site-header">
+        <nav class="navbar bg-body border-bottom" aria-label="Navigasi utama">
+            <div class="container flex-nowrap gap-2">
+                <a class="navbar-brand fw-semibold d-flex align-items-center gap-2 mb-0" href="./index.html">
+                    <i class="bi bi-book-half text-primary" aria-hidden="true"></i>
+                    <span>Salaam</span>
+                </a>
+                <div class="d-flex align-items-center gap-2">
+                    <span class="navbar-text small text-body-secondary d-none d-sm-inline">Al-Qur'an, Terjemahan &amp;
+                        Isi Kandungan</span>
+                    <button id="theme-toggle" type="button" class="btn btn-sm border-0 shadow-none"
+                        aria-label="Ganti tema gelap atau terang" aria-pressed="false" title="Ganti tema">
+                        <i class="bi bi-moon-stars-fill" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-4 flex-grow-1">
+        <div class="mb-4">
+            <h1 class="h3 mb-1">Daftar Surah Al-Qur'an</h1>
+            <p class="text-body-secondary mb-0">
+                Baca mushaf dengan panduan tajwid &amp; tanda waqaf, lengkap dengan pengantar isi kandungan surah, arti
+                per ayat, dan tafsir.
+            </p>
+        </div>
+
+        <div id="error-banner" class="alert alert-danger d-none" role="alert"></div>
+
+        <!-- Terakhir Dibaca -->
+        <section id="last-read-section"
+            class="alert alert-success d-none d-flex flex-wrap justify-content-between align-items-center gap-2"
+            aria-label="Terakhir dibaca">
+            <div>
+                <i class="bi bi-clock-history me-1" aria-hidden="true"></i>
+                <strong>Terakhir Dibaca:</strong>
+                <span id="last-read-text"></span>
+            </div>
+            <a id="last-read-link" href="./surah.html?nomor=1" class="btn btn-sm btn-success">
+                Lanjutkan Membaca
+            </a>
+        </section>
+
+        <!-- Bookmark -->
+        <section id="bookmarks-section" class="card mb-4 d-none" aria-labelledby="bookmarks-heading">
+            <div class="card-header d-flex align-items-center gap-2">
+                <i class="bi bi-bookmark-fill text-warning" aria-hidden="true"></i>
+                <h2 id="bookmarks-heading" class="h6 mb-0">Bookmark Ayat</h2>
+            </div>
+            <ul id="bookmarks-list" class="list-group list-group-flush"></ul>
+        </section>
+
+        <!-- Pencarian Surah -->
+        <section class="mb-3" aria-label="Filter daftar surah">
+            <label for="surah-search" class="form-label">Cari Surah</label>
+            <div class="input-group">
+                <span class="input-group-text"><i class="bi bi-search" aria-hidden="true"></i></span>
+                <input id="surah-search" type="search" class="form-control"
+                    placeholder="Ketik nama surah, arti, atau nomor (contoh: Al-Fatihah atau 1)...">
+            </div>
+            <div id="surah-count" class="form-text">Memuat daftar surah...</div>
+        </section>
+
+        <!-- Daftar Surah -->
+        <section aria-label="Daftar surah">
+            <div id="surah-list" class="row g-3"></div>
+        </section>
+    </main>
+
+    <footer class="border-top bg-body py-3 mt-5">
+        <div class="container small text-body-secondary">
+            Sumber data: Teks Utsmani Tajwid (Quran.com), Terjemahan &amp; Tafsir Tahlili (Kemenag RI via equran.id),
+            Pengantar &amp; Tafsir Ringkas (M. Quraish Shihab dkk. — Al-Muntakhab).
+        </div>
+    </footer>
+
+    <template id="surah-card-template">
+        <div class="col-12 col-md-6 col-lg-4">
+            <a data-surah-link href="./surah.html?nomor=1" class="card h-100 text-decoration-none text-body">
+                <div class="card-body d-flex justify-content-between align-items-center gap-3">
+                    <div class="d-flex align-items-center gap-3">
+                        <span data-surah-nomor class="badge text-bg-primary rounded-pill fs-6"></span>
+                        <div>
+                            <h2 data-surah-latin class="h6 mb-0"></h2>
+                            <div data-surah-arti class="small text-body-secondary"></div>
+                            <div data-surah-meta class="small text-body-secondary"></div>
+                        </div>
+                    </div>
+                    <div data-surah-arab class="arabic-surah-name text-primary-emphasis"></div>
+                </div>
+            </a>
+        </div>
+    </template>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="./assets/index.js"></script>
+</body>
+
+</html>

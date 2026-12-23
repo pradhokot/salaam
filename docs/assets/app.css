@@ -1,0 +1,192 @@
+/* Functional styles for Arabic typography, Tajweed/Waqaf tokens (light & dark), and auto-hide header */
+
+:root {
+    --tj-muted: #6c757d;
+    --tj-mad-normal: #0284c7;
+    --tj-mad-permissible: #2563eb;
+    --tj-mad-obligatory: #1d4ed8;
+    --tj-mad-necessary: #1e3a8a;
+    --tj-qalqalah: #dc2626;
+    --tj-ikhafa: #9333ea;
+    --tj-ikhafa-shafawi: #c026d3;
+    --tj-iqlab: #0891b2;
+    --tj-idgham-ghunnah: #059669;
+    --tj-idgham-wo: #15803d;
+    --tj-idgham-shafawi: #65a30d;
+    --tj-idgham-other: #4d7c0f;
+    --tj-ghunnah: #d97706;
+
+    --wq-lazim: #dc2626;       /* ۘ Waqaf Lazim: Harus berhenti (merah) */
+    --wq-mamnu: #ea580c;       /* ۙ Waqaf Mamnu': Dilarang berhenti */
+    --wq-waqfu-aula: #2563eb;  /* ۗ Al-Waqfu Aula */
+    --wq-waslu-aula: #059669;  /* ۖ Al-Waslu Aula */
+    --wq-jaiz: #7c3aed;        /* ۚ Waqaf Jaiz */
+    --wq-muanaqah: #b45309;    /* ۛ Mu'anaqah */
+    --wq-saktah: #475569;      /* ۜ Saktah */
+}
+
+[data-bs-theme="dark"] {
+    --tj-muted: #9ca3af;
+    --tj-mad-normal: #38bdf8;
+    --tj-mad-permissible: #60a5fa;
+    --tj-mad-obligatory: #818cf8;
+    --tj-mad-necessary: #93c5fd;
+    --tj-qalqalah: #f87171;
+    --tj-ikhafa: #c084fc;
+    --tj-ikhafa-shafawi: #e879f9;
+    --tj-iqlab: #22d3ee;
+    --tj-idgham-ghunnah: #34d399;
+    --tj-idgham-wo: #4ade80;
+    --tj-idgham-shafawi: #a3e635;
+    --tj-idgham-other: #84cc16;
+    --tj-ghunnah: #fbbf24;
+
+    --wq-lazim: #f87171;
+    --wq-mamnu: #fb923c;
+    --wq-waqfu-aula: #60a5fa;
+    --wq-waslu-aula: #34d399;
+    --wq-jaiz: #a78bfa;
+    --wq-muanaqah: #fbbf24;
+    --wq-saktah: #94a3b8;
+}
+
+/* Auto-hide sticky header (headroom) */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+    transition: transform 0.25s ease;
+    will-change: transform;
+}
+
+.site-header.is-hidden {
+    transform: translateY(-100%);
+}
+
+.site-header:focus-within {
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-header {
+        transition: none;
+    }
+}
+
+/* Collapse chevron indicator */
+.collapse-chevron {
+    display: inline-block;
+    transition: transform 0.2s ease;
+}
+
+[aria-expanded="false"] .collapse-chevron {
+    transform: rotate(180deg);
+}
+
+.arabic-text {
+    font-family: "Scheherazade New", "Amiri", "Traditional Arabic", serif;
+    direction: rtl;
+    unicode-bidi: isolate;
+    font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+    line-height: 2.35;
+    word-spacing: 0.12em;
+}
+
+.arabic-surah-name {
+    font-family: "Scheherazade New", "Amiri", "Traditional Arabic", serif;
+    direction: rtl;
+    font-size: 1.75rem;
+    line-height: 1.4;
+}
+
+.arabic-verse-end {
+    display: inline-block;
+    margin-inline: 0.25rem;
+    font-size: 0.78em;
+    color: var(--bs-secondary-color);
+    user-select: none;
+}
+
+/* Mushaf flowing view */
+.mushaf-flow {
+    text-align: justify;
+    text-align-last: center;
+}
+
+.mushaf-ayah {
+    cursor: pointer;
+    border-radius: 0.25rem;
+    padding-inline: 0.15rem;
+    transition: background-color 0.15s ease;
+}
+
+.mushaf-ayah:hover,
+.mushaf-ayah:focus-visible {
+    background-color: var(--bs-primary-bg-subtle);
+    outline: none;
+}
+
+.mushaf-ayah.is-active {
+    background-color: var(--bs-warning-bg-subtle);
+}
+
+/* Interactive Tajweed & Waqaf spans */
+.tajweed-on .tj,
+.tajweed-on .wq {
+    cursor: pointer;
+    border-radius: 0.15rem;
+}
+
+.tajweed-on .tj:hover,
+.tajweed-on .wq:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+/* Tajweed colors (scoped under .tajweed-on) */
+.tajweed-on .tj-ham_wasl,
+.tajweed-on .tj-slnt,
+.tajweed-on .tj-laam_shamsiyah { color: var(--tj-muted); }
+.tajweed-on .tj-madda_normal { color: var(--tj-mad-normal); }
+.tajweed-on .tj-madda_permissible { color: var(--tj-mad-permissible); }
+.tajweed-on .tj-madda_obligatory,
+.tajweed-on .tj-madda_obligatory_mottasel,
+.tajweed-on .tj-madda_obligatory_monfasel { color: var(--tj-mad-obligatory); }
+.tajweed-on .tj-madda_necessary { color: var(--tj-mad-necessary); }
+.tajweed-on .tj-qalqalah,
+.tajweed-on .tj-qalaqah { color: var(--tj-qalqalah); }
+.tajweed-on .tj-ikhafa { color: var(--tj-ikhafa); }
+.tajweed-on .tj-ikhafa_shafawi { color: var(--tj-ikhafa-shafawi); }
+.tajweed-on .tj-iqlab { color: var(--tj-iqlab); }
+.tajweed-on .tj-idgham_ghunnah { color: var(--tj-idgham-ghunnah); }
+.tajweed-on .tj-idgham_wo_ghunnah { color: var(--tj-idgham-wo); }
+.tajweed-on .tj-idgham_shafawi { color: var(--tj-idgham-shafawi); }
+.tajweed-on .tj-idgham_mutajanisayn,
+.tajweed-on .tj-idgham_mutaqaribayn { color: var(--tj-idgham-other); }
+.tajweed-on .tj-ghunnah { color: var(--tj-ghunnah); }
+
+/* Waqaf mark colors */
+.tajweed-on .wq {
+    font-weight: 700;
+    padding-inline: 0.12em;
+}
+.tajweed-on .wq-lazim { color: var(--wq-lazim); }
+.tajweed-on .wq-mamnu { color: var(--wq-mamnu); }
+.tajweed-on .wq-waqfu_aula { color: var(--wq-waqfu-aula); }
+.tajweed-on .wq-waslu_aula { color: var(--wq-waslu-aula); }
+.tajweed-on .wq-jaiz { color: var(--wq-jaiz); }
+.tajweed-on .wq-muanaqah { color: var(--wq-muanaqah); }
+.tajweed-on .wq-saktah { color: var(--wq-saktah); }
+
+.color-swatch {
+    display: inline-block;
+    width: 0.9rem;
+    height: 0.9rem;
+    border-radius: 50%;
+    vertical-align: middle;
+}
+
+.tafsir-body {
+    max-height: 22rem;
+    overflow-y: auto;
+}

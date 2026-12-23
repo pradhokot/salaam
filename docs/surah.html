@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Baca Surah — Salaam</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="./assets/app.css" rel="stylesheet">
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('salaam_theme_v1');
+                var theme = (saved === 'dark' || saved === 'light')
+                    ? saved
+                    : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+                document.documentElement.setAttribute('data-bs-theme', theme);
+            } catch (e) { }
+        })();
+    </script>
+</head>
+
+<body class="bg-body-tertiary tajweed-on vstack min-vh-100">
+    <header id="site-header" class="site-header">
+        <nav class="navbar bg-body border-bottom" aria-label="Navigasi surah">
+            <div class="container flex-nowrap gap-2">
+                <a class="btn btn-sm border-0 shadow-none flex-shrink-0" href="./index.html"
+                    aria-label="Kembali ke Daftar Surah" title="Daftar Surah">
+                    <i class="bi bi-arrow-left" aria-hidden="true"></i>
+                    <span class="d-none d-sm-inline ms-1">Daftar Surah</span>
+                </a>
+                <span id="nav-surah-title" class="navbar-text fw-semibold text-body text-truncate">Memuat...</span>
+                <div class="d-flex align-items-center gap-1 flex-shrink-0">
+                    <button type="button" class="btn btn-sm btn-info" data-bs-toggle="modal"
+                        data-bs-target="#legendModal" aria-label="Panduan Tajwid dan Waqaf"
+                        title="Panduan Tajwid &amp; Waqaf">
+                        <i class="bi bi-info-circle" aria-hidden="true"></i>
+                        <span class="d-none d-md-inline ms-1">Panduan Tajwid &amp; Waqaf</span>
+                    </button>
+                    <button id="theme-toggle" type="button" class="btn btn-sm border-0 shadow-none"
+                        aria-label="Ganti tema gelap atau terang" aria-pressed="false" title="Ganti tema">
+                        <i class="bi bi-moon-stars-fill" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-4 flex-grow-1">
+        <div id="loading-state" class="text-center py-5">
+            <div class="spinner-border text-primary" role="status">
+                <span class="visually-hidden">Memuat surah...</span>
+            </div>
+            <p class="mt-2 text-body-secondary">Memuat data surah...</p>
+        </div>
+
+        <div id="error-state" class="alert alert-danger d-none" role="alert"></div>
+
+        <div id="surah-content" class="d-none">
+            <!-- Header Surah -->
+            <section class="text-center mb-4">
+                <div id="surah-arab" class="arabic-surah-name display-6 mb-1"></div>
+                <h1 id="surah-title" class="h3 mb-1"></h1>
+                <p id="surah-subtitle" class="text-body-secondary mb-0"></p>
+            </section>
+
+            <!-- Pengantar & Isi Kandungan Surah (sebelum masuk ke Mushaf/Ayat) -->
+            <section class="card mb-4" aria-labelledby="kandungan-heading">
+                <div class="card-header d-flex justify-content-between align-items-center gap-2">
+                    <h2 id="kandungan-heading" class="h6 mb-0">
+                        <i class="bi bi-journal-text text-primary me-1" aria-hidden="true"></i>
+                        Pengantar &amp; Isi Kandungan Surah
+                    </h2>
+                    <button type="button" class="btn btn-sm border-0 shadow-none flex-shrink-0"
+                        data-bs-toggle="collapse" data-bs-target="#kandunganCollapse" aria-expanded="true"
+                        aria-controls="kandunganCollapse" aria-label="Tutup atau buka pengantar surah"
+                        title="Tutup / Buka">
+                        <i class="bi bi-chevron-up collapse-chevron" aria-hidden="true"></i>
+                        <span class="d-none d-sm-inline ms-1">Tutup / Buka</span>
+                    </button>
+                </div>
+                <div id="kandunganCollapse" class="collapse show">
+                    <div class="card-body">
+                        <ul class="nav nav-tabs mb-3" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button type="button" class="nav-link active" id="tab-intro-qs" data-bs-toggle="tab"
+                                    data-bs-target="#pane-intro-qs" role="tab" aria-controls="pane-intro-qs"
+                                    aria-selected="true">
+                                    <span class="d-md-none">Al-Muntakhab</span>
+                                    <span class="d-none d-md-inline">M. Quraish Shihab dkk. (Al-Muntakhab)</span>
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button type="button" class="nav-link" id="tab-intro-kemenag" data-bs-toggle="tab"
+                                    data-bs-target="#pane-intro-kemenag" role="tab" aria-controls="pane-intro-kemenag"
+                                    aria-selected="false">
+                                    <span class="d-md-none">Kemenag RI</span>
+                                    <span class="d-none d-md-inline">Ringkasan Kemenag RI</span>
+                                </button>
+                            </li>
+                        </ul>
+                        <div class="tab-content">
+                            <div id="pane-intro-qs" class="tab-pane fade show active" role="tabpanel"
+                                aria-labelledby="tab-intro-qs">
+                                <div id="intro-quraish"></div>
+                            </div>
+                            <div id="pane-intro-kemenag" class="tab-pane fade" role="tabpanel"
+                                aria-labelledby="tab-intro-kemenag">
+                                <div id="intro-kemenag"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Toolbar Mode Baca & Tajwid -->
+            <section class="card mb-3" aria-label="Pengaturan tampilan baca">
+                <div class="card-body py-2 d-flex flex-wrap justify-content-between align-items-center gap-3">
+                    <div class="btn-group" role="group" aria-label="Pilih mode baca">
+                        <button id="mode-per-ayat" type="button" class="btn btn-sm btn-primary" aria-pressed="true">
+                            <i class="bi bi-list-ul me-1" aria-hidden="true"></i>Mode Per Ayat
+                        </button>
+                        <button id="mode-mushaf" type="button" class="btn btn-sm btn-outline-primary"
+                            aria-pressed="false">
+                            <i class="bi bi-book me-1" aria-hidden="true"></i>Mode Mushaf
+                        </button>
+                    </div>
+
+                    <div class="form-check form-switch mb-0">
+                        <input id="toggle-tajweed" class="form-check-input" type="checkbox" role="switch" checked>
+                        <label class="form-check-label small" for="toggle-tajweed">
+                            Warna Tajwid &amp; Tanda Waqaf
+                        </label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Info Hukum Tajwid / Tanda Waqaf (muncul saat huruf/tanda diklik) -->
+            <div id="rule-info-banner"
+                class="alert alert-secondary border d-none d-flex justify-content-between align-items-start gap-2"
+                role="status" aria-live="polite">
+                <div>
+                    <div class="fw-semibold mb-1">
+                        <span id="rule-info-swatch" class="color-swatch me-1"></span>
+                        <span id="rule-info-title"></span>
+                    </div>
+                    <div id="rule-info-desc" class="small text-body-secondary"></div>
+                </div>
+                <button id="rule-info-close" type="button" class="btn-close"
+                    aria-label="Tutup keterangan hukum bacaan"></button>
+            </div>
+
+            <p class="small text-body-secondary mb-3">
+                <i class="bi bi-hand-index-thumb me-1" aria-hidden="true"></i>
+                Tips: Klik huruf berwarna tajwid atau tanda waqaf untuk melihat keterangan hukum bacaannya.
+            </p>
+
+            <!-- Basmalah (otomatis tampil untuk selain Al-Fatihah dan At-Taubah) -->
+            <div id="basmalah-block" class="arabic-text text-center my-3 d-none"></div>
+
+            <!-- Mode Per Ayat -->
+            <section id="per-ayat-view" class="vstack gap-3" aria-label="Daftar ayat"></section>
+
+            <!-- Mode Mushaf -->
+            <section id="mushaf-view" class="card d-none" aria-label="Tampilan mushaf">
+                <div class="card-body p-4">
+                    <p class="small text-body-secondary text-center mb-3">
+                        Klik ayat mana saja untuk membuka terjemahan, tafsir, dan bookmark.
+                    </p>
+                    <div id="mushaf-flow" class="arabic-text mushaf-flow"></div>
+                </div>
+            </section>
+
+            <!-- Navigasi Surah -->
+            <nav class="d-flex justify-content-between align-items-center gap-2 mt-4" aria-label="Navigasi antar surah">
+                <a id="prev-surah-link" href="#" class="btn border-0 shadow-none disabled" aria-disabled="true">
+                    <i class="bi bi-chevron-left"></i>
+                    <span class="d-md-none">Sebelumnya</span>
+                    <span class="d-none d-md-inline">Surah Sebelumnya</span>
+                </a>
+                <a href="./index.html" class="btn border link-body-emphasis">
+                    <i class="bi bi-list"></i>
+                    <span class="d-none d-md-inline">Daftar Surah</span>
+                </a>
+                <a id="next-surah-link" href="#" class="btn border-0 shadow-none disabled" aria-disabled="true">
+                    <span class="d-md-none">Selanjutnya</span>
+                    <span class="d-none d-md-inline">Surah Selanjutnya</span>
+                    <i class="bi bi-chevron-right"></i>
+                </a>
+            </nav>
+        </div>
+    </main>
+
+    <footer class="border-top bg-body py-3 mt-5">
+        <div class="container small text-body-secondary">
+            Sumber: Teks Utsmani Tajwid (Quran.com), Terjemahan &amp; Tafsir Tahlili (Kemenag RI via equran.id),
+            Pengantar &amp; Tafsir Ringkas (M. Quraish Shihab dkk. — Al-Muntakhab).
+        </div>
+    </footer>
+
+    <!-- Template Kartu Ayat (Mode Per Ayat) -->
+    <template id="ayah-card-template">
+        <article class="card">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center gap-2 mb-3">
+                    <span data-ayah-badge class="badge bg-body-secondary text-body border"></span>
+                    <div class="d-flex gap-2">
+                        <button type="button" class="btn btn-sm border-0 shadow-none" data-action="last-read"
+                            aria-pressed="false" aria-label="Tandai sebagai terakhir dibaca"
+                            title="Tandai sebagai terakhir dibaca">
+                            <i class="bi bi-check2-circle" aria-hidden="true"></i>
+                            <span class="d-none d-sm-inline ms-1">Terakhir Dibaca</span>
+                        </button>
+                        <button type="button" class="btn btn-sm border-0 shadow-none" data-action="bookmark"
+                            aria-pressed="false" aria-label="Simpan bookmark ayat" title="Bookmark ayat">
+                            <i class="bi bi-bookmark" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div data-ayah-arab class="arabic-text text-end mb-3"></div>
+                <p data-ayah-translation class="mb-3"></p>
+
+                <button data-tafsir-toggle type="button"
+                    class="btn btn-sm border link-body-emphasis link-opacity-25-hover" data-bs-toggle="collapse"
+                    aria-expanded="false">
+                    <i class="bi bi-book me-1" aria-hidden="true"></i>Lihat Tafsir
+                </button>
+
+                <div data-tafsir-collapse class="collapse mt-3">
+                    <div class="border rounded p-3 bg-body-tertiary">
+                        <ul class="nav nav-pills nav-sm mb-3" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button data-tab-qs type="button" class="nav-link active py-1 px-2 small"
+                                    data-bs-toggle="pill" role="tab" aria-selected="true">
+                                    <span class="d-md-none">Al-Muntakhab</span>
+                                    <span class="d-none d-md-inline">M. Quraish Shihab dkk. (Al-Muntakhab)</span>
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button data-tab-kemenag type="button" class="nav-link py-1 px-2 small"
+                                    data-bs-toggle="pill" role="tab" aria-selected="false">
+                                    <span class="d-md-none">Kemenag RI</span>
+                                    <span class="d-none d-md-inline">Tafsir Tahlili (Kemenag RI)</span>
+                                </button>
+                            </li>
+                        </ul>
+                        <div class="tab-content small">
+                            <div data-pane-qs class="tab-pane fade show active tafsir-body" role="tabpanel"></div>
+                            <div data-pane-kemenag class="tab-pane fade tafsir-body" role="tabpanel"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </template>
+
+    <!-- Offcanvas Detail Ayat untuk Mode Mushaf -->
+    <div class="offcanvas offcanvas-bottom h-auto" tabindex="-1" id="mushafDetailOffcanvas"
+        aria-labelledby="mushaf-detail-title" style="max-height: 82vh;">
+        <div class="offcanvas-header border-bottom">
+            <h2 id="mushaf-detail-title" class="offcanvas-title h6">Detail Ayat</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                aria-label="Tutup panel detail ayat"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div id="mushaf-detail-arab" class="arabic-text text-end mb-2"></div>
+            <p id="mushaf-detail-translation" class="fw-medium mb-3"></p>
+
+            <div class="d-flex flex-wrap gap-2 mb-3">
+                <button id="mushaf-btn-last-read" type="button" class="btn btn-sm border-0 shadow-none">Tandai Terakhir
+                    Dibaca</button>
+                <button id="mushaf-btn-bookmark" type="button" class="btn btn-sm border-0 shadow-none">Bookmark
+                    Ayat</button>
+            </div>
+
+            <ul class="nav nav-tabs mb-3" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button type="button" class="nav-link active" id="mushaf-tab-qs" data-bs-toggle="tab"
+                        data-bs-target="#mushaf-pane-qs" role="tab" aria-controls="mushaf-pane-qs" aria-selected="true">
+                        Tafsir Ringkas (M. Quraish Shihab dkk.)
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button type="button" class="nav-link" id="mushaf-tab-kemenag" data-bs-toggle="tab"
+                        data-bs-target="#mushaf-pane-kemenag" role="tab" aria-controls="mushaf-pane-kemenag"
+                        aria-selected="false">
+                        Tafsir Tahlili (Kemenag RI)
+                    </button>
+                </li>
+            </ul>
+            <div class="tab-content small">
+                <div id="mushaf-pane-qs" class="tab-pane fade show active tafsir-body" role="tabpanel"
+                    aria-labelledby="mushaf-tab-qs">
+                    <div id="mushaf-tafsir-qs"></div>
+                </div>
+                <div id="mushaf-pane-kemenag" class="tab-pane fade tafsir-body" role="tabpanel"
+                    aria-labelledby="mushaf-tab-kemenag">
+                    <div id="mushaf-tafsir-kemenag"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Panduan Warna Tajwid & Tanda Waqaf -->
+    <div class="modal fade" id="legendModal" tabindex="-1" aria-labelledby="legendModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 id="legendModalLabel" class="modal-title h5">Panduan Warna Tanda Waqaf &amp; Hukum Tajwid</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup panduan"></button>
+                </div>
+                <div class="modal-body">
+                    <h3 class="h6 mb-2">1. Tanda Waqaf</h3>
+                    <div class="table-responsive mb-4">
+                        <table class="table table-sm table-bordered align-middle mb-0">
+                            <thead>
+                                <tr>
+                                    <th class="text-center">Tanda</th>
+                                    <th>Nama Waqaf</th>
+                                    <th>Keterangan</th>
+                                </tr>
+                            </thead>
+                            <tbody id="waqaf-legend-body"></tbody>
+                        </table>
+                    </div>
+
+                    <h3 class="h6 mb-2">2. Hukum Bacaan Tajwid</h3>
+                    <div class="table-responsive">
+                        <table class="table table-sm table-bordered align-middle mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Hukum Tajwid</th>
+                                    <th class="text-end">Istilah Arab</th>
+                                    <th>Keterangan</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tajweed-legend-body"></tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="./assets/surah.js"></script>
+</body>
+
+</html>
