@@ -16,13 +16,20 @@
     --tj-idgham-other: #4d7c0f;
     --tj-ghunnah: #d97706;
 
-    --wq-lazim: #dc2626;       /* ۘ Waqaf Lazim: Harus berhenti (merah) */
-    --wq-mamnu: #ea580c;       /* ۙ Waqaf Mamnu': Dilarang berhenti */
-    --wq-waqfu-aula: #2563eb;  /* ۗ Al-Waqfu Aula */
-    --wq-waslu-aula: #059669;  /* ۖ Al-Waslu Aula */
-    --wq-jaiz: #7c3aed;        /* ۚ Waqaf Jaiz */
-    --wq-muanaqah: #b45309;    /* ۛ Mu'anaqah */
-    --wq-saktah: #475569;      /* ۜ Saktah */
+    --wq-lazim: #dc2626;
+    /* ۘ Waqaf Lazim: Harus berhenti (merah) */
+    --wq-mamnu: #ea580c;
+    /* ۙ Waqaf Mamnu': Dilarang berhenti */
+    --wq-waqfu-aula: #2563eb;
+    /* ۗ Al-Waqfu Aula */
+    --wq-waslu-aula: #059669;
+    /* ۖ Al-Waslu Aula */
+    --wq-jaiz: #7c3aed;
+    /* ۚ Waqaf Jaiz */
+    --wq-muanaqah: #b45309;
+    /* ۛ Mu'anaqah */
+    --wq-saktah: #475569;
+    /* ۜ Saktah */
 }
 
 [data-bs-theme="dark"] {
@@ -52,15 +59,22 @@
 
 /* Brand logo (keeps emerald logo readable on dark navbar) */
 .brand-logo {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-size: 1.5rem !important;
+    color: #0f4629;
+}
+
+.brand-logo img {
     display: block;
     height: 2.5rem;
     width: auto;
 }
 
 [data-bs-theme="dark"] .brand-logo {
-    background-color: rgba(255, 255, 255, 0.92);
-    padding: 0.2rem 0.35rem;
-    border-radius: 0.375rem;
+    /* color: #e6ab21; */
+    color: #ffffff;
 }
 
 /* Auto-hide sticky header (headroom) */
@@ -159,37 +173,99 @@
 /* Tajweed colors (scoped under .tajweed-on) */
 .tajweed-on .tj-ham_wasl,
 .tajweed-on .tj-slnt,
-.tajweed-on .tj-laam_shamsiyah { color: var(--tj-muted); }
-.tajweed-on .tj-madda_normal { color: var(--tj-mad-normal); }
-.tajweed-on .tj-madda_permissible { color: var(--tj-mad-permissible); }
+.tajweed-on .tj-laam_shamsiyah {
+    color: var(--tj-muted);
+}
+
+.tajweed-on .tj-madda_normal {
+    color: var(--tj-mad-normal);
+}
+
+.tajweed-on .tj-madda_permissible {
+    color: var(--tj-mad-permissible);
+}
+
 .tajweed-on .tj-madda_obligatory,
 .tajweed-on .tj-madda_obligatory_mottasel,
-.tajweed-on .tj-madda_obligatory_monfasel { color: var(--tj-mad-obligatory); }
-.tajweed-on .tj-madda_necessary { color: var(--tj-mad-necessary); }
+.tajweed-on .tj-madda_obligatory_monfasel {
+    color: var(--tj-mad-obligatory);
+}
+
+.tajweed-on .tj-madda_necessary {
+    color: var(--tj-mad-necessary);
+}
+
 .tajweed-on .tj-qalqalah,
-.tajweed-on .tj-qalaqah { color: var(--tj-qalqalah); }
-.tajweed-on .tj-ikhafa { color: var(--tj-ikhafa); }
-.tajweed-on .tj-ikhafa_shafawi { color: var(--tj-ikhafa-shafawi); }
-.tajweed-on .tj-iqlab { color: var(--tj-iqlab); }
-.tajweed-on .tj-idgham_ghunnah { color: var(--tj-idgham-ghunnah); }
-.tajweed-on .tj-idgham_wo_ghunnah { color: var(--tj-idgham-wo); }
-.tajweed-on .tj-idgham_shafawi { color: var(--tj-idgham-shafawi); }
+.tajweed-on .tj-qalaqah {
+    color: var(--tj-qalqalah);
+}
+
+.tajweed-on .tj-ikhafa {
+    color: var(--tj-ikhafa);
+}
+
+.tajweed-on .tj-ikhafa_shafawi {
+    color: var(--tj-ikhafa-shafawi);
+}
+
+.tajweed-on .tj-iqlab {
+    color: var(--tj-iqlab);
+}
+
+.tajweed-on .tj-idgham_ghunnah {
+    color: var(--tj-idgham-ghunnah);
+}
+
+.tajweed-on .tj-idgham_wo_ghunnah {
+    color: var(--tj-idgham-wo);
+}
+
+.tajweed-on .tj-idgham_shafawi {
+    color: var(--tj-idgham-shafawi);
+}
+
 .tajweed-on .tj-idgham_mutajanisayn,
-.tajweed-on .tj-idgham_mutaqaribayn { color: var(--tj-idgham-other); }
-.tajweed-on .tj-ghunnah { color: var(--tj-ghunnah); }
+.tajweed-on .tj-idgham_mutaqaribayn {
+    color: var(--tj-idgham-other);
+}
+
+.tajweed-on .tj-ghunnah {
+    color: var(--tj-ghunnah);
+}
 
 /* Waqaf mark colors */
 .tajweed-on .wq {
     font-weight: 700;
     padding-inline: 0.12em;
 }
-.tajweed-on .wq-lazim { color: var(--wq-lazim); }
-.tajweed-on .wq-mamnu { color: var(--wq-mamnu); }
-.tajweed-on .wq-waqfu_aula { color: var(--wq-waqfu-aula); }
-.tajweed-on .wq-waslu_aula { color: var(--wq-waslu-aula); }
-.tajweed-on .wq-jaiz { color: var(--wq-jaiz); }
-.tajweed-on .wq-muanaqah { color: var(--wq-muanaqah); }
-.tajweed-on .wq-saktah { color: var(--wq-saktah); }
+
+.tajweed-on .wq-lazim {
+    color: var(--wq-lazim);
+}
+
+.tajweed-on .wq-mamnu {
+    color: var(--wq-mamnu);
+}
+
+.tajweed-on .wq-waqfu_aula {
+    color: var(--wq-waqfu-aula);
+}
+
+.tajweed-on .wq-waslu_aula {
+    color: var(--wq-waslu-aula);
+}
+
+.tajweed-on .wq-jaiz {
+    color: var(--wq-jaiz);
+}
+
+.tajweed-on .wq-muanaqah {
+    color: var(--wq-muanaqah);
+}
+
+.tajweed-on .wq-saktah {
+    color: var(--wq-saktah);
+}
 
 .color-swatch {
     display: inline-block;
