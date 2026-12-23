@@ -70,6 +70,208 @@ let currentSurah = null;
 let activeMushafAyah = null;
 let offcanvasInstance = null;
 
+const ABBREV_REGEX = /\b(?:saw|swt|a|s|r|qs|hr|dkk|dst|hlm|no|dr|prof|kh|b|m|h)\.$/i;
+
+function splitIntoReadableParagraphs(text) {
+    const trimmed = text.trim();
+    if (trimmed.length <= 420) return [trimmed];
+
+    // Split into sentences while avoiding breaks after common Indonesian/Islamic abbreviations
+    const sentences = [];
+    let current = '';
+    const tokens = trimmed.split(/(\s+)/);
+
+    for (let i = 0; i < tokens.length; i++) {
+        const tok = tokens[i];
+        current += tok;
+
+        if (!/^\s+$/.test(tok) && /[.!?]["”')\]]*$/.test(tok)) {
+            const nextWord = tokens[i + 2] || '';
+            const startsUpper = /^[A-ZÁÀÂÄÉÈÊËÍÌÎÏÓÒÔÖÚÙÛÜ"“'(]/.test(nextWord);
+            if (startsUpper && !ABBREV_REGEX.test(tok)) {
+                sentences.push(current.trim());
+                current = '';
+                i++; // skip following whitespace token
+            }
+        }
+    }
+    if (current.trim()) {
+        sentences.push(current.trim());
+    }
+
+    if (sentences.length <= 3) return [trimmed];
+
+    const groups = [];
+    let buf = [];
+    let bufLen = 0;
+
+    for (let i = 0; i < sentences.length; i++) {
+        buf.push(sentences[i]);
+        bufLen += sentences[i].length;
+        const remaining = sentences.length - 1 - i;
+
+        if ((buf.length >= 3 || (buf.length >= 2 && bufLen >= 380)) && remaining >= 2) {
+            groups.push(buf.join(' '));
+            buf = [];
+            bufLen = 0;
+        }
+    }
+    if (buf.length > 0) {
+        groups.push(buf.join(' '));
+    }
+
+    return groups;
+}
+
+function extractInlineList(block) {
+    // 1. Sequential alphabetic list after colon: ": a. ... b. ... c. ..."
+    const alphaStart = block.search(/:\s+a\.\s+(?!s\.)/u);
+    if (alphaStart !== -1 && /(?:^|[\s.;])b\.\s+/u.test(block.slice(alphaStart))) {
+        const lead = block.slice(0, alphaStart + 1).trim();
+        const rest = block.slice(alphaStart + 1).trim();
+        const items = [];
+        let cursor = 0;
+        let code = 97; // 'a'
+
+        while (code <= 122) {
+            const ch = String.fromCharCode(code);
+            const nextCh = String.fromCharCode(code + 1);
+            const curRe = new RegExp(`(?:^|[\\s.;])${ch}\\.\\s+(?!s\\.)`, 'u');
+            const curMatch = curRe.exec(rest.slice(cursor));
+            if (!curMatch) break;
+
+            const itemStart = cursor + curMatch.index + curMatch[0].length;
+            let itemEnd = rest.length;
+
+            if (code < 122) {
+                const nextRe = new RegExp(`(?:[\\s.;])${nextCh}\\.\\s+(?!s\\.)`, 'u');
+                const nextMatch = nextRe.exec(rest.slice(itemStart));
+                if (nextMatch) {
+                    itemEnd = itemStart + nextMatch.index + 1;
+                }
+            }
+
+            const itemText = rest.slice(itemStart, itemEnd).trim();
+            if (itemText) items.push(itemText);
+            if (itemEnd === rest.length) break;
+            cursor = itemEnd - 1;
+            code++;
+        }
+
+        if (items.length >= 2) {
+            return { lead, listType: 'a', items };
+        }
+    }
+
+    // 2. Sequential numbered list after colon: ": 1) ... 2) ... 3) ..."
+    const numStart = block.search(/:\s+1\)\s+/u);
+    if (numStart !== -1 && /\s2\)\s+/u.test(block.slice(numStart))) {
+        const lead = block.slice(0, numStart + 1).trim();
+        const rest = block.slice(numStart + 1).trim();
+        const items = [];
+        let cursor = 0;
+        let num = 1;
+
+        while (num <= 30) {
+            const curRe = new RegExp(`(?:^|\\s)${num}\\)\\s+`, 'u');
+            const curMatch = curRe.exec(rest.slice(cursor));
+            if (!curMatch) break;
+
+            const itemStart = cursor + curMatch.index + curMatch[0].length;
+            const nextRe = new RegExp(`\\s${num + 1}\\)\\s+`, 'u');
+            const nextMatch = nextRe.exec(rest.slice(itemStart));
+            const itemEnd = nextMatch ? itemStart + nextMatch.index : rest.length;
+
+            const itemText = rest.slice(itemStart, itemEnd).trim();
+            if (itemText) items.push(itemText);
+            if (!nextMatch) break;
+            cursor = itemEnd;
+            num++;
+        }
+
+        if (items.length >= 2) {
+            return { lead, listType: '1', items };
+        }
+    }
+
+    // 3. Indonesian ordinal list after colon: ": Pertama: ... Kedua: ... Ketiga: ..."
+    const ordStart = block.search(/:\s+Pertama:\s+/u);
+    if (ordStart !== -1 && /\sKedua:\s+/u.test(block.slice(ordStart))) {
+        const lead = block.slice(0, ordStart + 1).trim();
+        const rest = block.slice(ordStart + 1).trim();
+        const ordinals = ['Pertama', 'Kedua', 'Ketiga', 'Keempat', 'Kelima', 'Keenam'];
+        const items = [];
+
+        for (let i = 0; i < ordinals.length; i++) {
+            const curRe = new RegExp(`(?:^|\\s)${ordinals[i]}:\\s+`, 'u');
+            const curMatch = curRe.exec(rest);
+            if (!curMatch) break;
+            const itemStart = curMatch.index + curMatch[0].length;
+
+            let itemEnd = rest.length;
+            if (i + 1 < ordinals.length) {
+                const nextRe = new RegExp(`\\s${ordinals[i + 1]}:\\s+`, 'u');
+                const nextMatch = nextRe.exec(rest.slice(itemStart));
+                if (nextMatch) itemEnd = itemStart + nextMatch.index;
+            }
+
+            const itemText = rest.slice(itemStart, itemEnd).trim();
+            if (itemText) items.push(itemText);
+        }
+
+        if (items.length >= 2) {
+            return { lead, listType: '1', items };
+        }
+    }
+
+    return null;
+}
+
+function renderFormattedIntro(container, text) {
+    container.replaceChildren();
+    const cleaned = (text || '').trim();
+    if (!cleaned) {
+        const p = document.createElement('p');
+        p.className = 'text-body-secondary mb-0';
+        p.textContent = 'Data belum tersedia.';
+        container.appendChild(p);
+        return;
+    }
+
+    const rawBlocks = cleaned.split(/\n\n+/);
+    for (const rawBlock of rawBlocks) {
+        const block = rawBlock.trim();
+        if (!block) continue;
+
+        const parsedList = extractInlineList(block);
+        if (parsedList) {
+            for (const para of splitIntoReadableParagraphs(parsedList.lead)) {
+                const p = document.createElement('p');
+                p.textContent = para;
+                container.appendChild(p);
+            }
+
+            const ol = document.createElement('ol');
+            ol.className = 'intro-list';
+            if (parsedList.listType !== '1') {
+                ol.type = parsedList.listType;
+            }
+            for (const item of parsedList.items) {
+                const li = document.createElement('li');
+                li.textContent = item;
+                ol.appendChild(li);
+            }
+            container.appendChild(ol);
+        } else {
+            for (const para of splitIntoReadableParagraphs(block)) {
+                const p = document.createElement('p');
+                p.textContent = para;
+                container.appendChild(p);
+            }
+        }
+    }
+}
+
 function appendParagraphs(container, text) {
     container.replaceChildren();
     const cleaned = (text || '').trim();
@@ -564,8 +766,8 @@ async function init() {
         surahArabEl.textContent = currentSurah.nama_arab;
         surahSubtitleEl.textContent = `${currentSurah.arti} • ${currentSurah.tempat_turun} • ${currentSurah.jumlah_ayat} Ayat`;
 
-        appendParagraphs(introQuraishEl, currentSurah.pengantar_quraish_shihab);
-        appendParagraphs(introKemenagEl, currentSurah.ringkasan_kemenag);
+        renderFormattedIntro(introQuraishEl, currentSurah.pengantar_quraish_shihab);
+        renderFormattedIntro(introKemenagEl, currentSurah.ringkasan_kemenag);
 
         // If Al-Muntakhab intro is not present (e.g. Surah 4 & 14), default to Kemenag RI summary tab
         if (!(currentSurah.pengantar_quraish_shihab || '').trim()) {

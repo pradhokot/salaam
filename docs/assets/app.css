@@ -422,3 +422,34 @@ article[data-ayah-nomor],
     max-height: 22rem;
     overflow-y: auto;
 }
+
+/* Readable typography & list formatting for Surah Introduction */
+.intro-content {
+    line-height: 1.75;
+}
+
+.intro-content p {
+    margin-bottom: 0.85rem;
+}
+
+.intro-content p:last-child {
+    margin-bottom: 0;
+}
+
+.intro-list {
+    padding-left: 1.35rem;
+    margin-bottom: 0.5rem;
+}
+
+.intro-list:last-child {
+    margin-bottom: 0;
+}
+
+.intro-list li {
+    margin-bottom: 0.5rem;
+    padding-left: 0.25rem;
+}
+
+.intro-list li:last-child {
+    margin-bottom: 0;
+}
