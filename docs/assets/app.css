@@ -1,6 +1,33 @@
-/* Functional styles for Arabic typography, Tajweed/Waqaf tokens (light & dark), and auto-hide header */
+/* Warm Mushaf Paper (Light) & Deep Night Reading (Dark) theme tokens + Tajweed/Waqaf colors */
 
-:root {
+:root,
+[data-bs-theme="light"] {
+    /* Bootstrap 5.3 Warm Mushaf Paper palette */
+    --bs-body-bg: #fcfaf5;
+    --bs-body-bg-rgb: 252, 250, 245;
+    --bs-body-color: #232925;
+    --bs-body-color-rgb: 35, 41, 37;
+    --bs-secondary-color: #5b635d;
+    --bs-secondary-color-rgb: 91, 99, 93;
+    --bs-secondary-bg: #ede8dc;
+    --bs-secondary-bg-rgb: 237, 232, 220;
+    --bs-tertiary-bg: #f4f1ea;
+    --bs-tertiary-bg-rgb: 244, 241, 234;
+    --bs-border-color: #e4ddd0;
+    --bs-border-color-translucent: rgba(35, 41, 37, 0.12);
+
+    /* Salaam Emerald primary accent */
+    --bs-primary: #0f5132;
+    --bs-primary-rgb: 15, 81, 50;
+    --bs-primary-text-emphasis: #0a3622;
+    --bs-primary-bg-subtle: #e3efe8;
+    --bs-primary-border-subtle: #b7d7c5;
+    --bs-link-color: #0f5132;
+    --bs-link-color-rgb: 15, 81, 50;
+    --bs-link-hover-color: #0a3622;
+    --bs-link-hover-color-rgb: 10, 54, 34;
+
+    /* Tajweed & Waqaf colors (Light) */
     --tj-muted: #6c757d;
     --tj-mad-normal: #0284c7;
     --tj-mad-permissible: #2563eb;
@@ -33,6 +60,32 @@
 }
 
 [data-bs-theme="dark"] {
+    /* Bootstrap 5.3 Deep Night Reading palette */
+    --bs-body-bg: #1a201d;
+    --bs-body-bg-rgb: 26, 32, 29;
+    --bs-body-color: #e6e2d8;
+    --bs-body-color-rgb: 230, 226, 216;
+    --bs-secondary-color: #a3aba5;
+    --bs-secondary-color-rgb: 163, 171, 165;
+    --bs-secondary-bg: #232b27;
+    --bs-secondary-bg-rgb: 35, 43, 39;
+    --bs-tertiary-bg: #121614;
+    --bs-tertiary-bg-rgb: 18, 22, 20;
+    --bs-border-color: #2b342f;
+    --bs-border-color-translucent: rgba(230, 226, 216, 0.12);
+
+    /* Salaam Emerald primary accent (Dark) */
+    --bs-primary: #2ea06b;
+    --bs-primary-rgb: 46, 160, 107;
+    --bs-primary-text-emphasis: #75d4a5;
+    --bs-primary-bg-subtle: #142c21;
+    --bs-primary-border-subtle: #1f4c38;
+    --bs-link-color: #66cfa0;
+    --bs-link-color-rgb: 102, 207, 160;
+    --bs-link-hover-color: #8ee0ba;
+    --bs-link-hover-color-rgb: 142, 224, 186;
+
+    /* Tajweed & Waqaf colors (Dark) */
     --tj-muted: #9ca3af;
     --tj-mad-normal: #38bdf8;
     --tj-mad-permissible: #60a5fa;
@@ -55,6 +108,63 @@
     --wq-jaiz: #a78bfa;
     --wq-muanaqah: #fbbf24;
     --wq-saktah: #94a3b8;
+}
+
+/* Align Bootstrap primary component variables with Salaam Emerald */
+.btn-primary {
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: var(--bs-primary);
+    --bs-btn-border-color: var(--bs-primary);
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: #0c4128;
+    --bs-btn-hover-border-color: #0b3a24;
+    --bs-btn-active-color: #ffffff;
+    --bs-btn-active-bg: #0a3622;
+    --bs-btn-active-border-color: #09301e;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--bs-primary);
+    --bs-btn-border-color: var(--bs-primary);
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: var(--bs-primary);
+    --bs-btn-hover-border-color: var(--bs-primary);
+    --bs-btn-active-color: #ffffff;
+    --bs-btn-active-bg: var(--bs-primary);
+    --bs-btn-active-border-color: var(--bs-primary);
+}
+
+[data-bs-theme="dark"] .btn-primary {
+    --bs-btn-color: #091d13;
+    --bs-btn-hover-color: #091d13;
+    --bs-btn-hover-bg: #3cb37c;
+    --bs-btn-hover-border-color: #3cb37c;
+    --bs-btn-active-color: #091d13;
+    --bs-btn-active-bg: #26895b;
+    --bs-btn-active-border-color: #26895b;
+}
+
+[data-bs-theme="dark"] .btn-outline-primary {
+    --bs-btn-hover-color: #091d13;
+    --bs-btn-active-color: #091d13;
+}
+
+.nav-pills {
+    --bs-nav-pills-link-active-bg: var(--bs-primary);
+}
+
+[data-bs-theme="dark"] .nav-pills {
+    --bs-nav-pills-link-active-color: #091d13;
+}
+
+.form-check-input:checked {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+}
+
+.card {
+    --bs-card-bg: var(--bs-body-bg);
+    --bs-card-cap-bg: rgba(var(--bs-body-color-rgb), 0.025);
 }
 
 /* Brand logo (keeps emerald mark crisp on both light and dark navbars) */
@@ -94,6 +204,11 @@
 
 article[data-ayah-nomor] {
     scroll-margin-top: 4.5rem;
+}
+
+/* Translation-only mode: reuse Per-Ayat cards while hiding Arabic mushaf text */
+.hide-arabic [data-ayah-arab] {
+    display: none;
 }
 
 /* Auto-hide sticky header (headroom) */

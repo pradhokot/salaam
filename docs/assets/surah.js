@@ -34,7 +34,10 @@ const mushafFlowEl = document.getElementById('mushaf-flow');
 
 const modePerAyatBtn = document.getElementById('mode-per-ayat');
 const modeMushafBtn = document.getElementById('mode-mushaf');
+const modeTerjemahanBtn = document.getElementById('mode-terjemahan');
+const tajweedSwitchWrapEl = document.getElementById('tajweed-switch-wrap');
 const tajweedSwitchEl = document.getElementById('toggle-tajweed');
+const tajweedTipEl = document.getElementById('tajweed-tip');
 
 const ruleBannerEl = document.getElementById('rule-info-banner');
 const ruleSwatchEl = document.getElementById('rule-info-swatch');
@@ -286,17 +289,33 @@ function openMushafDetail(ayahNomor) {
 }
 
 function setReadingMode(mode) {
+    const isPerAyat = mode === 'per-ayat';
     const isMushaf = mode === 'mushaf';
+    const isTerjemahan = mode === 'terjemahan';
+
     perAyatViewEl.classList.toggle('d-none', isMushaf);
+    perAyatViewEl.classList.toggle('hide-arabic', isTerjemahan);
     mushafViewEl.classList.toggle('d-none', !isMushaf);
 
-    modePerAyatBtn.classList.toggle('btn-primary', !isMushaf);
-    modePerAyatBtn.classList.toggle('btn-outline-primary', isMushaf);
-    modePerAyatBtn.setAttribute('aria-pressed', String(!isMushaf));
+    const showBasmalah = !isTerjemahan && currentSurah && currentSurah.nomor !== 1 && currentSurah.nomor !== 9;
+    basmalahEl.classList.toggle('d-none', !showBasmalah);
 
-    modeMushafBtn.classList.toggle('btn-primary', isMushaf);
-    modeMushafBtn.classList.toggle('btn-outline-primary', !isMushaf);
-    modeMushafBtn.setAttribute('aria-pressed', String(isMushaf));
+    tajweedSwitchWrapEl.classList.toggle('d-none', isTerjemahan);
+    tajweedTipEl.classList.toggle('d-none', isTerjemahan);
+    if (isTerjemahan) {
+        ruleBannerEl.classList.add('d-none');
+    }
+
+    const modeButtons = [
+        [modePerAyatBtn, isPerAyat],
+        [modeMushafBtn, isMushaf],
+        [modeTerjemahanBtn, isTerjemahan]
+    ];
+    for (const [btn, active] of modeButtons) {
+        btn.classList.toggle('btn-primary', active);
+        btn.classList.toggle('btn-outline-primary', !active);
+        btn.setAttribute('aria-pressed', String(active));
+    }
 }
 
 function handleTajweedOrWaqafClick(target) {
@@ -401,6 +420,7 @@ offcanvasLastReadBtn.addEventListener('click', () => {
 
 modePerAyatBtn.addEventListener('click', () => setReadingMode('per-ayat'));
 modeMushafBtn.addEventListener('click', () => setReadingMode('mushaf'));
+modeTerjemahanBtn.addEventListener('click', () => setReadingMode('terjemahan'));
 
 tajweedSwitchEl.addEventListener('change', () => {
     const enabled = tajweedSwitchEl.checked;
