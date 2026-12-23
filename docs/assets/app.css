@@ -57,24 +57,43 @@
     --wq-saktah: #94a3b8;
 }
 
-/* Brand logo (keeps emerald logo readable on dark navbar) */
-.brand-logo {
+/* Brand logo (keeps emerald mark crisp on both light and dark navbars) */
+.navbar-brand.brand-logo {
     display: flex;
     align-items: center;
-    gap: .5rem;
-    font-size: 1.5rem !important;
+    gap: 0.5rem;
+    font-size: 1.5rem;
     color: #0f4629;
 }
 
-.brand-logo img {
+.navbar-brand.brand-logo img {
     display: block;
-    height: 2.5rem;
+    height: 2.25rem;
     width: auto;
 }
 
-[data-bs-theme="dark"] .brand-logo {
-    /* color: #e6ab21; */
+[data-bs-theme="dark"] .navbar-brand.brand-logo {
     color: #ffffff;
+}
+
+[data-bs-theme="dark"] .navbar-brand.brand-logo img {
+    filter: drop-shadow(0 0 1px rgba(255, 255, 255, 0.75));
+}
+
+/* Floating Tajweed/Waqaf explanation banner (stays visible on deep scroll & above Offcanvas) */
+.rule-info-toast {
+    position: fixed;
+    left: 50%;
+    bottom: 1rem;
+    transform: translateX(-50%);
+    width: min(calc(100% - 1.5rem), 36rem);
+    z-index: 1090;
+    background-color: var(--bs-body-bg);
+    color: var(--bs-body-color);
+}
+
+article[data-ayah-nomor] {
+    scroll-margin-top: 4.5rem;
 }
 
 /* Auto-hide sticky header (headroom) */

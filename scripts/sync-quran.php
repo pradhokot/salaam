@@ -162,24 +162,27 @@ function fetchJson(string $url): array
     $context = stream_context_create([
         'http' => [
             'method' => 'GET',
-            'timeout' => 20,
+            'timeout' => 25,
             'header' => "User-Agent: Salaam-Quran-Sync/1.0\r\nAccept: application/json\r\n",
         ],
     ]);
 
-    $body = @file_get_contents($url, false, $context);
-    if ($body === false) {
-        fwrite(STDERR, "HTTP fetch failed: {$url}\n");
-        exit(1);
+    $maxAttempts = 3;
+    for ($attempt = 1; $attempt <= $maxAttempts; $attempt++) {
+        $body = @file_get_contents($url, false, $context);
+        if ($body !== false) {
+            $decoded = json_decode($body, true);
+            if (is_array($decoded)) {
+                return $decoded;
+            }
+        }
+        if ($attempt < $maxAttempts) {
+            usleep(400000 * $attempt);
+        }
     }
 
-    $decoded = json_decode($body, true);
-    if (!is_array($decoded)) {
-        fwrite(STDERR, "JSON decode failed: {$url}\n");
-        exit(1);
-    }
-
-    return $decoded;
+    fwrite(STDERR, "HTTP/JSON fetch failed after {$maxAttempts} attempts: {$url}\n");
+    exit(1);
 }
 
 function cleanHtmlToText(string $html): string

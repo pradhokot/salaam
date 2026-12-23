@@ -153,9 +153,9 @@
                 </div>
             </section>
 
-            <!-- Info Hukum Tajwid / Tanda Waqaf (muncul saat huruf/tanda diklik) -->
+            <!-- Info Hukum Tajwid / Tanda Waqaf (mengambang di bawah layar saat huruf/tanda diklik) -->
             <div id="rule-info-banner"
-                class="alert alert-secondary border d-none d-flex justify-content-between align-items-start gap-2"
+                class="rule-info-toast alert alert-secondary border shadow d-none d-flex justify-content-between align-items-start gap-2 mb-0"
                 role="status" aria-live="polite">
                 <div>
                     <div class="fw-semibold mb-1">
@@ -192,18 +192,18 @@
             <!-- Navigasi Surah -->
             <nav class="d-flex justify-content-between align-items-center gap-2 mt-4" aria-label="Navigasi antar surah">
                 <a id="prev-surah-link" href="#" class="btn border-0 shadow-none disabled" aria-disabled="true">
-                    <i class="bi bi-chevron-left"></i>
+                    <i class="bi bi-chevron-left" aria-hidden="true"></i>
                     <span class="d-md-none">Sebelumnya</span>
                     <span class="d-none d-md-inline">Surah Sebelumnya</span>
                 </a>
-                <a href="./index.html" class="btn border link-body-emphasis">
-                    <i class="bi bi-list"></i>
+                <a href="./index.html" class="btn border link-body-emphasis" aria-label="Daftar Surah" title="Daftar Surah">
+                    <i class="bi bi-list" aria-hidden="true"></i>
                     <span class="d-none d-md-inline">Daftar Surah</span>
                 </a>
                 <a id="next-surah-link" href="#" class="btn border-0 shadow-none disabled" aria-disabled="true">
                     <span class="d-md-none">Selanjutnya</span>
                     <span class="d-none d-md-inline">Surah Selanjutnya</span>
-                    <i class="bi bi-chevron-right"></i>
+                    <i class="bi bi-chevron-right" aria-hidden="true"></i>
                 </a>
             </nav>
         </div>
@@ -247,7 +247,7 @@
 
                 <div data-tafsir-collapse class="collapse mt-3">
                     <div class="border rounded p-3 bg-body-tertiary">
-                        <ul class="nav nav-pills nav-sm mb-3" role="tablist">
+                        <ul class="nav nav-pills mb-3" role="tablist">
                             <li class="nav-item" role="presentation">
                                 <button data-tab-qs type="button" class="nav-link active py-1 px-2 small"
                                     data-bs-toggle="pill" role="tab" aria-selected="true">
@@ -296,14 +296,16 @@
                 <li class="nav-item" role="presentation">
                     <button type="button" class="nav-link active" id="mushaf-tab-qs" data-bs-toggle="tab"
                         data-bs-target="#mushaf-pane-qs" role="tab" aria-controls="mushaf-pane-qs" aria-selected="true">
-                        Tafsir Ringkas (M. Quraish Shihab dkk.)
+                        <span class="d-md-none">Al-Muntakhab</span>
+                        <span class="d-none d-md-inline">Tafsir Ringkas (M. Quraish Shihab dkk.)</span>
                     </button>
                 </li>
                 <li class="nav-item" role="presentation">
                     <button type="button" class="nav-link" id="mushaf-tab-kemenag" data-bs-toggle="tab"
                         data-bs-target="#mushaf-pane-kemenag" role="tab" aria-controls="mushaf-pane-kemenag"
                         aria-selected="false">
-                        Tafsir Tahlili (Kemenag RI)
+                        <span class="d-md-none">Kemenag RI</span>
+                        <span class="d-none d-md-inline">Tafsir Tahlili (Kemenag RI)</span>
                     </button>
                 </li>
             </ul>

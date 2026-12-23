@@ -55,7 +55,10 @@ function renderBookmarks() {
         removeBtn.dataset.removeSurah = String(item.surahNomor);
         removeBtn.dataset.removeAyah = String(item.ayahNomor);
         removeBtn.setAttribute('aria-label', `Hapus bookmark QS. ${item.surahNama} ayat ${item.ayahNomor}`);
-        removeBtn.innerHTML = '<i class="bi bi-trash" aria-hidden="true"></i>';
+        const trashIcon = document.createElement('i');
+        trashIcon.className = 'bi bi-trash';
+        trashIcon.setAttribute('aria-hidden', 'true');
+        removeBtn.appendChild(trashIcon);
 
         li.append(link, removeBtn);
         bookmarksListEl.appendChild(li);
