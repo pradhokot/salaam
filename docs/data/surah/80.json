@@ -1,0 +1,348 @@
+{
+    "nomor": 80,
+    "nama_arab": "عبس",
+    "nama_latin": "'Abasa",
+    "arti": "Bermuka Masam",
+    "jumlah_ayat": 42,
+    "tempat_turun": "Mekah",
+    "pengantar_quraish_shihab": "Surat 'Abasa dimulai dengan sebuah kritikan terhadap Nabi Muhammad saw. saat dirinya berpaling dari seorang sahabat tunanetra, bernama Ibn Umm Maktûm, yang sangat berharap mendapatkan ilmu dan petunjuk dari Nabi. Saat itu, Rasulullah sedang sibuk menerima tamu dari kalangan pembesar Quraisy dengan harapan mereka akan memberikan respon yang baik atas ajakan dan dakwah beliau. Diharapkan, melalui para pemuka kaum itu, akan semakin bertambah kalangan yang akan memeluk agama Islam. Ayat-ayat berikutnya mengingatkan manusia akan nikmat-nikmat Tuhan yang diberikan kepada mereka semenjak lahir hingga ajal tiba. Sedang bagian akhir surat 'Abasa ini membicarakan tentang peristiwa hari kiamat. Ditegaskan dalam beberapa ayat bahwa manusia, kelak, hanya terpilah menjadi dua golongan saja. Pertama, orang-orang beriman yang bersukacita dan, kedua, orang-orang kafir pembuat kejahatan.",
+    "ringkasan_kemenag": "Surat 'Abasa terdiri atas 42 ayat, termasuk golongan surat-surat Makkiyah, diturunkan sesudah surat An Najm. Dinamai 'Abasa diambil dari perkataan 'Abasa yang terdapat pada ayat pertama surat ini.\n\n Menurut riwayat, pada suatu ketika Rasulullah s.a.w. menerima dan berbicara dengan pemuka-pemuka Quraisy yang beliau harapkan agar mereka masuk Islam. Dalam pada itu datanglah Ibnu Ummi Maktum, seorang sahabat yang buta yang mengharap agar Rasulullah s.a.w. membacakan kepadanya ayat- ayat Al Quran yang telah diturunkan Allah. tetapi Rasulullah s.a.w. bermuka masam dan memalingkan muka dari Ibnu Ummi Maktum yang buta itu, lalu Allah menurunkan surat ini sebagai teguran atas sikap Rasulullah terhadap ibnu Ummi Maktum itu.",
+    "ayat": [
+        {
+            "nomor": 1,
+            "arab_tajweed": "عَبَسَ وَتَوَلَّىٰٓ",
+            "arab_kemenag": "عَبَسَ وَتَوَلّٰىٓۙ",
+            "terjemahan_kemenag": "Dia (Nabi Muhammad) berwajah masam dan berpaling",
+            "tafsir_quraish_shihab": "Roman muka Nabi Muhammad telah berubah dan menampakkan kebencian seraya memalingkan diri",
+            "tafsir_kemenag": "Pada permulaan Surah 'Abasa ini, Allah menegur Nabi Muhammad yang bermuka masam dan berpaling dari 'Abdullah bin Ummi Maktum yang buta, ketika sahabat ini menyela pembicaraan Nabi dengan beberapa tokoh Quraisy. Saat itu 'Abdullah bin Ummi Maktum bertanya dan meminta Nabi saw untuk membacakan dan mengajarkan beberapa wahyu yang telah diterima Nabi. Permintaan itu diulanginya beberapa kali karena ia tidak tahu Nabi sedang sibuk menghadapi beberapa pembesar Quraisy.\n\nSebetulnya Nabi saw sesuai dengan skala prioritas sedang menghadapi tokoh-tokoh penting yang diharapkan dapat masuk Islam karena hal ini akan mempunyai pengaruh besar pada perkembangan dakwah selanjutnya. Maka adalah manusiawi jika Nabi saw tidak memperhatikan pertanyaan 'Abdullah bin Ummi Maktum, apalagi telah ada porsi waktu yang telah disediakan untuk pembicaraan Nabi dengan para sahabat.\n\nTetapi Nabi Muhammad sebagai manusia terbaik dan contoh teladan utama bagi setiap orang mukmin (uswah hasanah), maka Nabi tidak boleh membeda-bedakan derajat manusia. Dalam menetapkan skala prioritas juga harus lebih memberi perhatian kepada orang kecil apalagi memiliki kelemahan seperti 'Abdullah bin Ummi Maktum yang buta dan tidak dapat melihat. Maka seharusnya Nabi lebih mendahulukan pembicaraan dengan 'Abdullah bin Ummi Maktum daripada dengan para tokoh Quraisy.\n\nDalam peristiwa ini Nabi saw tidak mengatakan sepatah katapun kepada 'Abdullah bin Ummi Maktum yang menyebabkan hatinya terluka, tetapi Allah melihat raut muka Nabi Muhammad saw yang masam itu dan tidak mengindahakan Ummi Maktum yang menyebabkan dia tersinggung.\n\nHikmah adanya teguran Allah kepada Nabi Muhammad juga memberi bukti bahwa Al-Qur'an bukanlah karangan Nabi, tetapi betul-betul firman Allah. Teguran yang sangat keras ini tidak mungkin dikarang sendiri oleh Nabi.\n\n'Abdullah bin Ummi Maktum adalah seorang yang bersih dan cerdas. Apabila mendengarkan hikmah, ia dapat memeliharanya dan membersihkan diri dari kebusukan kemusyrikan. Adapun para pembesar Quraisy itu sebagian besar adalah orang-orang yang kaya dan angkuh sehingga tidak sepatutnya Nabi terlalu serius menghadapi mereka untuk diislamkan. Tugas Nabi hanya sekadar menyampaikan risalah dan persoalan hidayah semata-mata berada di bawah kekuasaan Allah. Kekuatan manusia itu harus dipandang dari segi kecerdasan pikiran dan keteguhan hatinya serta kesediaan untuk menerima dan melaksanakan kebenaran. Adapun harta, kedudukan, dan pengaruh kepemimpinan bersifat tidak tetap, suatu ketika ada dan pada saat yang lain hilang sehingga tidak bisa diandalkan. \n\nNabi sendiri setelah ayat ini turun selalu menghormati 'Abdullah bin Ummi Maktum dan sering memuliakannya melalui sabda beliau, \"Selamat datang kepada orang yang menyebabkan aku ditegur oleh Allah. Apakah engkau mempunyai keperluan?\""
+        },
+        {
+            "nomor": 2,
+            "arab_tajweed": "أَ<tajweed class=ikhafa>ن ج<\/tajweed><tajweed class=madda_obligatory>َا<\/tajweed>ٓءَهُ <tajweed class=ham_wasl>ٱ<\/tajweed>لْأَعْمَىٰ",
+            "arab_kemenag": "اَنْ جَاۤءَهُ الْاَعْمٰىۗ",
+            "terjemahan_kemenag": "karena seorang tunanetra (Abdullah bin Ummi Maktum) telah datang kepadanya.",
+            "tafsir_quraish_shihab": "pada saat seorang tunanetra datang kepadanya menanyakan persoalan agama",
+            "tafsir_kemenag": "Pada permulaan Surah 'Abasa ini, Allah menegur Nabi Muhammad yang bermuka masam dan berpaling dari 'Abdullah bin Ummi Maktum yang buta, ketika sahabat ini menyela pembicaraan Nabi dengan beberapa tokoh Quraisy. Saat itu 'Abdullah bin Ummi Maktum bertanya dan meminta Nabi saw untuk membacakan dan mengajarkan beberapa wahyu yang telah diterima Nabi. Permintaan itu diulanginya beberapa kali karena ia tidak tahu Nabi sedang sibuk menghadapi beberapa pembesar Quraisy.\n\nSebetulnya Nabi saw sesuai dengan skala prioritas sedang menghadapi tokoh-tokoh penting yang diharapkan dapat masuk Islam karena hal ini akan mempunyai pengaruh besar pada perkembangan dakwah selanjutnya. Maka adalah manusiawi jika Nabi saw tidak memperhatikan pertanyaan 'Abdullah bin Ummi Maktum, apalagi telah ada porsi waktu yang telah disediakan untuk pembicaraan Nabi dengan para sahabat.\n\nTetapi Nabi Muhammad sebagai manusia terbaik dan contoh teladan utama bagi setiap orang mukmin (uswah hasanah), maka Nabi tidak boleh membeda-bedakan derajat manusia. Dalam menetapkan skala prioritas juga harus lebih memberi perhatian kepada orang kecil apalagi memiliki kelemahan seperti 'Abdullah bin Ummi Maktum yang buta dan tidak dapat melihat. Maka seharusnya Nabi lebih mendahulukan pembicaraan dengan 'Abdullah bin Ummi Maktum daripada dengan para tokoh Quraisy.\n\nDalam peristiwa ini Nabi saw tidak mengatakan sepatah katapun kepada 'Abdullah bin Ummi Maktum yang menyebabkan hatinya terluka, tetapi Allah melihat raut muka Nabi Muhammad saw yang masam itu dan tidak mengindahakan Ummi Maktum yang menyebabkan dia tersinggung.\n\nHikmah adanya teguran Allah kepada Nabi Muhammad juga memberi bukti bahwa Al-Qur'an bukanlah karangan Nabi, tetapi betul-betul firman Allah. Teguran yang sangat keras ini tidak mungkin dikarang sendiri oleh Nabi.\n\n'Abdullah bin Ummi Maktum adalah seorang yang bersih dan cerdas. Apabila mendengarkan hikmah, ia dapat memeliharanya dan membersihkan diri dari kebusukan kemusyrikan. Adapun para pembesar Quraisy itu sebagian besar adalah orang-orang yang kaya dan angkuh sehingga tidak sepatutnya Nabi terlalu serius menghadapi mereka untuk diislamkan. Tugas Nabi hanya sekadar menyampaikan risalah dan persoalan hidayah semata-mata berada di bawah kekuasaan Allah. Kekuatan manusia itu harus dipandang dari segi kecerdasan pikiran dan keteguhan hatinya serta kesediaan untuk menerima dan melaksanakan kebenaran. Adapun harta, kedudukan, dan pengaruh kepemimpinan bersifat tidak tetap, suatu ketika ada dan pada saat yang lain hilang sehingga tidak bisa diandalkan. \n\nNabi sendiri setelah ayat ini turun selalu menghormati 'Abdullah bin Ummi Maktum dan sering memuliakannya melalui sabda beliau, \"Selamat datang kepada orang yang menyebabkan aku ditegur oleh Allah. Apakah engkau mempunyai keperluan?\""
+        },
+        {
+            "nomor": 3,
+            "arab_tajweed": "وَمَا يُ<tajweed class=qalaqah>دْ<\/tajweed>رِيكَ لَعَلَّهُ<tajweed class=madda_normal>ۥ<\/tajweed> يَزَّكَّىٰٓ",
+            "arab_kemenag": "وَمَا يُدْرِيْكَ لَعَلَّهٗ يَزَّكّٰىٓۙ",
+            "terjemahan_kemenag": "Tahukah engkau (Nabi Muhammad) boleh jadi dia ingin menyucikan dirinya (dari dosa)",
+            "tafsir_quraish_shihab": "Tahukah kamu kalau-kalau orang buta itu akan membersihkan jiwanya melalui pelajaran yang mungkin didapat darimu",
+            "tafsir_kemenag": "Dalam ayat-ayat ini, Allah menegur Rasul-Nya, \"Apa yang memberitahukan kepadamu tentang keadaan orang buta ini? Boleh jadi ia ingin membersihkan dirinya dengan ajaran yang kamu berikan kepadanya atau ingin bermanfaat bagi dirinya dan ia mendapat keridaan Allah, sedangkan pengajaran itu belum tentu bermanfaat bagi orang-orang kafir Quraisy yang sedang kamu hadapi itu.\""
+        },
+        {
+            "nomor": 4,
+            "arab_tajweed": "أَوْ يَذَّكَّرُ فَتَ<tajweed class=ikhafa>نف<\/tajweed>َعَهُ <tajweed class=ham_wasl>ٱ<\/tajweed><tajweed class=laam_shamsiyah>ل<\/tajweed>ذِّكْرَىٰٓ",
+            "arab_kemenag": "اَوْ يَذَّكَّرُ فَتَنْفَعَهُ الذِّكْرٰىۗ",
+            "terjemahan_kemenag": "atau dia (ingin) mendapatkan pengajaran sehingga pengajaran itu bermanfaat baginya?",
+            "tafsir_quraish_shihab": "Atau akan mengambil nasihat yang bermanfaat bagi dirinya",
+            "tafsir_kemenag": "Dalam ayat-ayat ini, Allah menegur Rasul-Nya, \"Apa yang memberitahukan kepadamu tentang keadaan orang buta ini? Boleh jadi ia ingin membersihkan dirinya dengan ajaran yang kamu berikan kepadanya atau ingin bermanfaat bagi dirinya dan ia mendapat keridaan Allah, sedangkan pengajaran itu belum tentu bermanfaat bagi orang-orang kafir Quraisy yang sedang kamu hadapi itu.\""
+        },
+        {
+            "nomor": 5,
+            "arab_tajweed": "أَ<tajweed class=ghunnah>مّ<\/tajweed>َا مَنِ <tajweed class=ham_wasl>ٱ<\/tajweed>سْتَغْنَىٰ",
+            "arab_kemenag": "اَمَّا مَنِ اسْتَغْنٰىۙ",
+            "terjemahan_kemenag": "Adapun orang yang merasa dirinya serba cukup (para pembesar Quraisy),",
+            "tafsir_quraish_shihab": "Sedang kalangan yang berharta dan berkedudukan, kamu sudi menemui mereka. Keinginanmu sangat besar untuk dapat menyampaikan misi dakwahmu pada mereka",
+            "tafsir_kemenag": "Dalam ayat-ayat ini, Allah melanjutkan teguran-Nya, \"Adapun orang-orang kafir Mekah yang merasa dirinya serba cukup dan mampu, mereka tidak tertarik untuk beriman padamu, mengapa engkau bersikap terlalu condong pada mereka dan ingin sekali supaya mereka masuk Islam.\""
+        },
+        {
+            "nomor": 6,
+            "arab_tajweed": "فَأَ<tajweed class=ikhafa>نت<\/tajweed>َ لَهُ<tajweed class=madda_normal>ۥ<\/tajweed> تَصَدَّىٰ",
+            "arab_kemenag": "فَاَنْتَ لَهٗ تَصَدّٰىۗ",
+            "terjemahan_kemenag": "engkau (Nabi Muhammad) memberi perhatian kepadanya.",
+            "tafsir_quraish_shihab": "Sedang kalangan yang berharta dan berkedudukan, kamu sudi menemui mereka. Keinginanmu sangat besar untuk dapat menyampaikan misi dakwahmu pada mereka",
+            "tafsir_kemenag": "Dalam ayat-ayat ini, Allah melanjutkan teguran-Nya, “Adapun orang-orang kafir Mekah yang merasa dirinya serba cukup dan mampu, mereka tidak tertarik untuk beriman padamu, mengapa engkau bersikap terlalu condong pada mereka dan ingin sekali supaya mereka masuk Islam.”"
+        },
+        {
+            "nomor": 7,
+            "arab_tajweed": "وَمَا عَلَيْكَ أَلَّا يَزَّكَّىٰ",
+            "arab_kemenag": "وَمَا عَلَيْكَ اَلَّا يَزَّكّٰىۗ",
+            "terjemahan_kemenag": "Padahal, tidak ada (cela) atasmu kalau dia tidak menyucikan diri (beriman).",
+            "tafsir_quraish_shihab": "Apakah kamu bersalah jika mereka tidak mau membersihkan jiwa dengan keimanan",
+            "tafsir_kemenag": "Dalam ayat-ayat ini, Allah melanjutkan teguran-Nya, \"Adapun orang-orang kafir Mekah yang merasa dirinya serba cukup dan mampu, mereka tidak tertarik untuk beriman padamu, mengapa engkau bersikap terlalu condong pada mereka dan ingin sekali supaya mereka masuk Islam.\""
+        },
+        {
+            "nomor": 8,
+            "arab_tajweed": "وَأَ<tajweed class=ghunnah>مّ<\/tajweed>َا مَ<tajweed class=ikhafa>ن ج<\/tajweed><tajweed class=madda_obligatory>َا<\/tajweed>ٓءَكَ يَسْعَىٰ",
+            "arab_kemenag": "وَاَمَّا مَنْ جَاۤءَكَ يَسْعٰىۙ",
+            "terjemahan_kemenag": "Adapun orang yang datang kepadamu dengan bersegera (untuk mendapatkan pengajaran),",
+            "tafsir_quraish_shihab": "Sementara orang yang datang kepadamu dengan maksud mencari ilmu dan mengharap petunjuk, dan merasa takut pada Allah, kamu tinggalkan",
+            "tafsir_kemenag": "Dalam ayat-ayat ini, Allah mengingatkan Nabi Muhammad, \"Dan adapun orang seperti 'Abdullah bin Ummi Maktum yang datang kepadamu dengan bersegera untuk mendapat petunjuk dan rahmat dari Tuhannya, sedang ia takut kepada Allah jika ia jatuh ke dalam lembah kesesatan, maka kamu bersikap acuh tak acuh dan tidak memperhatikan permintaannya.\""
+        },
+        {
+            "nomor": 9,
+            "arab_tajweed": "وَهُوَ يَخْشَىٰ",
+            "arab_kemenag": "وَهُوَ يَخْشٰىۙ",
+            "terjemahan_kemenag": "sedangkan dia takut (kepada Allah),",
+            "tafsir_quraish_shihab": "Sementara orang yang datang kepadamu dengan maksud mencari ilmu dan mengharap petunjuk, dan merasa takut pada Allah, kamu tinggalkan",
+            "tafsir_kemenag": "Dalam ayat-ayat ini, Allah mengingatkan Nabi Muhammad, \"Dan adapun orang seperti 'Abdullah bin Ummi Maktum yang datang kepadamu dengan bersegera untuk mendapat petunjuk dan rahmat dari Tuhannya, sedang ia takut kepada Allah jika ia jatuh ke dalam lembah kesesatan, maka kamu bersikap acuh tak acuh dan tidak memperhatikan permintaannya.\""
+        },
+        {
+            "nomor": 10,
+            "arab_tajweed": "فَأَ<tajweed class=ikhafa>نت<\/tajweed>َ عَنْهُ تَلَهَّىٰ",
+            "arab_kemenag": "فَاَنْتَ عَنْهُ تَلَهّٰىۚ",
+            "terjemahan_kemenag": "malah engkau (Nabi Muhammad) abaikan.",
+            "tafsir_quraish_shihab": "Sementara orang yang datang kepadamu dengan maksud mencari ilmu dan mengharap petunjuk, dan merasa takut pada Allah, kamu tinggalkan",
+            "tafsir_kemenag": "Dalam ayat-ayat ini, Allah mengingatkan Nabi Muhammad, \"Dan adapun orang seperti 'Abdullah bin Ummi Maktum yang datang kepadamu dengan bersegera untuk mendapat petunjuk dan rahmat dari Tuhannya, sedang ia takut kepada Allah jika ia jatuh ke dalam lembah kesesatan, maka kamu bersikap acuh tak acuh dan tidak memperhatikan permintaannya.\""
+        },
+        {
+            "nomor": 11,
+            "arab_tajweed": "كَلّ<tajweed class=madda_obligatory>َآ<\/tajweed> إِ<tajweed class=ghunnah>نّ<\/tajweed>َهَا تَذْكِرَةٌ",
+            "arab_kemenag": "كَلَّآ اِنَّهَا تَذْكِرَةٌ ۚ",
+            "terjemahan_kemenag": "Sekali-kali jangan (begitu)! Sesungguhnya (ajaran Allah) itu merupakan peringatan.",
+            "tafsir_quraish_shihab": "Sungguh ayat-ayat ini hendaknya dapat menjadi pelajaran",
+            "tafsir_kemenag": "Dalam ayat ini, Allah menegur Nabi-Nya agar tidak lagi mengulangi tindakan-tindakan seperti itu yaitu ketika ia menghadapi Ibnu Ummi Maktum dan al-Walid bin al-Mugirah beserta kawan-kawannya.\n\nSesungguhnya pengajaran Allah itu adalah suatu peringatan dan nasihat untuk menyadarkan orang-orang yang lupa atau tidak memperhatikan tanda-tanda kebesaran dan kekuasaan Tuhannya. Barang siapa yang menghendaki peringatan yang jelas dan gamblang, tentu ia memperhatikan dan beramal sesuai dengan kehendak hidayah itu. Apalagi jika diperhatikan bahwa hidayah itu berasal dari kitab-kitab yang mulia seperti diterangkan dalam ayat-ayat berikutnya."
+        },
+        {
+            "nomor": 12,
+            "arab_tajweed": "فَمَ<tajweed class=ikhafa>ن ش<\/tajweed><tajweed class=madda_obligatory>َا<\/tajweed>ٓءَ ذَكَرَهُۥ",
+            "arab_kemenag": "فَمَنْ شَاۤءَ ذَكَرَهٗ ۘ",
+            "terjemahan_kemenag": "Siapa yang menghendaki tentulah akan memperhatikannya",
+            "tafsir_quraish_shihab": "Barangsiapa yang berkeinginan, hendaknya mengambil pelajaran dari al-Qur'ân",
+            "tafsir_kemenag": "Dalam ayat ini, Allah menegur Nabi-Nya agar tidak lagi mengulangi tindakan-tindakan seperti itu yaitu ketika ia menghadapi Ibnu Ummi Maktum dan al-Walid bin al-Mugirah beserta kawan-kawannya.\n\nSesungguhnya pengajaran Allah itu adalah suatu peringatan dan nasihat untuk menyadarkan orang-orang yang lupa atau tidak memperhatikan tanda-tanda kebesaran dan kekuasaan Tuhannya. Barang siapa yang menghendaki peringatan yang jelas dan gamblang, tentu ia memperhatikan dan beramal sesuai dengan kehendak hidayah itu. Apalagi jika diperhatikan bahwa hidayah itu berasal dari kitab-kitab yang mulia seperti diterangkan dalam ayat-ayat berikutnya."
+        },
+        {
+            "nomor": 13,
+            "arab_tajweed": "فِى صُحُ<tajweed class=idgham_ghunnah>فٍ م<\/tajweed>ُّكَرَّمَةٍ",
+            "arab_kemenag": "فِيْ صُحُفٍ مُّكَرَّمَةٍۙ",
+            "terjemahan_kemenag": "di dalam suhuf yang dimuliakan (di sisi Allah),",
+            "tafsir_quraish_shihab": "Al-Qur'ân itu berada dalam lembaran-lembaran yang dimuliakan di sisi Allah",
+            "tafsir_kemenag": "Al-Qur'an adalah salah satu dari kitab-kitab yang diturunkan kepada para nabi. Ia merupakan kitab yang mulia dan tinggi nilai ajarannya dan disucikan dari segala macam bentuk pengaruh setan. Al-Qur'an diturunkan dengan perantaraan para penulis yaitu para malaikat yang sangat mulia lagi berbakti, sebagaimana dalam firman Allah:\n\nYang tidak durhaka kepada Allah terhadap apa yang Dia perintahkan kepada mereka dan selalu mengerjakan apa yang diperintahkan. (at-Tahrim\/66: 6)"
+        },
+        {
+            "nomor": 14,
+            "arab_tajweed": "مَّرْفُوعَ<tajweed class=idgham_ghunnah>ةٍ م<\/tajweed>ُّطَهَّرَةِۭ",
+            "arab_kemenag": "مَّرْفُوْعَةٍ مُّطَهَّرَةٍ ۢ ۙ",
+            "terjemahan_kemenag": "yang ditinggikan (kedudukannya) lagi disucikan",
+            "tafsir_quraish_shihab": "pada kedudukan yang tinggi, dan amat jauh dari kekurangan",
+            "tafsir_kemenag": "Al-Qur'an adalah salah satu dari kitab-kitab yang diturunkan kepada para nabi. Ia merupakan kitab yang mulia dan tinggi nilai ajarannya dan disucikan dari segala macam bentuk pengaruh setan. Al-Qur'an diturunkan dengan perantaraan para penulis yaitu para malaikat yang sangat mulia lagi berbakti, sebagaimana dalam firman Allah:\n\nYang tidak durhaka kepada Allah terhadap apa yang Dia perintahkan kepada mereka dan selalu mengerjakan apa yang diperintahkan. (at-Tahrim\/66: 6)"
+        },
+        {
+            "nomor": 15,
+            "arab_tajweed": "بِأَيْدِى سَفَرَةٍ",
+            "arab_kemenag": "بِاَيْدِيْ سَفَرَةٍۙ",
+            "terjemahan_kemenag": "di tangan para utusan (malaikat)",
+            "tafsir_quraish_shihab": "Dalam genggaman para malaikat yang dijadikan sebagai perantara oleh Allah antara diri-Nya dan para rasul",
+            "tafsir_kemenag": "Al-Qur'an adalah salah satu dari kitab-kitab yang diturunkan kepada para nabi. Ia merupakan kitab yang mulia dan tinggi nilai ajarannya dan disucikan dari segala macam bentuk pengaruh setan. Al-Qur'an diturunkan dengan perantaraan para penulis yaitu para malaikat yang sangat mulia lagi berbakti, sebagaimana dalam firman Allah:\n\nYang tidak durhaka kepada Allah terhadap apa yang Dia perintahkan kepada mereka dan selalu mengerjakan apa yang diperintahkan. (at-Tahrim\/66: 6)"
+        },
+        {
+            "nomor": 16,
+            "arab_tajweed": "كِرَا<tajweed class=iqlab>مِۭ ب<\/tajweed>َرَرَةٍ",
+            "arab_kemenag": "كِرَامٍۢ بَرَرَةٍۗ",
+            "terjemahan_kemenag": "yang mulia lagi berbudi.",
+            "tafsir_quraish_shihab": "Malaikat-malaikat yang berperangai baik dan selalu mengerjakan kebaikan",
+            "tafsir_kemenag": "Al-Qur'an adalah salah satu dari kitab-kitab yang diturunkan kepada para nabi. Ia merupakan kitab yang mulia dan tinggi nilai ajarannya dan disucikan dari segala macam bentuk pengaruh setan. Al-Qur'an diturunkan dengan perantaraan para penulis yaitu para malaikat yang sangat mulia lagi berbakti, sebagaimana dalam firman Allah:\n\nYang tidak durhaka kepada Allah terhadap apa yang Dia perintahkan kepada mereka dan selalu mengerjakan apa yang diperintahkan. (at-Tahrim\/66: 6)"
+        },
+        {
+            "nomor": 17,
+            "arab_tajweed": "قُتِلَ <tajweed class=ham_wasl>ٱ<\/tajweed>لْإِ<tajweed class=ikhafa>نس<\/tajweed>َ<tajweed class=madda_normal>ـٰ<\/tajweed>نُ م<tajweed class=madda_obligatory>َآ<\/tajweed> أَكْفَرَهُۥ",
+            "arab_kemenag": "قُتِلَ الْاِنْسَانُ مَآ اَكْفَرَهٗۗ",
+            "terjemahan_kemenag": "Celakalah manusia! Alangkah kufur dia!",
+            "tafsir_quraish_shihab": "Binasalah manusia! Apakah gerangan yang membuatnya ingkar padahal Allah telah berkenan memberikan karunia kebaikan kepadanya",
+            "tafsir_kemenag": "Dalam ayat-ayat ini, Allah memberi peringatan keras kepada manusia dengan kalimat-kalimat yang tegas, yaitu: binasalah manusia! Alangkah besar keingkarannya kepada nikmat-nikmat Allah yang telah dilimpahkan kepadanya sejak mulai lahir sampai matinya. Allah mengemukakan pertanyaan supaya dijadikan renungan oleh manusia untuk dapat menimbulkan kesadaran, yaitu dari apakah Allah menciptakannya?\n\nAllah memberi perincian tentang macam-macam nikmat yang telah diberikan kepada manusia dalam tiga masa, yaitu permulaan, pertengahan dan bagian akhir. Allah memberi isyarat kepada yang pertama dengan pertanyaan berikut ini: \"Dari apakah manusia diciptakan Allah?\""
+        },
+        {
+            "nomor": 18,
+            "arab_tajweed": "مِنْ أَىِّ شَىْءٍ خَلَقَهُۥ",
+            "arab_kemenag": "مِنْ اَيِّ شَيْءٍ خَلَقَهٗۗ",
+            "terjemahan_kemenag": "Dari apakah Dia menciptakannya?",
+            "tafsir_quraish_shihab": "Tidakkah ia ingat dari apa dirinya diciptakan",
+            "tafsir_kemenag": "Dalam ayat-ayat ini, Allah memberi peringatan keras kepada manusia dengan kalimat-kalimat yang tegas, yaitu: binasalah manusia! Alangkah besar keingkarannya kepada nikmat-nikmat Allah yang telah dilimpahkan kepadanya sejak mulai lahir sampai matinya. Allah mengemukakan pertanyaan supaya dijadikan renungan oleh manusia untuk dapat menimbulkan kesadaran, yaitu dari apakah Allah menciptakannya?\n\nAllah memberi perincian tentang macam-macam nikmat yang telah diberikan kepada manusia dalam tiga masa, yaitu permulaan, pertengahan dan bagian akhir. Allah memberi isyarat kepada yang pertama dengan pertanyaan berikut ini: \"Dari apakah manusia diciptakan Allah?\""
+        },
+        {
+            "nomor": 19,
+            "arab_tajweed": "م<tajweed class=idgham_ghunnah>ِن ن<\/tajweed>ُّ<tajweed class=qalaqah>طْ<\/tajweed>فَةٍ خَلَقَهُ<tajweed class=madda_normal>ۥ<\/tajweed> فَقَدَّرَهُۥ",
+            "arab_kemenag": "مِنْ نُّطْفَةٍۗ خَلَقَهٗ فَقَدَّرَهٗۗ",
+            "terjemahan_kemenag": "Dia menciptakannya dari setetes mani, lalu menentukan (takdir)-nya.",
+            "tafsir_quraish_shihab": "Manusia diciptakan dari nutfah, air yang hina. Allah telah menentukan fase kehidupan mereka sejak awal penciptaan",
+            "tafsir_kemenag": "Sebagai jawaban dari pertanyaan di atas, Allah menjelaskan bahwa manusia diciptakan dari setetes mani yang hina. Allah lalu menentukan tahap-tahap kejadian, umur, rezeki, dan nasibnya."
+        },
+        {
+            "nomor": 20,
+            "arab_tajweed": "ثُ<tajweed class=ghunnah>مّ<\/tajweed>َ <tajweed class=ham_wasl>ٱ<\/tajweed><tajweed class=laam_shamsiyah>ل<\/tajweed>سَّبِيلَ يَسَّرَهُۥ",
+            "arab_kemenag": "ثُمَّ السَّبِيْلَ يَسَّرَهٗۙ",
+            "terjemahan_kemenag": "Kemudian, jalannya Dia mudahkan.",
+            "tafsir_quraish_shihab": "Kemudian Allah menunjukkan dan memudahkan jalan bagi diri mereka menuju keimanan",
+            "tafsir_kemenag": "Pada ayat ini, Allah menjelaskan bahwa Dia telah memudahkan jalan manusia pada bagian pertengahan yaitu memberi kesempatan kepadanya untuk menempuh jalan yang benar atau jalan yang sesat. Sebenarnya manusia tidak pantas menyombongkan diri, apabila ia mengerti asal kejadiannya, sebagaimana firman Allah:\n\nYang memperindah segala sesuatu yang Dia ciptakan dan yang memulai penciptaan manusia dari tanah, kemudian Dia menjadikan keturunannya dari sari pati air yang hina (air mani). (as-Sajdah\/32: 7-8)"
+        },
+        {
+            "nomor": 21,
+            "arab_tajweed": "ثُ<tajweed class=ghunnah>مّ<\/tajweed>َ أَمَاتَهُ<tajweed class=madda_normal>ۥ<\/tajweed> فَأَ<tajweed class=qalaqah>قْ<\/tajweed>بَرَهُۥ",
+            "arab_kemenag": "ثُمَّ اَمَاتَهٗ فَاَقْبَرَهٗۙ",
+            "terjemahan_kemenag": "Kemudian, Dia mematikannya lalu menguburkannya.",
+            "tafsir_quraish_shihab": "Pada akhirnya Allah mematikan manusia dan memuliakannya dengan menguburnya",
+            "tafsir_kemenag": "Dalam dua ayat ini dijelaskan bahwa dalam tahap terakhir (penghabisan), Allah mematikan dan memasukkan manusia ke dalam kubur. Sampai saatnya nanti pada hari Kiamat, Allah membangkitkannya kembali dari kubur-kubur mereka. Firman Allah menjelaskan:\n\nDarinya (tanah) itulah Kami menciptakan kamu dan kepadanyalah Kami akan mengembalikan kamu dan dari sanalah Kami akan mengeluarkan kamu pada waktu yang lain. (thaha\/20: 55)"
+        },
+        {
+            "nomor": 22,
+            "arab_tajweed": "ثُ<tajweed class=ghunnah>مّ<\/tajweed>َ إِذَا ش<tajweed class=madda_obligatory>َا<\/tajweed>ٓءَ أَ<tajweed class=ikhafa>نش<\/tajweed>َرَهُۥ",
+            "arab_kemenag": "ثُمَّ اِذَا شَاۤءَ اَنْشَرَهٗۗ",
+            "terjemahan_kemenag": "Kemudian, jika menghendaki, Dia membangkitkannya kembali.",
+            "tafsir_quraish_shihab": "Dan jika berkehendak, Allah akan segera membangkitkannya setelah mati",
+            "tafsir_kemenag": "Dalam dua ayat ini dijelaskan bahwa dalam tahap terakhir (penghabisan), Allah mematikan dan memasukkan manusia ke dalam kubur. Sampai saatnya nanti pada hari Kiamat, Allah membangkitkannya kembali dari kubur-kubur mereka. Firman Allah menjelaskan:\n\nDarinya (tanah) itulah Kami menciptakan kamu dan kepadanyalah Kami akan mengembalikan kamu dan dari sanalah Kami akan mengeluarkan kamu pada waktu yang lain. (thaha\/20: 55)"
+        },
+        {
+            "nomor": 23,
+            "arab_tajweed": "كَلَّا لَ<tajweed class=ghunnah>مّ<\/tajweed>َا يَ<tajweed class=qalaqah>قْ<\/tajweed>ضِ م<tajweed class=madda_obligatory>َآ<\/tajweed> أَمَرَهُۥ",
+            "arab_kemenag": "كَلَّا لَمَّا يَقْضِ مَآ اَمَرَهٗۗ",
+            "terjemahan_kemenag": "Sekali-kali jangan (begitu)! Dia (manusia) itu belum melaksanakan apa yang Dia (Allah) perintahkan kepadanya.",
+            "tafsir_quraish_shihab": "Sungguh manusia belum melaksanakan kewajiban perintah Allah untuk beriman dan taat kepada-Nya sepanjang hidup di dunia",
+            "tafsir_kemenag": "Dalam ayat ini, Allah mengulangi lagi peringatan-Nya akan kekafiran manusia terhadap nikmat-Nya dengan menyatakan bahwa setiap orang kafir itu sangat aneh. Semestinya mereka beriman dan mengagungkan Allah setelah merasakan nikmat yang dianugerahkan kepada mereka, tetapi mereka bersikap sebaliknya. Mereka mengingkari nikmat itu seakan-akan hanya hasil usaha mereka sendiri."
+        },
+        {
+            "nomor": 24,
+            "arab_tajweed": "فَلْيَ<tajweed class=ikhafa>نظ<\/tajweed>ُرِ <tajweed class=ham_wasl>ٱ<\/tajweed>لْإِ<tajweed class=ikhafa>نس<\/tajweed>َ<tajweed class=madda_normal>ـٰ<\/tajweed>نُ إِلَىٰ طَعَامِهِۦٓ",
+            "arab_kemenag": "فَلْيَنْظُرِ الْاِنْسَانُ اِلٰى طَعَامِهٖٓ ۙ ",
+            "terjemahan_kemenag": "Maka, hendaklah manusia itu memperhatikan makanannya.",
+            "tafsir_quraish_shihab": "Hendaknya manusia merenungkan, bagaimana Kami mengatur dan menyediakan makanan yang mereka butuhkan",
+            "tafsir_kemenag": "Dalam ayat ini, Allah menyuruh manusia untuk memperhatikan makanannya, bagaimana Ia telah menyiapkan makanan yang bergizi yang mengandung protein, karbohidrat, dan lain-lain sehingga memenuhi kebutuhan hidupnya. Manusia dapat merasakan kelezatan makanan dan minumannya yang juga menjadi pendorong bagi pemeliharaan tubuhnya sehingga tetap dalam keadaan sehat dan mampu menunaikan tugas yang dibebankan kepadanya."
+        },
+        {
+            "nomor": 25,
+            "arab_tajweed": "أَ<tajweed class=ghunnah>نّ<\/tajweed>َا صَبَ<tajweed class=qalaqah>بْ<\/tajweed>نَا <tajweed class=ham_wasl>ٱ<\/tajweed>لْم<tajweed class=madda_obligatory>َا<\/tajweed>ٓءَ صَبًّا",
+            "arab_kemenag": "اَنَّا صَبَبْنَا الْمَاۤءَ صَبًّاۙ",
+            "terjemahan_kemenag": "Sesungguhnya Kami telah mencurahkan air (dari langit) dengan berlimpah.",
+            "tafsir_quraish_shihab": "Kami telah mencurahkan hujan dari langit sederas-derasnya",
+            "tafsir_kemenag": "Pada ayat ini dijelaskan bahwa sesungguhnya Allah telah mencurahkan air hujan dari langit dengan curahan yang cukup besar sehingga memenuhi kebutuhan semua makhluk-Nya, baik manusia, binatang, maupun tumbuh-tumbuhan."
+        },
+        {
+            "nomor": 26,
+            "arab_tajweed": "ثُ<tajweed class=ghunnah>مّ<\/tajweed>َ شَقَ<tajweed class=qalaqah>قْ<\/tajweed>نَا <tajweed class=ham_wasl>ٱ<\/tajweed>لْأَرْضَ شَقًّا",
+            "arab_kemenag": "ثُمَّ شَقَقْنَا الْاَرْضَ شَقًّاۙ",
+            "terjemahan_kemenag": "Kemudian, Kami belah bumi dengan sebaik-baiknya.",
+            "tafsir_quraish_shihab": "Kami telah menjadikan bumi merekah dengan tumbuh-tumbuhan",
+            "tafsir_kemenag": "Kemudian Allah membukakan permukaan bumi dengan sebaik-baiknya agar supaya udara dan sinar matahari dapat masuk ke dalam bagian bumi, sehingga tanahnya menjadi subur untuk menumbuhkan berbagai tanaman."
+        },
+        {
+            "nomor": 27,
+            "arab_tajweed": "فَأَ<tajweed class=iqlab>نۢب<\/tajweed>َتْنَا فِيهَا حَبًّا",
+            "arab_kemenag": "فَاَنْۢبَتْنَا فِيْهَا حَبًّاۙ",
+            "terjemahan_kemenag": "Lalu, Kami tumbuhkan padanya biji-bijian,",
+            "tafsir_quraish_shihab": "Kami tumbuhkan biji-bijian dari bumi, yang sebagian dimakan dan sebagian lain disimpan",
+            "tafsir_kemenag": "Dalam ayat ini dan selanjutnya Allah menyebutkan beberapa macam tumbuh-tumbuhan: pertama, Allah menumbuhkan di bumi biji-bijian seperti gandum, padi, dan lain-lainnya yang menjadi makanan pokok.\n\nKedua dan ketiga, Allah menumbuhkan pula buah anggur dan bermacam sayuran yang dapat dimakan secara langsung.\n\nKeempat dan kelima, buah zaitun dan pohon kurma.\n\nKeenam, kebun-kebun yang besar, tinggi, dan lebat buahnya. Tidak hanya buahnya yang dapat dimanfaatkan, tetapi pohonnya pun dapat dijadikan bahan bangunan dan alat-alat perumahan.\n\nKetujuh, bermacam-macam buah-buahan yang lain, seperti buah pir, apel, mangga, dan sebagainya.\n\nKedelapan, berbagai macam rumput-rumputan.\n\nAir yang turun dari langit dan perannya dalam \"menghidupkan tanah yang mati\" secara jelas diuraikan pada Surah al-Furqan\/25: 48-49. Apa kandungan dari air hujan sehingga dapat digunakan untuk tumbuhnya tumbuhan ada pada Surah Qaf\/50: 9. \n\nSedangkan uraian bagaimana bumi \"terbelah\", di samping ayat di atas, juga terdapat pada Surah Fussilat\/41: 39, sebagaimana pada penggalannya: \"Dan di antara ayat-ayat-Nya adalah engkau melihat bumi kering tandus maka apabila telah Kami turunkan air di atasnya, niscaya ia bergerak dan mengembang.\"\n\nAyat tersebut menerangkan apa yang akan terjadi pada tanah yang kering apabila butiran hujan jatuh di atasnya. Ayat tersebut juga menjelaskan adanya tiga tahap bagaimana perkembangan tumbuhan sampai dengan menghasilkan buah.\n\nTingkat-tingkat perkembangan tumbuhan yang dijelaskan oleh ayat di atas adalah demikian:\n\nPertama: Bergeraknya tanah. Apa yang dimaksud dengan bergeraknya tanah adalah gerakan partikel tanah. Partikel ini terdiri dari lapisan-lapisan yang terdiri atas bahan silika dan alumina. Ketika air masuk ke lapisan-lapisan partikel, maka akan terjadi pembengkakan dari partikel-partikel pembentuk lumpur. Hal ini dapat dijelaskan demikian:\n\n1.Muatan listrik elektrostatis yang ada di permukaan partikel (yang terjadi setelah kehadiran air) akan mengakibatkan terganggunya stabilitas. Partikel ini akan bergerak terus, sebelum ada stabilisator yang berupa partikel yang bermuatan listrik yang berlawanan. Di sini kita seharusnya bersyukur, tentang bagaimana Allah telah menciptakan semuanya dalam pasangan-pasangan, sehingga mendatangkan suasana yang stabil dan sentosa. Termasuk dalam hal ini adalah muatan listrik\n\n2.Pergerakan partikel tanah juga disebabkan karena adanya tabrakan dengan partikel air. Pergerakan partikel air yang tidak teratur menyebabkan partikel tanah bergerak ke semua arah. Gerakan yang demikian ini ditemukan oleh seorang ahli tumbuhan bernama Robert Brown pada tahun 1828. Pergerakannya sangat tergantung pada kecepatan dan jumlah partikel air. Dengan demikian, pergerakan yang terjadi adalah interaksi langsung antara partikel tanah dan partikel air.\n\nKedua: Mengembangnya tanah. Apa yang dimaksud dengan mengembangnya tanah adalah mengembangnya partikel tanah. Partikel tanah akan bertambah tebal. Dengan demikian, tanah akan mengembang, sejalan dengan mengembangnya partikel tanah. Telah dikemukakan sebelumnya bahwa partikel tanah terdiri atas lapisan-lapisan yang berhubungan satu sama lain. Antara lapisan satu dan lainnya terdapat pori-pori. Ke dalam pori-pori inilah air dan ion-ion yang terlarut akan masuk. Dengan bentuk pori-pori yang sangat sempit dan adanya medan elektrostatis di permukaan lapisan, maka air seperti di taruh dalam botol, dan tidak mengalir ke luar. Dengan kata lain, air akan disimpan di pori-pori di setiap lapisan.\n\nKetiga: Tahap Perkecambahan. Tahap perkecambahan biji terjadi saat air sudah tersedia. Saat air sudah pada tahap cukup, maka embrio yang ada di dalam biji akan menjadi aktif dan menyerap matrial nutrisi yang sederhana (material nutrisi kompleks dipecah menjadi sederhana dengan bantuan enzim). Pada tahap ini, bakal akar tumbuh ke bawah, bergerak di antara partikel tanah untuk mencari kawasan yang memenuhi syarat dan memperoleh nutrisi yang diperlukannya. Kemudian bakal daun akan berkembang ke atas, menembus permukaan tanah, dan mengarahkan pada sumber sinar matahari.\n\nJadi, secara singkat, tahapan-tahapan di atas dapat dijelaskan demikian. Kata \"bergerak\" jelas mengindikasikan efek dari air terhadap partikel tanah. Efek ini dapat terjadi sebagai akibat adanya muatan listrik elektrostatis atau benturan langsung antara partikel-partikel air dan tanah. Sedangkan kata \"membengkak\" mengacu pada menebalnya partikel tanah karena terperangkapnya air di antara lapisan-lapisan pembentuk partikel tanah. Dengan demikian, partikel tanah berfungsi sebagai reservoar air, tempat menyimpan air. Ini sesuai dengan ayat berikut: \n\nDan Kami turunkan air dari langit dengan suatu ukuran; lalu Kami jadikan air itu menetap di bumi, dan pasti Kami berkuasa melenyapkannya. (al-Mu'minun\/23: 18)\n\nKemudian bakal akar, dan disusul bakal daun, mulai tumbuh. Anak pohon akan muncul, terus tumbuh dan memberikan hasil untuk keperluan manusia. Apakah manusia masih tidak bersyukur?\n\nMaka perhatikanlah bekas-bekas rahmat Allah, bagaimana Allah menghidupkan bumi setelah mati (kering). Sungguh, itu berarti Dia pasti (berkuasa) menghidupkan yang telah mati. Dan Dia Mahakuasa atas segala sesuatu. (ar-Rum\/30: 50)"
+        },
+        {
+            "nomor": 28,
+            "arab_tajweed": "وَعِنَ<tajweed class=idgham_ghunnah>بًا و<\/tajweed>َقَضْبًا",
+            "arab_kemenag": "وَّعِنَبًا وَّقَضْبًاۙ",
+            "terjemahan_kemenag": "anggur, sayur-sayuran,",
+            "tafsir_quraish_shihab": "Anggur dan tumbuhan yang dimakan dalam keadaan segar",
+            "tafsir_kemenag": "Dalam ayat ini dan selanjutnya Allah menyebutkan beberapa macam tumbuh-tumbuhan: pertama, Allah menumbuhkan di bumi biji-bijian seperti gandum, padi, dan lain-lainnya yang menjadi makanan pokok.\n\nKedua dan ketiga, Allah menumbuhkan pula buah anggur dan bermacam sayuran yang dapat dimakan secara langsung.\n\nKeempat dan kelima, buah zaitun dan pohon kurma.\n\nKeenam, kebun-kebun yang besar, tinggi, dan lebat buahnya. Tidak hanya buahnya yang dapat dimanfaatkan, tetapi pohonnya pun dapat dijadikan bahan bangunan dan alat-alat perumahan.\n\nKetujuh, bermacam-macam buah-buahan yang lain, seperti buah pir, apel, mangga, dan sebagainya.\n\nKedelapan, berbagai macam rumput-rumputan.\n\nAir yang turun dari langit dan perannya dalam \"menghidupkan tanah yang mati\" secara jelas diuraikan pada Surah al-Furqan\/25: 48-49. Apa kandungan dari air hujan sehingga dapat digunakan untuk tumbuhnya tumbuhan ada pada Surah Qaf\/50: 9. \n\nSedangkan uraian bagaimana bumi \"terbelah\", di samping ayat di atas, juga terdapat pada Surah Fussilat\/41: 39, sebagaimana pada penggalannya: \"Dan di antara ayat-ayat-Nya adalah engkau melihat bumi kering tandus maka apabila telah Kami turunkan air di atasnya, niscaya ia bergerak dan mengembang.\"\n\nAyat tersebut menerangkan apa yang akan terjadi pada tanah yang kering apabila butiran hujan jatuh di atasnya. Ayat tersebut juga menjelaskan adanya tiga tahap bagaimana perkembangan tumbuhan sampai dengan menghasilkan buah.\n\nTingkat-tingkat perkembangan tumbuhan yang dijelaskan oleh ayat di atas adalah demikian:\n\nPertama: Bergeraknya tanah. Apa yang dimaksud dengan bergeraknya tanah adalah gerakan partikel tanah. Partikel ini terdiri dari lapisan-lapisan yang terdiri atas bahan silika dan alumina. Ketika air masuk ke lapisan-lapisan partikel, maka akan terjadi pembengkakan dari partikel-partikel pembentuk lumpur. Hal ini dapat dijelaskan demikian:\n\n1.Muatan listrik elektrostatis yang ada di permukaan partikel (yang terjadi setelah kehadiran air) akan mengakibatkan terganggunya stabilitas. Partikel ini akan bergerak terus, sebelum ada stabilisator yang berupa partikel yang bermuatan listrik yang berlawanan. Di sini kita seharusnya bersyukur, tentang bagaimana Allah telah menciptakan semuanya dalam pasangan-pasangan, sehingga mendatangkan suasana yang stabil dan sentosa. Termasuk dalam hal ini adalah muatan listrik\n\n2.Pergerakan partikel tanah juga disebabkan karena adanya tabrakan dengan partikel air. Pergerakan partikel air yang tidak teratur menyebabkan partikel tanah bergerak ke semua arah. Gerakan yang demikian ini ditemukan oleh seorang ahli tumbuhan bernama Robert Brown pada tahun 1828. Pergerakannya sangat tergantung pada kecepatan dan jumlah partikel air. Dengan demikian, pergerakan yang terjadi adalah interaksi langsung antara partikel tanah dan partikel air.\n\nKedua: Mengembangnya tanah. Apa yang dimaksud dengan mengembangnya tanah adalah mengembangnya partikel tanah. Partikel tanah akan bertambah tebal. Dengan demikian, tanah akan mengembang, sejalan dengan mengembangnya partikel tanah. Telah dikemukakan sebelumnya bahwa partikel tanah terdiri atas lapisan-lapisan yang berhubungan satu sama lain. Antara lapisan satu dan lainnya terdapat pori-pori. Ke dalam pori-pori inilah air dan ion-ion yang terlarut akan masuk. Dengan bentuk pori-pori yang sangat sempit dan adanya medan elektrostatis di permukaan lapisan, maka air seperti di taruh dalam botol, dan tidak mengalir ke luar. Dengan kata lain, air akan disimpan di pori-pori di setiap lapisan.\n\nKetiga: Tahap Perkecambahan. Tahap perkecambahan biji terjadi saat air sudah tersedia. Saat air sudah pada tahap cukup, maka embrio yang ada di dalam biji akan menjadi aktif dan menyerap matrial nutrisi yang sederhana (material nutrisi kompleks dipecah menjadi sederhana dengan bantuan enzim). Pada tahap ini, bakal akar tumbuh ke bawah, bergerak di antara partikel tanah untuk mencari kawasan yang memenuhi syarat dan memperoleh nutrisi yang diperlukannya. Kemudian bakal daun akan berkembang ke atas, menembus permukaan tanah, dan mengarahkan pada sumber sinar matahari.\n\nJadi, secara singkat, tahapan-tahapan di atas dapat dijelaskan demikian. Kata \"bergerak\" jelas mengindikasikan efek dari air terhadap partikel tanah. Efek ini dapat terjadi sebagai akibat adanya muatan listrik elektrostatis atau benturan langsung antara partikel-partikel air dan tanah. Sedangkan kata \"membengkak\" mengacu pada menebalnya partikel tanah karena terperangkapnya air di antara lapisan-lapisan pembentuk partikel tanah. Dengan demikian, partikel tanah berfungsi sebagai reservoar air, tempat menyimpan air. Ini sesuai dengan ayat berikut: \n\nDan Kami turunkan air dari langit dengan suatu ukuran; lalu Kami jadikan air itu menetap di bumi, dan pasti Kami berkuasa melenyapkannya. (al-Mu'minun\/23: 18)\n\nKemudian bakal akar, dan disusul bakal daun, mulai tumbuh. Anak pohon akan muncul, terus tumbuh dan memberikan hasil untuk keperluan manusia. Apakah manusia masih tidak bersyukur?\n\nMaka perhatikanlah bekas-bekas rahmat Allah, bagaimana Allah menghidupkan bumi setelah mati (kering). Sungguh, itu berarti Dia pasti (berkuasa) menghidupkan yang telah mati. Dan Dia Mahakuasa atas segala sesuatu. (ar-Rum\/30: 50)"
+        },
+        {
+            "nomor": 29,
+            "arab_tajweed": "وَزَيْتُو<tajweed class=idgham_ghunnah>نًا و<\/tajweed>َنَخْلاً",
+            "arab_kemenag": "وَّزَيْتُوْنًا وَّنَخْلًاۙ",
+            "terjemahan_kemenag": "zaitun, pohon kurma,",
+            "tafsir_quraish_shihab": "Buah zaitun yang berkualitas baik dan pohon kurma yang produktif dan menghasilkan buah",
+            "tafsir_kemenag": "Dalam ayat ini dan selanjutnya Allah menyebutkan beberapa macam tumbuh-tumbuhan: pertama, Allah menumbuhkan di bumi biji-bijian seperti gandum, padi, dan lain-lainnya yang menjadi makanan pokok.\n\nKedua dan ketiga, Allah menumbuhkan pula buah anggur dan bermacam sayuran yang dapat dimakan secara langsung.\n\nKeempat dan kelima, buah zaitun dan pohon kurma.\n\nKeenam, kebun-kebun yang besar, tinggi, dan lebat buahnya. Tidak hanya buahnya yang dapat dimanfaatkan, tetapi pohonnya pun dapat dijadikan bahan bangunan dan alat-alat perumahan.\n\nKetujuh, bermacam-macam buah-buahan yang lain, seperti buah pir, apel, mangga, dan sebagainya.\n\nKedelapan, berbagai macam rumput-rumputan.\n\nAir yang turun dari langit dan perannya dalam \"menghidupkan tanah yang mati\" secara jelas diuraikan pada Surah al-Furqan\/25: 48-49. Apa kandungan dari air hujan sehingga dapat digunakan untuk tumbuhnya tumbuhan ada pada Surah Qaf\/50: 9. \n\nSedangkan uraian bagaimana bumi \"terbelah\", di samping ayat di atas, juga terdapat pada Surah Fussilat\/41: 39, sebagaimana pada penggalannya: \"Dan di antara ayat-ayat-Nya adalah engkau melihat bumi kering tandus maka apabila telah Kami turunkan air di atasnya, niscaya ia bergerak dan mengembang.\"\n\nAyat tersebut menerangkan apa yang akan terjadi pada tanah yang kering apabila butiran hujan jatuh di atasnya. Ayat tersebut juga menjelaskan adanya tiga tahap bagaimana perkembangan tumbuhan sampai dengan menghasilkan buah.\n\nTingkat-tingkat perkembangan tumbuhan yang dijelaskan oleh ayat di atas adalah demikian:\n\nPertama: Bergeraknya tanah. Apa yang dimaksud dengan bergeraknya tanah adalah gerakan partikel tanah. Partikel ini terdiri dari lapisan-lapisan yang terdiri atas bahan silika dan alumina. Ketika air masuk ke lapisan-lapisan partikel, maka akan terjadi pembengkakan dari partikel-partikel pembentuk lumpur. Hal ini dapat dijelaskan demikian:\n\n1.Muatan listrik elektrostatis yang ada di permukaan partikel (yang terjadi setelah kehadiran air) akan mengakibatkan terganggunya stabilitas. Partikel ini akan bergerak terus, sebelum ada stabilisator yang berupa partikel yang bermuatan listrik yang berlawanan. Di sini kita seharusnya bersyukur, tentang bagaimana Allah telah menciptakan semuanya dalam pasangan-pasangan, sehingga mendatangkan suasana yang stabil dan sentosa. Termasuk dalam hal ini adalah muatan listrik\n\n2.Pergerakan partikel tanah juga disebabkan karena adanya tabrakan dengan partikel air. Pergerakan partikel air yang tidak teratur menyebabkan partikel tanah bergerak ke semua arah. Gerakan yang demikian ini ditemukan oleh seorang ahli tumbuhan bernama Robert Brown pada tahun 1828. Pergerakannya sangat tergantung pada kecepatan dan jumlah partikel air. Dengan demikian, pergerakan yang terjadi adalah interaksi langsung antara partikel tanah dan partikel air.\n\nKedua: Mengembangnya tanah. Apa yang dimaksud dengan mengembangnya tanah adalah mengembangnya partikel tanah. Partikel tanah akan bertambah tebal. Dengan demikian, tanah akan mengembang, sejalan dengan mengembangnya partikel tanah. Telah dikemukakan sebelumnya bahwa partikel tanah terdiri atas lapisan-lapisan yang berhubungan satu sama lain. Antara lapisan satu dan lainnya terdapat pori-pori. Ke dalam pori-pori inilah air dan ion-ion yang terlarut akan masuk. Dengan bentuk pori-pori yang sangat sempit dan adanya medan elektrostatis di permukaan lapisan, maka air seperti di taruh dalam botol, dan tidak mengalir ke luar. Dengan kata lain, air akan disimpan di pori-pori di setiap lapisan.\n\nKetiga: Tahap Perkecambahan. Tahap perkecambahan biji terjadi saat air sudah tersedia. Saat air sudah pada tahap cukup, maka embrio yang ada di dalam biji akan menjadi aktif dan menyerap matrial nutrisi yang sederhana (material nutrisi kompleks dipecah menjadi sederhana dengan bantuan enzim). Pada tahap ini, bakal akar tumbuh ke bawah, bergerak di antara partikel tanah untuk mencari kawasan yang memenuhi syarat dan memperoleh nutrisi yang diperlukannya. Kemudian bakal daun akan berkembang ke atas, menembus permukaan tanah, dan mengarahkan pada sumber sinar matahari.\n\nJadi, secara singkat, tahapan-tahapan di atas dapat dijelaskan demikian. Kata \"bergerak\" jelas mengindikasikan efek dari air terhadap partikel tanah. Efek ini dapat terjadi sebagai akibat adanya muatan listrik elektrostatis atau benturan langsung antara partikel-partikel air dan tanah. Sedangkan kata \"membengkak\" mengacu pada menebalnya partikel tanah karena terperangkapnya air di antara lapisan-lapisan pembentuk partikel tanah. Dengan demikian, partikel tanah berfungsi sebagai reservoar air, tempat menyimpan air. Ini sesuai dengan ayat berikut: \n\nDan Kami turunkan air dari langit dengan suatu ukuran; lalu Kami jadikan air itu menetap di bumi, dan pasti Kami berkuasa melenyapkannya. (al-Mu'minun\/23: 18)\n\nKemudian bakal akar, dan disusul bakal daun, mulai tumbuh. Anak pohon akan muncul, terus tumbuh dan memberikan hasil untuk keperluan manusia. Apakah manusia masih tidak bersyukur?\n\nMaka perhatikanlah bekas-bekas rahmat Allah, bagaimana Allah menghidupkan bumi setelah mati (kering). Sungguh, itu berarti Dia pasti (berkuasa) menghidupkan yang telah mati. Dan Dia Mahakuasa atas segala sesuatu. (ar-Rum\/30: 50)"
+        },
+        {
+            "nomor": 30,
+            "arab_tajweed": "وَحَد<tajweed class=madda_obligatory>َا<\/tajweed>ٓئِقَ غُلْبًا",
+            "arab_kemenag": "وَّحَدَاۤىِٕقَ غُلْبًا",
+            "terjemahan_kemenag": "kebun-kebun (yang) rindang,",
+            "tafsir_quraish_shihab": "Kebun-kebun yang lebat",
+            "tafsir_kemenag": "Dalam ayat ini dan selanjutnya Allah menyebutkan beberapa macam tumbuh-tumbuhan: pertama, Allah menumbuhkan di bumi biji-bijian seperti gandum, padi, dan lain-lainnya yang menjadi makanan pokok.\n\nKedua dan ketiga, Allah menumbuhkan pula buah anggur dan bermacam sayuran yang dapat dimakan secara langsung.\n\nKeempat dan kelima, buah zaitun dan pohon kurma.\n\nKeenam, kebun-kebun yang besar, tinggi, dan lebat buahnya. Tidak hanya buahnya yang dapat dimanfaatkan, tetapi pohonnya pun dapat dijadikan bahan bangunan dan alat-alat perumahan.\n\nKetujuh, bermacam-macam buah-buahan yang lain, seperti buah pir, apel, mangga, dan sebagainya.\n\nKedelapan, berbagai macam rumput-rumputan.\n\nAir yang turun dari langit dan perannya dalam \"menghidupkan tanah yang mati\" secara jelas diuraikan pada Surah al-Furqan\/25: 48-49. Apa kandungan dari air hujan sehingga dapat digunakan untuk tumbuhnya tumbuhan ada pada Surah Qaf\/50: 9. \n\nSedangkan uraian bagaimana bumi \"terbelah\", di samping ayat di atas, juga terdapat pada Surah Fussilat\/41: 39, sebagaimana pada penggalannya: \"Dan di antara ayat-ayat-Nya adalah engkau melihat bumi kering tandus maka apabila telah Kami turunkan air di atasnya, niscaya ia bergerak dan mengembang.\"\n\nAyat tersebut menerangkan apa yang akan terjadi pada tanah yang kering apabila butiran hujan jatuh di atasnya. Ayat tersebut juga menjelaskan adanya tiga tahap bagaimana perkembangan tumbuhan sampai dengan menghasilkan buah.\n\nTingkat-tingkat perkembangan tumbuhan yang dijelaskan oleh ayat di atas adalah demikian:\n\nPertama: Bergeraknya tanah. Apa yang dimaksud dengan bergeraknya tanah adalah gerakan partikel tanah. Partikel ini terdiri dari lapisan-lapisan yang terdiri atas bahan silika dan alumina. Ketika air masuk ke lapisan-lapisan partikel, maka akan terjadi pembengkakan dari partikel-partikel pembentuk lumpur. Hal ini dapat dijelaskan demikian:\n\n1.Muatan listrik elektrostatis yang ada di permukaan partikel (yang terjadi setelah kehadiran air) akan mengakibatkan terganggunya stabilitas. Partikel ini akan bergerak terus, sebelum ada stabilisator yang berupa partikel yang bermuatan listrik yang berlawanan. Di sini kita seharusnya bersyukur, tentang bagaimana Allah telah menciptakan semuanya dalam pasangan-pasangan, sehingga mendatangkan suasana yang stabil dan sentosa. Termasuk dalam hal ini adalah muatan listrik\n\n2.Pergerakan partikel tanah juga disebabkan karena adanya tabrakan dengan partikel air. Pergerakan partikel air yang tidak teratur menyebabkan partikel tanah bergerak ke semua arah. Gerakan yang demikian ini ditemukan oleh seorang ahli tumbuhan bernama Robert Brown pada tahun 1828. Pergerakannya sangat tergantung pada kecepatan dan jumlah partikel air. Dengan demikian, pergerakan yang terjadi adalah interaksi langsung antara partikel tanah dan partikel air.\n\nKedua: Mengembangnya tanah. Apa yang dimaksud dengan mengembangnya tanah adalah mengembangnya partikel tanah. Partikel tanah akan bertambah tebal. Dengan demikian, tanah akan mengembang, sejalan dengan mengembangnya partikel tanah. Telah dikemukakan sebelumnya bahwa partikel tanah terdiri atas lapisan-lapisan yang berhubungan satu sama lain. Antara lapisan satu dan lainnya terdapat pori-pori. Ke dalam pori-pori inilah air dan ion-ion yang terlarut akan masuk. Dengan bentuk pori-pori yang sangat sempit dan adanya medan elektrostatis di permukaan lapisan, maka air seperti di taruh dalam botol, dan tidak mengalir ke luar. Dengan kata lain, air akan disimpan di pori-pori di setiap lapisan.\n\nKetiga: Tahap Perkecambahan. Tahap perkecambahan biji terjadi saat air sudah tersedia. Saat air sudah pada tahap cukup, maka embrio yang ada di dalam biji akan menjadi aktif dan menyerap matrial nutrisi yang sederhana (material nutrisi kompleks dipecah menjadi sederhana dengan bantuan enzim). Pada tahap ini, bakal akar tumbuh ke bawah, bergerak di antara partikel tanah untuk mencari kawasan yang memenuhi syarat dan memperoleh nutrisi yang diperlukannya. Kemudian bakal daun akan berkembang ke atas, menembus permukaan tanah, dan mengarahkan pada sumber sinar matahari.\n\nJadi, secara singkat, tahapan-tahapan di atas dapat dijelaskan demikian. Kata \"bergerak\" jelas mengindikasikan efek dari air terhadap partikel tanah. Efek ini dapat terjadi sebagai akibat adanya muatan listrik elektrostatis atau benturan langsung antara partikel-partikel air dan tanah. Sedangkan kata \"membengkak\" mengacu pada menebalnya partikel tanah karena terperangkapnya air di antara lapisan-lapisan pembentuk partikel tanah. Dengan demikian, partikel tanah berfungsi sebagai reservoar air, tempat menyimpan air. Ini sesuai dengan ayat berikut: \n\nDan Kami turunkan air dari langit dengan suatu ukuran; lalu Kami jadikan air itu menetap di bumi, dan pasti Kami berkuasa melenyapkannya. (al-Mu'minun\/23: 18)\n\nKemudian bakal akar, dan disusul bakal daun, mulai tumbuh. Anak pohon akan muncul, terus tumbuh dan memberikan hasil untuk keperluan manusia. Apakah manusia masih tidak bersyukur?\n\nMaka perhatikanlah bekas-bekas rahmat Allah, bagaimana Allah menghidupkan bumi setelah mati (kering). Sungguh, itu berarti Dia pasti (berkuasa) menghidupkan yang telah mati. Dan Dia Mahakuasa atas segala sesuatu. (ar-Rum\/30: 50)"
+        },
+        {
+            "nomor": 31,
+            "arab_tajweed": "وَفَ<tajweed class=madda_normal>ـٰ<\/tajweed>كِهَ<tajweed class=idgham_ghunnah>ةً و<\/tajweed>َأَبًّا",
+            "arab_kemenag": "وَفَاكِهَةً وَّاَبًّا",
+            "terjemahan_kemenag": "buah-buahan, dan rerumputan.",
+            "tafsir_quraish_shihab": "Buah-buahan yang dimakan oleh manusia dan rerumputan yang menjadi santapan binatang ternak",
+            "tafsir_kemenag": "Dalam ayat ini dan selanjutnya Allah menyebutkan beberapa macam tumbuh-tumbuhan: pertama, Allah menumbuhkan di bumi biji-bijian seperti gandum, padi, dan lain-lainnya yang menjadi makanan pokok.\n\nKedua dan ketiga, Allah menumbuhkan pula buah anggur dan bermacam sayuran yang dapat dimakan secara langsung.\n\nKeempat dan kelima, buah zaitun dan pohon kurma.\n\nKeenam, kebun-kebun yang besar, tinggi, dan lebat buahnya. Tidak hanya buahnya yang dapat dimanfaatkan, tetapi pohonnya pun dapat dijadikan bahan bangunan dan alat-alat perumahan.\n\nKetujuh, bermacam-macam buah-buahan yang lain, seperti buah pir, apel, mangga, dan sebagainya.\n\nKedelapan, berbagai macam rumput-rumputan.\n\nAir yang turun dari langit dan perannya dalam \"menghidupkan tanah yang mati\" secara jelas diuraikan pada Surah al-Furqan\/25: 48-49. Apa kandungan dari air hujan sehingga dapat digunakan untuk tumbuhnya tumbuhan ada pada Surah Qaf\/50: 9. \n\nSedangkan uraian bagaimana bumi \"terbelah\", di samping ayat di atas, juga terdapat pada Surah Fussilat\/41: 39, sebagaimana pada penggalannya: \"Dan di antara ayat-ayat-Nya adalah engkau melihat bumi kering tandus maka apabila telah Kami turunkan air di atasnya, niscaya ia bergerak dan mengembang.\"\n\nAyat tersebut menerangkan apa yang akan terjadi pada tanah yang kering apabila butiran hujan jatuh di atasnya. Ayat tersebut juga menjelaskan adanya tiga tahap bagaimana perkembangan tumbuhan sampai dengan menghasilkan buah.\n\nTingkat-tingkat perkembangan tumbuhan yang dijelaskan oleh ayat di atas adalah demikian:\n\nPertama: Bergeraknya tanah. Apa yang dimaksud dengan bergeraknya tanah adalah gerakan partikel tanah. Partikel ini terdiri dari lapisan-lapisan yang terdiri atas bahan silika dan alumina. Ketika air masuk ke lapisan-lapisan partikel, maka akan terjadi pembengkakan dari partikel-partikel pembentuk lumpur. Hal ini dapat dijelaskan demikian:\n\n1.Muatan listrik elektrostatis yang ada di permukaan partikel (yang terjadi setelah kehadiran air) akan mengakibatkan terganggunya stabilitas. Partikel ini akan bergerak terus, sebelum ada stabilisator yang berupa partikel yang bermuatan listrik yang berlawanan. Di sini kita seharusnya bersyukur, tentang bagaimana Allah telah menciptakan semuanya dalam pasangan-pasangan, sehingga mendatangkan suasana yang stabil dan sentosa. Termasuk dalam hal ini adalah muatan listrik\n\n2.Pergerakan partikel tanah juga disebabkan karena adanya tabrakan dengan partikel air. Pergerakan partikel air yang tidak teratur menyebabkan partikel tanah bergerak ke semua arah. Gerakan yang demikian ini ditemukan oleh seorang ahli tumbuhan bernama Robert Brown pada tahun 1828. Pergerakannya sangat tergantung pada kecepatan dan jumlah partikel air. Dengan demikian, pergerakan yang terjadi adalah interaksi langsung antara partikel tanah dan partikel air.\n\nKedua: Mengembangnya tanah. Apa yang dimaksud dengan mengembangnya tanah adalah mengembangnya partikel tanah. Partikel tanah akan bertambah tebal. Dengan demikian, tanah akan mengembang, sejalan dengan mengembangnya partikel tanah. Telah dikemukakan sebelumnya bahwa partikel tanah terdiri atas lapisan-lapisan yang berhubungan satu sama lain. Antara lapisan satu dan lainnya terdapat pori-pori. Ke dalam pori-pori inilah air dan ion-ion yang terlarut akan masuk. Dengan bentuk pori-pori yang sangat sempit dan adanya medan elektrostatis di permukaan lapisan, maka air seperti di taruh dalam botol, dan tidak mengalir ke luar. Dengan kata lain, air akan disimpan di pori-pori di setiap lapisan.\n\nKetiga: Tahap Perkecambahan. Tahap perkecambahan biji terjadi saat air sudah tersedia. Saat air sudah pada tahap cukup, maka embrio yang ada di dalam biji akan menjadi aktif dan menyerap matrial nutrisi yang sederhana (material nutrisi kompleks dipecah menjadi sederhana dengan bantuan enzim). Pada tahap ini, bakal akar tumbuh ke bawah, bergerak di antara partikel tanah untuk mencari kawasan yang memenuhi syarat dan memperoleh nutrisi yang diperlukannya. Kemudian bakal daun akan berkembang ke atas, menembus permukaan tanah, dan mengarahkan pada sumber sinar matahari.\n\nJadi, secara singkat, tahapan-tahapan di atas dapat dijelaskan demikian. Kata \"bergerak\" jelas mengindikasikan efek dari air terhadap partikel tanah. Efek ini dapat terjadi sebagai akibat adanya muatan listrik elektrostatis atau benturan langsung antara partikel-partikel air dan tanah. Sedangkan kata \"membengkak\" mengacu pada menebalnya partikel tanah karena terperangkapnya air di antara lapisan-lapisan pembentuk partikel tanah. Dengan demikian, partikel tanah berfungsi sebagai reservoar air, tempat menyimpan air. Ini sesuai dengan ayat berikut: \n\nDan Kami turunkan air dari langit dengan suatu ukuran; lalu Kami jadikan air itu menetap di bumi, dan pasti Kami berkuasa melenyapkannya. (al-Mu'minun\/23: 18)\n\nKemudian bakal akar, dan disusul bakal daun, mulai tumbuh. Anak pohon akan muncul, terus tumbuh dan memberikan hasil untuk keperluan manusia. Apakah manusia masih tidak bersyukur?\n\nMaka perhatikanlah bekas-bekas rahmat Allah, bagaimana Allah menghidupkan bumi setelah mati (kering). Sungguh, itu berarti Dia pasti (berkuasa) menghidupkan yang telah mati. Dan Dia Mahakuasa atas segala sesuatu. (ar-Rum\/30: 50)"
+        },
+        {
+            "nomor": 32,
+            "arab_tajweed": "مَّتَ<tajweed class=madda_normal>ـٰ<\/tajweed><tajweed class=idgham_wo_ghunnah>عًا ل<\/tajweed>َّكُمْ وَلِأَنْعَ<tajweed class=madda_normal>ـٰ<\/tajweed>مِكُمْ",
+            "arab_kemenag": "مَتَاعًا لَّكُمْ وَلِاَنْعَامِكُمْۗ",
+            "terjemahan_kemenag": "(Semua itu disediakan) untuk kesenanganmu dan hewan-hewan ternakmu.",
+            "tafsir_quraish_shihab": "Kami hidupkan tumbuhan itu demi kesenangan kalian dan binatang ternak kalian",
+            "tafsir_kemenag": "Semua itu merupakan harta benda untuk kesenangan hidup manusia, dan merupakan makanan baginya dan bagi ternaknya."
+        },
+        {
+            "nomor": 33,
+            "arab_tajweed": "فَإِذَا ج<tajweed class=madda_obligatory>َا<\/tajweed>ٓءَتِ <tajweed class=ham_wasl>ٱ<\/tajweed><tajweed class=laam_shamsiyah>ل<\/tajweed>صّ<tajweed class=madda_necessary>َا<\/tajweed>ٓخَّةُ",
+            "arab_kemenag": "فَاِذَا جَاۤءَتِ الصَّاۤخَّةُ ۖ",
+            "terjemahan_kemenag": "Maka, apabila datang suara yang memekakkan (dari tiupan sangkakala),",
+            "tafsir_quraish_shihab": "Dan apabila terdengar suara amat keras dan memekakkan telinga, pertanda hari kiamat tiba",
+            "tafsir_kemenag": "Dalam ayat ini dijelaskan apabila datang hari Kiamat, ketika terdengar suara yang sangat dahsyat yang memekakkan telinga, yaitu tiupan Malaikat Israfil yang kedua kalinya, maka pada hari tersebut terasa kesedihan dan penyesalan bagi seluruh orang-orang yang kafir. Dalam ayat berikutnya diperinci kedahsyatan hari Kiamat itu."
+        },
+        {
+            "nomor": 34,
+            "arab_tajweed": "يَوْمَ يَفِرُّ <tajweed class=ham_wasl>ٱ<\/tajweed>لْمَرْءُ مِنْ أَخ<tajweed class=madda_permissible>ِي<\/tajweed>هِ",
+            "arab_kemenag": "يَوْمَ يَفِرُّ الْمَرْءُ مِنْ اَخِيْهِۙ",
+            "terjemahan_kemenag": "pada hari itu manusia lari dari saudaranya,",
+            "tafsir_quraish_shihab": "pada saat setiap orang berlarian meninggalkan saudara, ibu bapak, istri dan anak-anaknya",
+            "tafsir_kemenag": "Pada ayat-ayat ini diterangkan bahwa pada hari Kiamat, manusia lari dari saudara, ibu, dan bapaknya, bahkan dari istri dan anak-anaknya. Hal itu disebabkan seluruh pikiran hanya tertuju pada penyelamatan diri dari bencana yang sangat menakutkan, sehingga lupa pada orang tua, saudara, istri, dan anak-anak. Firman Allah:\n\nWahai manusia! Bertakwalah kepada Tuhanmu dan takutlah pada hari yang (ketika itu) seorang bapak tidak dapat menolong anaknya, dan seorang anak tidak dapat (pula) menolong bapaknya sedikit pun. Sungguh, janji Allah pasti benar, maka janganlah sekali-kali kamu terpedaya oleh kehidupan dunia, dan jangan sampai kamu terpedaya oleh penipu dalam (menaati) Allah. (Luqman\/31: 33)"
+        },
+        {
+            "nomor": 35,
+            "arab_tajweed": "وَأُ<tajweed class=ghunnah>مّ<\/tajweed>ِه<tajweed class=madda_normal>ِۦ<\/tajweed> وَأَب<tajweed class=madda_permissible>ِي<\/tajweed>هِ",
+            "arab_kemenag": "وَاُمِّهٖ وَاَبِيْهِۙ",
+            "terjemahan_kemenag": "(dari) ibu dan bapaknya,",
+            "tafsir_quraish_shihab": "pada saat setiap orang berlarian meninggalkan saudara, ibu bapak, istri dan anak-anaknya",
+            "tafsir_kemenag": "Pada ayat-ayat ini diterangkan bahwa pada hari Kiamat, manusia lari dari saudara, ibu, dan bapaknya, bahkan dari istri dan anak-anaknya. Hal itu disebabkan seluruh pikiran hanya tertuju pada penyelamatan diri dari bencana yang sangat menakutkan, sehingga lupa pada orang tua, saudara, istri, dan anak-anak. Firman Allah:\n\nWahai manusia! Bertakwalah kepada Tuhanmu dan takutlah pada hari yang (ketika itu) seorang bapak tidak dapat menolong anaknya, dan seorang anak tidak dapat (pula) menolong bapaknya sedikit pun. Sungguh, janji Allah pasti benar, maka janganlah sekali-kali kamu terpedaya oleh kehidupan dunia, dan jangan sampai kamu terpedaya oleh penipu dalam (menaati) Allah. (Luqman\/31: 33)"
+        },
+        {
+            "nomor": 36,
+            "arab_tajweed": "وَصَ<tajweed class=madda_normal>ـٰ<\/tajweed>حِبَتِه<tajweed class=madda_normal>ِۦ<\/tajweed> وَبَن<tajweed class=madda_permissible>ِي<\/tajweed>هِ",
+            "arab_kemenag": "وَصَاحِبَتِهٖ وَبَنِيْهِۗ",
+            "terjemahan_kemenag": "serta (dari) istri dan anak-anaknya.",
+            "tafsir_quraish_shihab": "pada saat setiap orang berlarian meninggalkan saudara, ibu bapak, istri dan anak-anaknya",
+            "tafsir_kemenag": "Pada ayat-ayat ini diterangkan bahwa pada hari Kiamat, manusia lari dari saudara, ibu, dan bapaknya, bahkan dari istri dan anak-anaknya. Hal itu disebabkan seluruh pikiran hanya tertuju pada penyelamatan diri dari bencana yang sangat menakutkan, sehingga lupa pada orang tua, saudara, istri, dan anak-anak. Firman Allah:\n\nWahai manusia! Bertakwalah kepada Tuhanmu dan takutlah pada hari yang (ketika itu) seorang bapak tidak dapat menolong anaknya, dan seorang anak tidak dapat (pula) menolong bapaknya sedikit pun. Sungguh, janji Allah pasti benar, maka janganlah sekali-kali kamu terpedaya oleh kehidupan dunia, dan jangan sampai kamu terpedaya oleh penipu dalam (menaati) Allah. (Luqman\/31: 33)"
+        },
+        {
+            "nomor": 37,
+            "arab_tajweed": "لِكُلِّ <tajweed class=ham_wasl>ٱ<\/tajweed>مْرِى<tajweed class=idgham_ghunnah>ٍٕ م<\/tajweed>ِّنْهُمْ يَوْمَئِ<tajweed class=ikhafa>ذٍ ش<\/tajweed>َأْ<tajweed class=idgham_ghunnah>نٌ ي<\/tajweed>ُغْن<tajweed class=madda_permissible>ِي<\/tajweed>هِ",
+            "arab_kemenag": "لِكُلِّ امْرِئٍ مِّنْهُمْ يَوْمَىِٕذٍ شَأْنٌ يُّغْنِيْهِۗ",
+            "terjemahan_kemenag": "Setiap orang dari mereka pada hari itu mempunyai urusan yang menyibukkannya.",
+            "tafsir_quraish_shihab": "Pada hari itu manusia sibuk dengan urusan masing-masing",
+            "tafsir_kemenag": "Setiap manusia pada hari Kiamat yang dahsyat itu mempunyai urusan masing-masing yang cukup menyibukkannya sehingga tidak sempat memperhatikan orang lain. Ketika masih di dunia, mereka saling memberikan pertolongan sampai menebus dengan harta bilamana diperlukan, apalagi jika bersangkutan dengan keselamatan anak-anaknya sendiri yang akan meneruskan generasinya yang akan datang atau mengenai kehormatan istrinya, orang yang paling dekat dan paling setia kepadanya.\n\nAkan tetapi pada hari akhirat nanti, tidak ada kesempatan lagi untuk memperhatikan anggota-anggota keluarganya itu karena kedahsyatan pada hari Kiamat yang sangat menyibukkan itu.\n\nPada hari itu manusia terbagi dua golongan: yang bahagia dan yang celaka, dan terhadap golongan yang pertama dinyatakan dalam ayat berikut ini."
+        },
+        {
+            "nomor": 38,
+            "arab_tajweed": "وُجُو<tajweed class=idgham_ghunnah>هٌ ي<\/tajweed>َوْمَئِ<tajweed class=idgham_ghunnah>ذٍ م<\/tajweed>ُّسْفِرَةٌ",
+            "arab_kemenag": "وُجُوْهٌ يَّوْمَىِٕذٍ مُّسْفِرَةٌۙ",
+            "terjemahan_kemenag": "Pada hari itu ada wajah-wajah yang berseri-seri,",
+            "tafsir_quraish_shihab": "Hari itu akan tampak wajah yang berseri-seri, dan bersuka cita atas nikmat Tuhan",
+            "tafsir_kemenag": "Banyak muka orang-orang mukmin pada hari itu berseri-seri dengan penuh kegembiraan karena mereka dapat menyaksikan sendiri apa yang dijanjikan oleh Allah kepada orang-orang yang beriman ternyata semuanya dapat terlaksana dengan penuh kebahagiaan. Mereka tertawa dan bergembira."
+        },
+        {
+            "nomor": 39,
+            "arab_tajweed": "ضَاحِكَ<tajweed class=idgham_ghunnah>ةٌ م<\/tajweed>ُّسْتَ<tajweed class=qalaqah>بْ<\/tajweed>شِرَةٌ",
+            "arab_kemenag": "ضَاحِكَةٌ مُّسْتَبْشِرَةٌ ۚ",
+            "terjemahan_kemenag": "tertawa lagi gembira ria.",
+            "tafsir_quraish_shihab": "Hari itu akan tampak wajah yang berseri-seri, dan bersuka cita atas nikmat Tuhan",
+            "tafsir_kemenag": "Banyak muka orang-orang mukmin pada hari itu berseri-seri dengan penuh kegembiraan karena mereka dapat menyaksikan sendiri apa yang dijanjikan oleh Allah kepada orang-orang yang beriman ternyata semuanya dapat terlaksana dengan penuh kebahagiaan. Mereka tertawa dan bergembira."
+        },
+        {
+            "nomor": 40,
+            "arab_tajweed": "وَوُجُو<tajweed class=idgham_ghunnah>هٌ ي<\/tajweed>َوْمَئِذٍ عَلَيْهَا غَبَرَةٌ",
+            "arab_kemenag": "وَوُجُوْهٌ يَّوْمَىِٕذٍ عَلَيْهَا غَبَرَةٌۙ",
+            "terjemahan_kemenag": "Pada hari itu ada (pula) wajah-wajah yang tertutup debu (suram)",
+            "tafsir_quraish_shihab": "Ada lagi, pada hari itu, muka yang keruh tertutup debu",
+            "tafsir_kemenag": "Sebaliknya terhadap golongan kedua dinyatakan bahwa banyak pula muka orang-orang kafir pada hari itu tertutup debu penuh dengan sesal dan kesedihan. Mereka itu ditutup lagi oleh kegelapan karena ditimpa oleh kehinaan dan kesusahan. Mereka itulah orang-orang kafir yang amat durhaka."
+        },
+        {
+            "nomor": 41,
+            "arab_tajweed": "تَرْهَقُهَا قَتَرَةٌ",
+            "arab_kemenag": "تَرْهَقُهَا قَتَرَةٌ ۗ",
+            "terjemahan_kemenag": "dan tertutup oleh kegelapan (ditimpa kehinaan dan kesusahan).",
+            "tafsir_quraish_shihab": "Diterpa kegelapan yang hitam",
+            "tafsir_kemenag": "Sebaliknya terhadap golongan kedua dinyatakan bahwa banyak pula muka orang-orang kafir pada hari itu tertutup debu penuh dengan sesal dan kesedihan. Mereka itu ditutup lagi oleh kegelapan karena ditimpa oleh kehinaan dan kesusahan. Mereka itulah orang-orang kafir yang amat durhaka."
+        },
+        {
+            "nomor": 42,
+            "arab_tajweed": "أُ<tajweed class=slnt>وْ<\/tajweed>لَ<tajweed class=madda_obligatory>ـٰٓ<\/tajweed>ئِكَ هُمُ <tajweed class=ham_wasl>ٱ<\/tajweed>لْكَفَرَةُ <tajweed class=ham_wasl>ٱ<\/tajweed>لْفَجَرَةُ",
+            "arab_kemenag": "اُولٰۤىِٕكَ هُمُ الْكَفَرَةُ الْفَجَرَةُ ࣖ",
+            "terjemahan_kemenag": "Mereka itulah orang-orang kafir lagi para pendurhaka.",
+            "tafsir_quraish_shihab": "Itulah wajah orang-orang kafir yang banyak dosa, yang tidak mempedulikan dosa-dosa yang mereka perbuat",
+            "tafsir_kemenag": "Sebaliknya terhadap golongan kedua dinyatakan bahwa banyak pula muka orang-orang kafir pada hari itu tertutup debu penuh dengan sesal dan kesedihan. Mereka itu ditutup lagi oleh kegelapan karena ditimpa oleh kehinaan dan kesusahan. Mereka itulah orang-orang kafir yang amat durhaka."
+        }
+    ]
+}

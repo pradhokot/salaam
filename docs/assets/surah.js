@@ -478,6 +478,14 @@ async function init() {
         appendParagraphs(introQuraishEl, currentSurah.pengantar_quraish_shihab);
         appendParagraphs(introKemenagEl, currentSurah.ringkasan_kemenag);
 
+        // If Al-Muntakhab intro is not present (e.g. Surah 4 & 14), default to Kemenag RI summary tab
+        if (!(currentSurah.pengantar_quraish_shihab || '').trim()) {
+            const kemenagTab = document.getElementById('tab-intro-kemenag');
+            if (kemenagTab && window.bootstrap?.Tab) {
+                new window.bootstrap.Tab(kemenagTab).show();
+            }
+        }
+
         // Show Basmalah header except for Surah 1 (Al-Fatihah, Ayah 1) and Surah 9 (At-Taubah)
         if (currentSurah.nomor !== 1 && currentSurah.nomor !== 9) {
             basmalahEl.textContent = BASMALAH_TEXT;

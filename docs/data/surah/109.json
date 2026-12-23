@@ -1,0 +1,60 @@
+{
+    "nomor": 109,
+    "nama_arab": "الكٰفرون",
+    "nama_latin": "Al-Kafirun",
+    "arti": "Orang-Orang kafir",
+    "jumlah_ayat": 6,
+    "tempat_turun": "Mekah",
+    "pengantar_quraish_shihab": "Dalam surat ini Allah memerintahkan Rasul-Nya saw. agar mematahkan ketamakan orang-orang kafir yang ingin menyamakan diri dengan Rasulullah dalam menyerukan kebaikan. Rasulullah saw. tetap akan menyembah Allah, tiada Tuhan selailn Dia, dan orang-orang kafir pun tetap menyembah tuhan-tuhan mereka yang tidak memberi mereka kebenaran. Mereka bebas mengikuti agama yang mereka warisi dari nenek moyang mereka, dan Rasulullah pun bebas memeluk agama yang diperkenan Allah untuknya.",
+    "ringkasan_kemenag": "Surat Al Kaafiruun terdiri atas 6 ayat, termasuk golongan surat-surat Makkiyyah, diturunkan sesudah surat Al Maa'uun. Dinamai Al Kaafiruun (orang-orang kafir), diambil dari perkataan Al Kaafiruun yang terdapat pada ayat pertama surat ini.",
+    "ayat": [
+        {
+            "nomor": 1,
+            "arab_tajweed": "قُلْ يَ<tajweed class=madda_obligatory>ـٰٓ<\/tajweed>أَيُّهَا <tajweed class=ham_wasl>ٱ<\/tajweed>لْكَ<tajweed class=madda_normal>ـٰ<\/tajweed>فِر<tajweed class=madda_permissible>ُو<\/tajweed>نَ",
+            "arab_kemenag": "قُلْ يٰٓاَيُّهَا الْكٰفِرُوْنَۙ",
+            "terjemahan_kemenag": "Katakanlah (Nabi Muhammad), “Wahai orang-orang kafir,",
+            "tafsir_quraish_shihab": "Katakan, wahai Muhammad, \"Hai orang-orang kafir yang bersikeras dalam kekafiran",
+            "tafsir_kemenag": "Dalam ayat-ayat ini, Allah memerintahkan Nabi Muhammad agar menyatakan kepada orang-orang kafir bahwa \"Tuhan\" yang mereka sembah bukanlah \"Tuhan\" yang ia sembah, karena mereka menyembah \"Tuhan\" yang memerlukan pembantu dan mempunyai anak atau menjelma dalam suatu bentuk atau dalam sesuatu rupa atau bentuk-bentuk lain yang mereka dakwakan. Sedang Nabi saw menyembah Tuhan yang tidak ada tandingan-Nya dan tidak ada sekutu bagi-Nya; tidak mempunyai anak dan istri. Akal tidak sanggup menerka bagaimana Dia, tidak ditentukan oleh tempat dan tidak terikat oleh masa, tidak memerlukan perantaraan dan tidak pula memerlukan penghubung.\n\nMaksud pernyataan itu adalah terdapat perbedaan sangat besar antara \"Tuhan\" yang disembah orang-orang kafir dengan \"Tuhan\" yang disembah Nabi Muhammad. Mereka menyifati tuhannya dengan sifat-sifat yang tidak layak sama sekali bagi Tuhan yang disembah Nabi."
+        },
+        {
+            "nomor": 2,
+            "arab_tajweed": "ل<tajweed class=madda_obligatory>َآ<\/tajweed> أَعْبُدُ مَا تَعْبُد<tajweed class=madda_permissible>ُو<\/tajweed>نَ",
+            "arab_kemenag": "لَآ اَعْبُدُ مَا تَعْبُدُوْنَۙ",
+            "terjemahan_kemenag": "aku tidak akan menyembah apa yang kamu sembah.",
+            "tafsir_quraish_shihab": "aku tidak menyembah apa yang kalian sembah selain Allah",
+            "tafsir_kemenag": "Dalam ayat-ayat ini, Allah memerintahkan Nabi Muhammad agar menyatakan kepada orang-orang kafir bahwa \"Tuhan\" yang mereka sembah bukanlah \"Tuhan\" yang ia sembah, karena mereka menyembah \"Tuhan\" yang memerlukan pembantu dan mempunyai anak atau menjelma dalam suatu bentuk atau dalam sesuatu rupa atau bentuk-bentuk lain yang mereka dakwakan. Sedang Nabi saw menyembah Tuhan yang tidak ada tandingan-Nya dan tidak ada sekutu bagi-Nya; tidak mempunyai anak dan istri. Akal tidak sanggup menerka bagaimana Dia, tidak ditentukan oleh tempat dan tidak terikat oleh masa, tidak memerlukan perantaraan dan tidak pula memerlukan penghubung.\n\nMaksud pernyataan itu adalah terdapat perbedaan sangat besar antara \"Tuhan\" yang disembah orang-orang kafir dengan \"Tuhan\" yang disembah Nabi Muhammad. Mereka menyifati tuhannya dengan sifat-sifat yang tidak layak sama sekali bagi Tuhan yang disembah Nabi."
+        },
+        {
+            "nomor": 3,
+            "arab_tajweed": "وَل<tajweed class=madda_obligatory>َآ<\/tajweed> أَ<tajweed class=ikhafa>نت<\/tajweed>ُمْ عَ<tajweed class=madda_normal>ـٰ<\/tajweed>بِدُونَ م<tajweed class=madda_obligatory>َآ<\/tajweed> أَعْبُ<tajweed class=qalaqah>د<\/tajweed>ُ",
+            "arab_kemenag": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۚ",
+            "terjemahan_kemenag": "Kamu juga bukan penyembah apa yang aku sembah.",
+            "tafsir_quraish_shihab": "Kalian pun bukan penyembah apa yang aku sembah, yaitu Allah semata",
+            "tafsir_kemenag": "Selanjutnya Allah menambahkan lagi pernyataan yang diperintahkan untuk disampaikan kepada orang-orang kafir dengan menyatakan bahwa mereka tidak menyembah Tuhan yang didakwahkan Nabi Muhammad, karena sifat-sifat-Nya berlainan dengan sifat-sifat \"Tuhan\" yang mereka sembah dan tidak mungkin dipertemukan antara kedua macam sifat tersebut."
+        },
+        {
+            "nomor": 4,
+            "arab_tajweed": "وَل<tajweed class=madda_obligatory>َآ<\/tajweed> أَنَا۟ عَابِ<tajweed class=idgham_ghunnah>دٌ م<\/tajweed>َّا عَبَ<tajweed class=idgham_mutajanisayn>د<\/tajweed>تُّمْ",
+            "arab_kemenag": "وَلَآ اَنَا۠ عَابِدٌ مَّا عَبَدْتُّمْۙ",
+            "terjemahan_kemenag": "Aku juga tidak pernah menjadi penyembah apa yang kamu sembah.",
+            "tafsir_quraish_shihab": "Aku bukan penyembah seperti penyembahan kalian, karena kalian adalah orang-orang musyrik",
+            "tafsir_kemenag": "Sesudah Allah menyatakan tentang tidak mungkin ada persamaan sifat antara Tuhan yang disembah oleh Nabi saw dengan yang disembah oleh orang-orang kafir, maka dengan sendirinya tidak ada pula persamaan dalam hal ibadah. Tuhan yang disembah Nabi Muhammad adalah Tuhan yang Mahasuci dari sekutu dan tandingan, tidak menjelma pada seseorang atau memihak kepada suatu bangsa atau orang tertentu. Sedangkan \"Tuhan\" yang mereka sembah itu berbeda dari Tuhan yang tersebut di atas. Lagi pula ibadah nabi hanya untuk Allah saja, sedang ibadah mereka bercampur dengan syirik dan dicampuri dengan kelalaian dari Allah, maka yang demikian itu tidak dinamakan ibadah.\n\nPengulangan pernyataan yang sama seperti yang terdapat dalam ayat 3 dan 5 adalah untuk memperkuat dan membuat orang yang mengusulkan kepada Nabi saw berputus asa terhadap penolakan Nabi menyembah tuhan mereka selama setahun. Pengulangan seperti ini juga terdapat dalam Surah ar-Rahman\/55 dan al-Mursalat\/77. Hal ini adalah biasa dalam bahasa Arab."
+        },
+        {
+            "nomor": 5,
+            "arab_tajweed": "وَل<tajweed class=madda_obligatory>َآ<\/tajweed> أَ<tajweed class=ikhafa>نت<\/tajweed>ُمْ عَ<tajweed class=madda_normal>ـٰ<\/tajweed>بِدُونَ م<tajweed class=madda_obligatory>َآ<\/tajweed> أَعْبُ<tajweed class=qalaqah>د<\/tajweed>ُ",
+            "arab_kemenag": "وَلَآ اَنْتُمْ عٰبِدُوْنَ مَآ اَعْبُدُۗ",
+            "terjemahan_kemenag": "Kamu tidak pernah (pula) menjadi penyembah apa yang aku sembah.",
+            "tafsir_quraish_shihab": "Dan kalian juga bukan penyembah seperti penyembahanku yaitu bertauhid",
+            "tafsir_kemenag": "Sesudah Allah menyatakan tentang tidak mungkin ada persamaan sifat antara Tuhan yang disembah oleh Nabi saw dengan yang disembah oleh orang-orang kafir, maka dengan sendirinya tidak ada pula persamaan dalam hal ibadah. Tuhan yang disembah Nabi Muhammad adalah Tuhan yang Mahasuci dari sekutu dan tandingan, tidak menjelma pada seseorang atau memihak kepada suatu bangsa atau orang tertentu. Sedangkan \"Tuhan\" yang mereka sembah itu berbeda dari Tuhan yang tersebut di atas. Lagi pula ibadah nabi hanya untuk Allah saja, sedang ibadah mereka bercampur dengan syirik dan dicampuri dengan kelalaian dari Allah, maka yang demikian itu tidak dinamakan ibadah.\n\nPengulangan pernyataan yang sama seperti yang terdapat dalam ayat 3 dan 5 adalah untuk memperkuat dan membuat orang yang mengusulkan kepada Nabi saw berputus asa terhadap penolakan Nabi menyembah tuhan mereka selama setahun. Pengulangan seperti ini juga terdapat dalam Surah ar-Rahman\/55 dan al-Mursalat\/77. Hal ini adalah biasa dalam bahasa Arab."
+        },
+        {
+            "nomor": 6,
+            "arab_tajweed": "لَكُمْ دِينُكُمْ وَلِىَ د<tajweed class=madda_permissible>ِي<\/tajweed>نِ",
+            "arab_kemenag": "لَكُمْ دِيْنُكُمْ وَلِيَ دِيْنِ ࣖ",
+            "terjemahan_kemenag": "Untukmu agamamu dan untukku agamaku.”",
+            "tafsir_quraish_shihab": "Bagi kalian agama kalian yang kalian yakini, dan bagiku agamaku yang Allah perkenankan untukku",
+            "tafsir_kemenag": "Kemudian dalam ayat ini, Allah mengancam orang-orang kafir dengan firman-Nya yaitu, \"Bagi kamu balasan atas amal perbuatanmu dan bagiku balasan atas amal perbuatanku.\" Dalam ayat lain Allah berfirman:\n\nBagi kami amalan kami, bagi kamu amalan kamu. (al-Baqarah\/2: 139)"
+        }
+    ]
+}

@@ -6,5 +6,909 @@
         "arti": "Pembukaan",
         "jumlah_ayat": 7,
         "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 2,
+        "nama_arab": "البقرة",
+        "nama_latin": "Al-Baqarah",
+        "arti": "Sapi",
+        "jumlah_ayat": 286,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 3,
+        "nama_arab": "اٰل عمران",
+        "nama_latin": "Ali 'Imran",
+        "arti": "Keluarga Imran",
+        "jumlah_ayat": 200,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 4,
+        "nama_arab": "النساۤء",
+        "nama_latin": "An-Nisa'",
+        "arti": "Wanita",
+        "jumlah_ayat": 176,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 5,
+        "nama_arab": "الماۤئدة",
+        "nama_latin": "Al-Ma'idah",
+        "arti": "Hidangan",
+        "jumlah_ayat": 120,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 6,
+        "nama_arab": "الانعام",
+        "nama_latin": "Al-An'am",
+        "arti": "Binatang Ternak",
+        "jumlah_ayat": 165,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 7,
+        "nama_arab": "الاعراف",
+        "nama_latin": "Al-A'raf",
+        "arti": "Tempat Tertinggi",
+        "jumlah_ayat": 206,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 8,
+        "nama_arab": "الانفال",
+        "nama_latin": "Al-Anfal",
+        "arti": "Rampasan Perang",
+        "jumlah_ayat": 75,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 9,
+        "nama_arab": "التوبة",
+        "nama_latin": "At-Taubah",
+        "arti": "Pengampunan",
+        "jumlah_ayat": 129,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 10,
+        "nama_arab": "يونس",
+        "nama_latin": "Yunus",
+        "arti": "Yunus",
+        "jumlah_ayat": 109,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 11,
+        "nama_arab": "هود",
+        "nama_latin": "Hud",
+        "arti": "Hud",
+        "jumlah_ayat": 123,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 12,
+        "nama_arab": "يوسف",
+        "nama_latin": "Yusuf",
+        "arti": "Yusuf",
+        "jumlah_ayat": 111,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 13,
+        "nama_arab": "الرّعد",
+        "nama_latin": "Ar-Ra'd",
+        "arti": "Guruh",
+        "jumlah_ayat": 43,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 14,
+        "nama_arab": "ابرٰهيم",
+        "nama_latin": "Ibrahim",
+        "arti": "Ibrahim",
+        "jumlah_ayat": 52,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 15,
+        "nama_arab": "الحجر",
+        "nama_latin": "Al-Hijr",
+        "arti": "Hijr",
+        "jumlah_ayat": 99,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 16,
+        "nama_arab": "النحل",
+        "nama_latin": "An-Nahl",
+        "arti": "Lebah",
+        "jumlah_ayat": 128,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 17,
+        "nama_arab": "الاسراۤء",
+        "nama_latin": "Al-Isra'",
+        "arti": "Memperjalankan Malam Hari",
+        "jumlah_ayat": 111,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 18,
+        "nama_arab": "الكهف",
+        "nama_latin": "Al-Kahf",
+        "arti": "Goa",
+        "jumlah_ayat": 110,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 19,
+        "nama_arab": "مريم",
+        "nama_latin": "Maryam",
+        "arti": "Maryam",
+        "jumlah_ayat": 98,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 20,
+        "nama_arab": "طٰهٰ",
+        "nama_latin": "Taha",
+        "arti": "Taha",
+        "jumlah_ayat": 135,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 21,
+        "nama_arab": "الانبياۤء",
+        "nama_latin": "Al-Anbiya'",
+        "arti": "Para Nabi",
+        "jumlah_ayat": 112,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 22,
+        "nama_arab": "الحج",
+        "nama_latin": "Al-Hajj",
+        "arti": "Haji",
+        "jumlah_ayat": 78,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 23,
+        "nama_arab": "المؤمنون",
+        "nama_latin": "Al-Mu'minun",
+        "arti": "Orang-Orang Mukmin",
+        "jumlah_ayat": 118,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 24,
+        "nama_arab": "النّور",
+        "nama_latin": "An-Nur",
+        "arti": "Cahaya",
+        "jumlah_ayat": 64,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 25,
+        "nama_arab": "الفرقان",
+        "nama_latin": "Al-Furqan",
+        "arti": "Pembeda",
+        "jumlah_ayat": 77,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 26,
+        "nama_arab": "الشعراۤء",
+        "nama_latin": "Asy-Syu'ara'",
+        "arti": "Para Penyair",
+        "jumlah_ayat": 227,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 27,
+        "nama_arab": "النمل",
+        "nama_latin": "An-Naml",
+        "arti": "Semut-semut",
+        "jumlah_ayat": 93,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 28,
+        "nama_arab": "القصص",
+        "nama_latin": "Al-Qasas",
+        "arti": "Kisah-Kisah",
+        "jumlah_ayat": 88,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 29,
+        "nama_arab": "العنكبوت",
+        "nama_latin": "Al-'Ankabut",
+        "arti": "Laba-Laba",
+        "jumlah_ayat": 69,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 30,
+        "nama_arab": "الرّوم",
+        "nama_latin": "Ar-Rum",
+        "arti": "Romawi",
+        "jumlah_ayat": 60,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 31,
+        "nama_arab": "لقمٰن",
+        "nama_latin": "Luqman",
+        "arti": "Luqman",
+        "jumlah_ayat": 34,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 32,
+        "nama_arab": "السّجدة",
+        "nama_latin": "As-Sajdah",
+        "arti": "Sajdah",
+        "jumlah_ayat": 30,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 33,
+        "nama_arab": "الاحزاب",
+        "nama_latin": "Al-Ahzab",
+        "arti": "Golongan Yang Bersekutu",
+        "jumlah_ayat": 73,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 34,
+        "nama_arab": "سبأ",
+        "nama_latin": "Saba'",
+        "arti": "Saba'",
+        "jumlah_ayat": 54,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 35,
+        "nama_arab": "فاطر",
+        "nama_latin": "Fatir",
+        "arti": "Maha Pencipta",
+        "jumlah_ayat": 45,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 36,
+        "nama_arab": "يٰسۤ",
+        "nama_latin": "Yasin",
+        "arti": "Yasin",
+        "jumlah_ayat": 83,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 37,
+        "nama_arab": "الصّٰۤفّٰت",
+        "nama_latin": "As-Saffat",
+        "arti": "Barisan-Barisan",
+        "jumlah_ayat": 182,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 38,
+        "nama_arab": "ص",
+        "nama_latin": "Sad",
+        "arti": "Sad",
+        "jumlah_ayat": 88,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 39,
+        "nama_arab": "الزمر",
+        "nama_latin": "Az-Zumar",
+        "arti": "Rombongan",
+        "jumlah_ayat": 75,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 40,
+        "nama_arab": "غافر",
+        "nama_latin": "Ghafir",
+        "arti": "Maha Pengampun",
+        "jumlah_ayat": 85,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 41,
+        "nama_arab": "فصّلت",
+        "nama_latin": "Fussilat",
+        "arti": "Yang Dijelaskan",
+        "jumlah_ayat": 54,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 42,
+        "nama_arab": "الشورى",
+        "nama_latin": "Asy-Syura",
+        "arti": "Musyawarah",
+        "jumlah_ayat": 53,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 43,
+        "nama_arab": "الزخرف",
+        "nama_latin": "Az-Zukhruf",
+        "arti": "Perhiasan",
+        "jumlah_ayat": 89,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 44,
+        "nama_arab": "الدخان",
+        "nama_latin": "Ad-Dukhan",
+        "arti": "Kabut",
+        "jumlah_ayat": 59,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 45,
+        "nama_arab": "الجاثية",
+        "nama_latin": "Al-Jasiyah",
+        "arti": "Berlutut",
+        "jumlah_ayat": 37,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 46,
+        "nama_arab": "الاحقاف",
+        "nama_latin": "Al-Ahqaf",
+        "arti": "Bukit Pasir",
+        "jumlah_ayat": 35,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 47,
+        "nama_arab": "محمّد",
+        "nama_latin": "Muhammad",
+        "arti": "Muhammad",
+        "jumlah_ayat": 38,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 48,
+        "nama_arab": "الفتح",
+        "nama_latin": "Al-Fath",
+        "arti": "Kemenangan",
+        "jumlah_ayat": 29,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 49,
+        "nama_arab": "الحجرٰت",
+        "nama_latin": "Al-Hujurat",
+        "arti": "Kamar-Kamar",
+        "jumlah_ayat": 18,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 50,
+        "nama_arab": "ق",
+        "nama_latin": "Qaf",
+        "arti": "Qaf",
+        "jumlah_ayat": 45,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 51,
+        "nama_arab": "الذّٰريٰت",
+        "nama_latin": "Az-Zariyat",
+        "arti": "Angin yang Menerbangkan",
+        "jumlah_ayat": 60,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 52,
+        "nama_arab": "الطور",
+        "nama_latin": "At-Tur",
+        "arti": "Bukit Tursina",
+        "jumlah_ayat": 49,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 53,
+        "nama_arab": "النجم",
+        "nama_latin": "An-Najm",
+        "arti": "Bintang",
+        "jumlah_ayat": 62,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 54,
+        "nama_arab": "القمر",
+        "nama_latin": "Al-Qamar",
+        "arti": "Bulan",
+        "jumlah_ayat": 55,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 55,
+        "nama_arab": "الرحمن",
+        "nama_latin": "Ar-Rahman",
+        "arti": "Maha Pengasih",
+        "jumlah_ayat": 78,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 56,
+        "nama_arab": "الواقعة",
+        "nama_latin": "Al-Waqi'ah",
+        "arti": "Hari Kiamat",
+        "jumlah_ayat": 96,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 57,
+        "nama_arab": "الحديد",
+        "nama_latin": "Al-Hadid",
+        "arti": "Besi",
+        "jumlah_ayat": 29,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 58,
+        "nama_arab": "المجادلة",
+        "nama_latin": "Al-Mujadilah",
+        "arti": "Gugatan",
+        "jumlah_ayat": 22,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 59,
+        "nama_arab": "الحشر",
+        "nama_latin": "Al-Hasyr",
+        "arti": "Pengusiran",
+        "jumlah_ayat": 24,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 60,
+        "nama_arab": "الممتحنة",
+        "nama_latin": "Al-Mumtahanah",
+        "arti": "Wanita Yang Diuji",
+        "jumlah_ayat": 13,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 61,
+        "nama_arab": "الصّفّ",
+        "nama_latin": "As-Saff",
+        "arti": "Barisan",
+        "jumlah_ayat": 14,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 62,
+        "nama_arab": "الجمعة",
+        "nama_latin": "Al-Jumu'ah",
+        "arti": "Jumat",
+        "jumlah_ayat": 11,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 63,
+        "nama_arab": "المنٰفقون",
+        "nama_latin": "Al-Munafiqun",
+        "arti": "Orang-Orang Munafik",
+        "jumlah_ayat": 11,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 64,
+        "nama_arab": "التغابن",
+        "nama_latin": "At-Tagabun",
+        "arti": "Pengungkapan Kesalahan",
+        "jumlah_ayat": 18,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 65,
+        "nama_arab": "الطلاق",
+        "nama_latin": "At-Talaq",
+        "arti": "Talak",
+        "jumlah_ayat": 12,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 66,
+        "nama_arab": "التحريم",
+        "nama_latin": "At-Tahrim",
+        "arti": "Pengharaman",
+        "jumlah_ayat": 12,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 67,
+        "nama_arab": "الملك",
+        "nama_latin": "Al-Mulk",
+        "arti": "Kerajaan",
+        "jumlah_ayat": 30,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 68,
+        "nama_arab": "القلم",
+        "nama_latin": "Al-Qalam",
+        "arti": "Pena",
+        "jumlah_ayat": 52,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 69,
+        "nama_arab": "الحاۤقّة",
+        "nama_latin": "Al-Haqqah",
+        "arti": "Hari Kiamat",
+        "jumlah_ayat": 52,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 70,
+        "nama_arab": "المعارج",
+        "nama_latin": "Al-Ma'arij",
+        "arti": "Tempat Naik",
+        "jumlah_ayat": 44,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 71,
+        "nama_arab": "نوح",
+        "nama_latin": "Nuh",
+        "arti": "Nuh",
+        "jumlah_ayat": 28,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 72,
+        "nama_arab": "الجن",
+        "nama_latin": "Al-Jinn",
+        "arti": "Jin",
+        "jumlah_ayat": 28,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 73,
+        "nama_arab": "المزّمّل",
+        "nama_latin": "Al-Muzzammil",
+        "arti": "Orang Yang Berselimut",
+        "jumlah_ayat": 20,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 74,
+        "nama_arab": "المدّثّر",
+        "nama_latin": "Al-Muddassir",
+        "arti": "Orang Yang Berkemul",
+        "jumlah_ayat": 56,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 75,
+        "nama_arab": "القيٰمة",
+        "nama_latin": "Al-Qiyamah",
+        "arti": "Hari Kiamat",
+        "jumlah_ayat": 40,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 76,
+        "nama_arab": "الانسان",
+        "nama_latin": "Al-Insan",
+        "arti": "Manusia",
+        "jumlah_ayat": 31,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 77,
+        "nama_arab": "المرسلٰت",
+        "nama_latin": "Al-Mursalat",
+        "arti": "Malaikat Yang Diutus",
+        "jumlah_ayat": 50,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 78,
+        "nama_arab": "النبأ",
+        "nama_latin": "An-Naba'",
+        "arti": "Berita Besar",
+        "jumlah_ayat": 40,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 79,
+        "nama_arab": "النّٰزعٰت",
+        "nama_latin": "An-Nazi'at",
+        "arti": "Malaikat Yang Mencabut",
+        "jumlah_ayat": 46,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 80,
+        "nama_arab": "عبس",
+        "nama_latin": "'Abasa",
+        "arti": "Bermuka Masam",
+        "jumlah_ayat": 42,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 81,
+        "nama_arab": "التكوير",
+        "nama_latin": "At-Takwir",
+        "arti": "Penggulungan",
+        "jumlah_ayat": 29,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 82,
+        "nama_arab": "الانفطار",
+        "nama_latin": "Al-Infitar",
+        "arti": "Terbelah",
+        "jumlah_ayat": 19,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 83,
+        "nama_arab": "المطفّفين",
+        "nama_latin": "Al-Mutaffifin",
+        "arti": "Orang-Orang Curang",
+        "jumlah_ayat": 36,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 84,
+        "nama_arab": "الانشقاق",
+        "nama_latin": "Al-Insyiqaq",
+        "arti": "Terbelah",
+        "jumlah_ayat": 25,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 85,
+        "nama_arab": "البروج",
+        "nama_latin": "Al-Buruj",
+        "arti": "Gugusan Bintang",
+        "jumlah_ayat": 22,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 86,
+        "nama_arab": "الطارق",
+        "nama_latin": "At-Tariq",
+        "arti": "Yang Datang Di Malam Hari",
+        "jumlah_ayat": 17,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 87,
+        "nama_arab": "الاعلى",
+        "nama_latin": "Al-A'la",
+        "arti": "Maha Tinggi",
+        "jumlah_ayat": 19,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 88,
+        "nama_arab": "الغاشية",
+        "nama_latin": "Al-Gasyiyah",
+        "arti": "Hari Kiamat",
+        "jumlah_ayat": 26,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 89,
+        "nama_arab": "الفجر",
+        "nama_latin": "Al-Fajr",
+        "arti": "Fajar",
+        "jumlah_ayat": 30,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 90,
+        "nama_arab": "البلد",
+        "nama_latin": "Al-Balad",
+        "arti": "Negeri",
+        "jumlah_ayat": 20,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 91,
+        "nama_arab": "الشمس",
+        "nama_latin": "Asy-Syams",
+        "arti": "Matahari",
+        "jumlah_ayat": 15,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 92,
+        "nama_arab": "الّيل",
+        "nama_latin": "Al-Lail",
+        "arti": "Malam",
+        "jumlah_ayat": 21,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 93,
+        "nama_arab": "الضحى",
+        "nama_latin": "Ad-Duha",
+        "arti": "Duha",
+        "jumlah_ayat": 11,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 94,
+        "nama_arab": "الشرح",
+        "nama_latin": "Al-Insyirah",
+        "arti": "Lapang",
+        "jumlah_ayat": 8,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 95,
+        "nama_arab": "التين",
+        "nama_latin": "At-Tin",
+        "arti": "Buah Tin",
+        "jumlah_ayat": 8,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 96,
+        "nama_arab": "العلق",
+        "nama_latin": "Al-'Alaq",
+        "arti": "Segumpal Darah",
+        "jumlah_ayat": 19,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 97,
+        "nama_arab": "القدر",
+        "nama_latin": "Al-Qadr",
+        "arti": "Kemuliaan",
+        "jumlah_ayat": 5,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 98,
+        "nama_arab": "البيّنة",
+        "nama_latin": "Al-Bayyinah",
+        "arti": "Bukti Nyata",
+        "jumlah_ayat": 8,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 99,
+        "nama_arab": "الزلزلة",
+        "nama_latin": "Az-Zalzalah",
+        "arti": "Guncangan",
+        "jumlah_ayat": 8,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 100,
+        "nama_arab": "العٰديٰت",
+        "nama_latin": "Al-'Adiyat",
+        "arti": "Kuda Yang Berlari Kencang",
+        "jumlah_ayat": 11,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 101,
+        "nama_arab": "القارعة",
+        "nama_latin": "Al-Qari'ah",
+        "arti": "Hari Kiamat",
+        "jumlah_ayat": 11,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 102,
+        "nama_arab": "التكاثر",
+        "nama_latin": "At-Takasur",
+        "arti": "Bermegah-Megahan",
+        "jumlah_ayat": 8,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 103,
+        "nama_arab": "العصر",
+        "nama_latin": "Al-'Asr",
+        "arti": "Masa",
+        "jumlah_ayat": 3,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 104,
+        "nama_arab": "الهمزة",
+        "nama_latin": "Al-Humazah",
+        "arti": "Pengumpat",
+        "jumlah_ayat": 9,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 105,
+        "nama_arab": "الفيل",
+        "nama_latin": "Al-Fil",
+        "arti": "Gajah",
+        "jumlah_ayat": 5,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 106,
+        "nama_arab": "قريش",
+        "nama_latin": "Quraisy",
+        "arti": "Quraisy",
+        "jumlah_ayat": 4,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 107,
+        "nama_arab": "الماعون",
+        "nama_latin": "Al-Ma'un",
+        "arti": "Barang Yang Berguna",
+        "jumlah_ayat": 7,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 108,
+        "nama_arab": "الكوثر",
+        "nama_latin": "Al-Kausar",
+        "arti": "Pemberian Yang Banyak",
+        "jumlah_ayat": 3,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 109,
+        "nama_arab": "الكٰفرون",
+        "nama_latin": "Al-Kafirun",
+        "arti": "Orang-Orang kafir",
+        "jumlah_ayat": 6,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 110,
+        "nama_arab": "النصر",
+        "nama_latin": "An-Nasr",
+        "arti": "Pertolongan",
+        "jumlah_ayat": 3,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 111,
+        "nama_arab": "اللهب",
+        "nama_latin": "Al-Lahab",
+        "arti": "Api Yang Bergejolak",
+        "jumlah_ayat": 5,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 112,
+        "nama_arab": "الاخلاص",
+        "nama_latin": "Al-Ikhlas",
+        "arti": "Ikhlas",
+        "jumlah_ayat": 4,
+        "tempat_turun": "Mekah"
+    },
+    {
+        "nomor": 113,
+        "nama_arab": "الفلق",
+        "nama_latin": "Al-Falaq",
+        "arti": "Subuh",
+        "jumlah_ayat": 5,
+        "tempat_turun": "Madinah"
+    },
+    {
+        "nomor": 114,
+        "nama_arab": "الناس",
+        "nama_latin": "An-Nas",
+        "arti": "Manusia",
+        "jumlah_ayat": 6,
+        "tempat_turun": "Madinah"
     }
 ]
